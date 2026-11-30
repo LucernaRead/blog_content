@@ -1,6 +1,6 @@
 ---
-title: "Spanish Books for Beginners: The First Books Worth Reading"
-excerpt: "Choose your first Spanish book by kind, not by fame: a learner novella, a dual-language reader, and two familiar stories in translation — each checked by edition, each with a job to do."
+title: "Spanish Books for Beginners: Start With Pobre Ana and Three More First Books"
+excerpt: "Pick your first Spanish book by kind, not by fame: a learner novella, a dual-language reader, and two familiar stories in translation — each checked by edition."
 publishedAt: "2026-10-11"
 draft: false
 cover: cover.jpg

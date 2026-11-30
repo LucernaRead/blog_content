@@ -1,6 +1,6 @@
 ---
-title: "Spanische Bücher für Anfänger: Die ersten Bücher, die sich lohnen"
-excerpt: "Wählen Sie Ihr erstes spanisches Buch nach Art, nicht nach Ruhm: eine Lernnovelle, ein zweisprachiger Reader und zwei vertraute Geschichten in Übersetzung — jede Ausgabe geprüft, jede mit einer Aufgabe."
+title: "Spanische Bücher für Anfänger: Pobre Ana und drei weitere erste Bücher"
+excerpt: "Wählen Sie Ihr erstes spanisches Buch nach Art, nicht nach Ruhm: eine Lernnovelle, ein zweisprachiger Reader und zwei vertraute Geschichten in Übersetzung — jede Ausgabe geprüft."
 publishedAt: "2026-10-11"
 draft: false
 cover: cover.jpg

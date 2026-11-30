@@ -83,7 +83,7 @@ Geen niveau maakt elk origineel plotseling makkelijk. Nadat je een bewerking heb
 
 Houd een comfortabele graded reader ernaast om vaart te houden. Als het origineel elke sessie verandert in zin-voor-zin vertalen, leg het dan weg en kom later terug. Dat is een keuze over het boek, geen oordeel over jouw Duits.
 
-Als je klaar bent voor originelen, bekijk dan onze ladder van [korte Duitse boeken om te lezen als een Berliner](https://lucernaread.com/landing/blog/read-like-a-berliner-7-short-german-books). Voor dezelfde aanpak in een andere taal, zie onze gids over [Spaanse graded readers](https://lucernaread.com/landing/blog/spanish-graded-readers-a1-a2-b1).
+Als je klaar bent voor originelen, bekijk dan onze ladder van [korte Duitse boeken om te lezen als een Berliner](https://lucernaread.com/landing/blog/read-like-a-berliner-7-short-german-books). Voor dezelfde aanpak in een andere taal, zie onze gidsen over [Spaanse graded readers](https://lucernaread.com/landing/blog/spanish-graded-readers-a1-a2-b1) en [Italiaanse graded readers](https://lucernaread.com/landing/blog/italian-graded-readers-a1-a2-b1).
 
 ---
 

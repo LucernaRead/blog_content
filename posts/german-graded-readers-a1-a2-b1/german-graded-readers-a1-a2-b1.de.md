@@ -83,7 +83,7 @@ Kein Niveau macht jedes Original plötzlich leicht. Nachdem Sie eine Bearbeitung
 
 Behalten Sie eine bequeme Lernlektüre daneben, um im Schwung zu bleiben. Wenn das Original jede Sitzung in satzweises Übersetzen verwandelt, legen Sie es beiseite und kehren Sie später zurück. Das ist eine Entscheidung über das Buch, kein Urteil über Ihr Deutsch.
 
-Wenn Sie bereit für Originale sind, sehen Sie sich unsere Leiter [kurzer deutscher Bücher an, mit denen Sie wie ein Berliner lesen](https://lucernaread.com/landing/blog/read-like-a-berliner-7-short-german-books). Denselben Ansatz in einer anderen Sprache zeigt unser Leitfaden zu [spanischen Lernlektüren](https://lucernaread.com/landing/blog/spanish-graded-readers-a1-a2-b1).
+Wenn Sie bereit für Originale sind, sehen Sie sich unsere Leiter [kurzer deutscher Bücher an, mit denen Sie wie ein Berliner lesen](https://lucernaread.com/landing/blog/read-like-a-berliner-7-short-german-books). Denselben Ansatz in einer anderen Sprache zeigen unsere Leitfäden zu [spanischen Lernlektüren](https://lucernaread.com/landing/blog/spanish-graded-readers-a1-a2-b1) und [italienischen Lernlektüren](https://lucernaread.com/landing/blog/italian-graded-readers-a1-a2-b1).
 
 ---
 

@@ -83,7 +83,7 @@ Ningún nivel hace que todos los originales sean de pronto fáciles. Después de
 
 Mantén a mano una lectura graduada cómoda para conservar el impulso. Si el original convierte cada sesión en una traducción frase por frase, déjalo apartado y vuelve más tarde. Es una elección sobre el libro, no un veredicto sobre tu alemán.
 
-Cuando estés listo para los originales, mira nuestra escalera de [libros cortos en alemán para leer como un berlinés](https://lucernaread.com/landing/blog/read-like-a-berliner-7-short-german-books). Para el mismo enfoque en otro idioma, mira nuestra guía de [lecturas graduadas en español](https://lucernaread.com/landing/blog/spanish-graded-readers-a1-a2-b1).
+Cuando estés listo para los originales, mira nuestra escalera de [libros cortos en alemán para leer como un berlinés](https://lucernaread.com/landing/blog/read-like-a-berliner-7-short-german-books). Para el mismo enfoque en otro idioma, mira nuestras guías de [lecturas graduadas en español](https://lucernaread.com/landing/blog/spanish-graded-readers-a1-a2-b1) y [lecturas graduadas en italiano](https://lucernaread.com/landing/blog/italian-graded-readers-a1-a2-b1).
 
 ---
 

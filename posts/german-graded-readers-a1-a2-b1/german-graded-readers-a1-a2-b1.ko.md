@@ -83,7 +83,7 @@ Lucerna는 EPUB, PDF, TXT 가져오기를 지원하지만, 이런 상업용 단�
 
 추진력을 유지하려면 곁에 편한 단계별 리더를 함께 두세요. 원작이 매번의 읽기를 문장 단위 번역으로 바꾼다면, 일단 내려놓고 나중에 돌아오세요. 그것은 책에 대한 선택이지, 당신의 독일어에 대한 판결이 아닙니다.
 
-원작을 읽을 준비가 되면 [베를린 사람처럼 읽는 짧은 독일어 책 사다리](https://lucernaread.com/landing/blog/read-like-a-berliner-7-short-german-books)를 보세요. 같은 접근법을 다른 언어로 보려면 [스페인어 단계별 리더 가이드](https://lucernaread.com/landing/blog/spanish-graded-readers-a1-a2-b1)가 있습니다.
+원작을 읽을 준비가 되면 [베를린 사람처럼 읽는 짧은 독일어 책 사다리](https://lucernaread.com/landing/blog/read-like-a-berliner-7-short-german-books)를 보세요. 같은 접근법을 다른 언어로 보려면 [스페인어 단계별 리더 가이드](https://lucernaread.com/landing/blog/spanish-graded-readers-a1-a2-b1)와 [이탈리아어 단계별 리더 가이드](https://lucernaread.com/landing/blog/italian-graded-readers-a1-a2-b1)가 있습니다.
 
 ---
 

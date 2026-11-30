@@ -83,7 +83,7 @@ LucernaはEPUB、PDF、TXTの取り込みに対応しますが、これらの市
 
 勢いを保つため、手元に快適なグレーデッドリーダーも置いてください。原作が毎回の読書を一文ずつの翻訳に変えてしまうなら、いったん置いて、後で戻ってください。それは本についての選択であり、あなたのドイツ語への判定ではありません。
 
-原作の準備ができたら、[ベルリン人のように読むための短いドイツ語の本の梯子](https://lucernaread.com/landing/blog/read-like-a-berliner-7-short-german-books)を見てください。同じ考え方を別の言語で見るなら、[スペイン語グレーデッドリーダーのガイド](https://lucernaread.com/landing/blog/spanish-graded-readers-a1-a2-b1)があります。
+原作の準備ができたら、[ベルリン人のように読むための短いドイツ語の本の梯子](https://lucernaread.com/landing/blog/read-like-a-berliner-7-short-german-books)を見てください。同じ考え方を別の言語で見るなら、[スペイン語グレーデッドリーダーのガイド](https://lucernaread.com/landing/blog/spanish-graded-readers-a1-a2-b1)と[イタリア語グレーデッドリーダーのガイド](https://lucernaread.com/landing/blog/italian-graded-readers-a1-a2-b1)があります。
 
 ---
 
