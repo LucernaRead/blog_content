@@ -1,6 +1,6 @@
 ---
-title: "Livros em espanhol para iniciantes: os primeiros livros que valem a pena ler"
-excerpt: "Escolha o seu primeiro livro em espanhol pelo tipo, não pela fama: uma novela para aprendizes, um leitor bilíngue e duas histórias familiares em tradução — cada edição verificada, cada uma com uma função."
+title: "Livros em espanhol para iniciantes: Pobre Ana e mais três primeiros livros"
+excerpt: "Escolha seu primeiro livro em espanhol pelo tipo, não pela fama: uma novela para aprendizes, um leitor bilíngue e duas histórias familiares em tradução — cada edição verificada."
 publishedAt: "2026-10-11"
 draft: false
 cover: cover.jpg

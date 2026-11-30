@@ -83,7 +83,7 @@ Lucerna 支援匯入 EPUB、PDF 和 TXT，但它不提供這些商業分級讀�
 
 手邊留一本讀得順的分級讀物保持節奏。如果原著讓每次閱讀都變成逐句翻譯，先放下，過段時間再回來。這是對這本書的選擇，不是對你德語水平的判決。
 
-準備好讀原著時，看看我們的書單：[像柏林人一樣讀：7 本短篇德語書](https://lucernaread.com/landing/blog/read-like-a-berliner-7-short-german-books)。想看同一種方法用在另一門語言上，見我們的[西班牙語分級讀物指南](https://lucernaread.com/landing/blog/spanish-graded-readers-a1-a2-b1)。
+準備好讀原著時，看看我們的書單：[像柏林人一樣讀：7 本短篇德語書](https://lucernaread.com/landing/blog/read-like-a-berliner-7-short-german-books)。想看同一種方法用在另一門語言上，見我們的[西班牙語分級讀物指南](https://lucernaread.com/landing/blog/spanish-graded-readers-a1-a2-b1)和[意大利語分級讀物指南](https://lucernaread.com/landing/blog/italian-graded-readers-a1-a2-b1)。
 
 ---
 

@@ -83,7 +83,7 @@ No level makes every original suddenly easy. After finishing an adaptation, samp
 
 Keep a comfortable graded reader alongside it. If the original turns every session into sentence-by-sentence translation, put it aside and return later. That is a choice about the book, not a verdict on your German.
 
-When you are ready for originals, see our ladder of [short German books to read like a Berliner](https://lucernaread.com/landing/blog/read-like-a-berliner-7-short-german-books). For the same approach in another language, see our guide to [Spanish graded readers](https://lucernaread.com/landing/blog/spanish-graded-readers-a1-a2-b1).
+When you are ready for originals, see our ladder of [short German books to read like a Berliner](https://lucernaread.com/landing/blog/read-like-a-berliner-7-short-german-books). For the same approach in another language, see our guides to [Spanish graded readers](https://lucernaread.com/landing/blog/spanish-graded-readers-a1-a2-b1) and [Italian graded readers](https://lucernaread.com/landing/blog/italian-graded-readers-a1-a2-b1).
 
 ---
 

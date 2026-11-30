@@ -83,7 +83,7 @@ Lucerna принимает импорт EPUB, PDF и TXT, но не постав
 
 Держите рядом удобную адаптированную книгу, чтобы сохранять темп. Если оригинал превращает каждое занятие в перевод по предложениям, отложите его и вернитесь позже. Это выбор о книге, а не приговор вашему немецкому.
 
-Когда будете готовы к оригиналам, посмотрите нашу лестницу [коротких немецких книг, чтобы читать как берлинец](https://lucernaread.com/landing/blog/read-like-a-berliner-7-short-german-books). Тот же подход в другом языке — в нашем руководстве по [адаптированным книгам на испанском](https://lucernaread.com/landing/blog/spanish-graded-readers-a1-a2-b1).
+Когда будете готовы к оригиналам, посмотрите нашу лестницу [коротких немецких книг, чтобы читать как берлинец](https://lucernaread.com/landing/blog/read-like-a-berliner-7-short-german-books). Тот же подход в другом языке — в наших руководствах по [адаптированным книгам на испанском](https://lucernaread.com/landing/blog/spanish-graded-readers-a1-a2-b1) и [на итальянском](https://lucernaread.com/landing/blog/italian-graded-readers-a1-a2-b1).
 
 ---
 

@@ -1,6 +1,6 @@
 ---
-title: "Libros en español para principiantes: los primeros libros que vale la pena leer"
-excerpt: "Elige tu primer libro en español por tipo, no por fama: una novela para estudiantes, un lector bilingüe y dos historias conocidas en traducción, cada edición verificada y cada una con una función."
+title: "Libros en español para principiantes: Pobre Ana y tres primeros libros más"
+excerpt: "Elige tu primer libro en español por tipo, no por fama: una novela para estudiantes, un lector bilingüe y dos historias conocidas en traducción, cada edición verificada."
 publishedAt: "2026-10-11"
 draft: false
 cover: cover.jpg

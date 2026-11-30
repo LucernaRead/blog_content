@@ -1,6 +1,6 @@
 ---
-title: "Libri in spagnolo per principianti: i primi libri che vale la pena leggere"
-excerpt: "Scegli il tuo primo libro in spagnolo per tipo, non per fama: un romanzo breve per studenti, un lettore bilingue e due storie familiari in traduzione — ogni edizione verificata, ognuna con un compito."
+title: "Libri in spagnolo per principianti: Pobre Ana e altri tre primi libri"
+excerpt: "Scegli il tuo primo libro in spagnolo per tipo, non per fama: un romanzo breve per studenti, un lettore bilingue e due storie familiari in traduzione — ogni edizione verificata."
 publishedAt: "2026-10-11"
 draft: false
 cover: cover.jpg

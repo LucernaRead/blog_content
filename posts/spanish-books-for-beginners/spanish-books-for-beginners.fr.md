@@ -1,6 +1,6 @@
 ---
-title: "Livres en espagnol pour débutants : les premiers livres qui valent la peine"
-excerpt: "Choisissez votre premier livre en espagnol par type, pas par célébrité : un roman pour apprenants, un lecteur bilingue, et deux histoires familières en traduction — chaque édition vérifiée, chacune avec un rôle."
+title: "Livres en espagnol pour débutants : Pobre Ana et trois autres premiers livres"
+excerpt: "Choisissez votre premier livre en espagnol par type, pas par célébrité : un roman pour apprenants, un lecteur bilingue et deux histoires familières — chaque édition vérifiée."
 publishedAt: "2026-10-11"
 draft: false
 cover: cover.jpg

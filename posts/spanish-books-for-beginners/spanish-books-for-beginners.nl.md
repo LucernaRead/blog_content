@@ -1,6 +1,6 @@
 ---
-title: "Spaanse boeken voor beginners: de eerste boeken die de moeite waard zijn"
-excerpt: "Kies je eerste Spaanse boek op soort, niet op roem: een novelle voor leerders, een tweetalige reader en twee vertrouwde verhalen in vertaling — elke editie gecontroleerd, elk met een eigen taak."
+title: "Spaanse boeken voor beginners: Pobre Ana en drie andere eerste boeken"
+excerpt: "Kies je eerste Spaanse boek op soort, niet op roem: een novelle voor leerders, een tweetalige reader en twee vertrouwde verhalen in vertaling — elke editie gecontroleerd."
 publishedAt: "2026-10-11"
 draft: false
 cover: cover.jpg
