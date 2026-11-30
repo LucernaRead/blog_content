@@ -2,6 +2,90 @@
   "generatedBy": "lint.mjs",
   "posts": [
     {
+      "dir": "korean-audiobooks-for-beginners",
+      "publishedAt": "2026-11-30",
+      "cover": "cover.jpg",
+      "coverCredit": "Kim Hong-do, Ssireum",
+      "coverLicense": "public-domain",
+      "coverSource": "https://commons.wikimedia.org/wiki/File:Danwon_Ssireum.jpg",
+      "coverFocus": "center 40%",
+      "category": "lists",
+      "locales": {
+        "de": {
+          "slug": "korean-audiobooks-for-beginners",
+          "title": "Koreanische Hörbücher für Anfänger: Hören und Lernen",
+          "excerpt": "Wähle ein koreanisches Hörbuch auf deinem Niveau, teste es in zehn Minuten und mache Gehörtes mit dem Hör-Lese-Hör-Kreislauf zu Wörtern, die bleiben.",
+          "draft": false
+        },
+        "en": {
+          "slug": "korean-audiobooks-for-beginners",
+          "title": "Korean Audiobooks for Beginners: How to Listen and Learn",
+          "excerpt": "Pick a Korean audiobook at your level, test it in ten minutes, and use a listen-read-listen loop to turn what you hear into words you keep.",
+          "draft": false
+        },
+        "es": {
+          "slug": "korean-audiobooks-for-beginners",
+          "title": "Audiolibros en coreano para principiantes: escuchar y aprender",
+          "excerpt": "Elige un audiolibro en coreano a tu nivel, pruébalo en diez minutos y convierte lo que oyes en palabras que se quedan con el ciclo escuchar-leer-escuchar.",
+          "draft": false
+        },
+        "fr": {
+          "slug": "korean-audiobooks-for-beginners",
+          "title": "Livres audio coréens pour débutants : écouter et apprendre",
+          "excerpt": "Choisis un livre audio coréen à ton niveau, teste-le en dix minutes, et transforme ce que tu entends en mots que tu gardes grâce à la boucle écouter-lire-écouter.",
+          "draft": false
+        },
+        "it": {
+          "slug": "korean-audiobooks-for-beginners",
+          "title": "Audiolibri coreani per principianti: ascoltare e imparare",
+          "excerpt": "Scegli un audiolibro coreano al tuo livello, provalo in dieci minuti, e trasforma ciò che senti in parole che restano con il ciclo ascolta-leggi-ascolta.",
+          "draft": false
+        },
+        "ja": {
+          "slug": "korean-audiobooks-for-beginners",
+          "title": "韓国語オーディオブック入門：聴いて学ぶ方法",
+          "excerpt": "自分のレベルに合った韓国語オーディオブックを選び、10分で試し、聴く・読む・聴くの循環で聞いた単語を自分のものにする。",
+          "draft": false
+        },
+        "ko": {
+          "slug": "korean-audiobooks-for-beginners",
+          "title": "한국어 오디오북 입문: 듣고 배우는 법",
+          "excerpt": "수준에 맞는 한국어 오디오북을 고르고, 10분 테스트로 맞는지 확인한 뒤, 듣기-읽기-듣기 순환으로 들은 단어를 내 것으로 만드세요.",
+          "draft": false
+        },
+        "nl": {
+          "slug": "korean-audiobooks-for-beginners",
+          "title": "Koreaanse luisterboeken voor beginners: luisteren en leren",
+          "excerpt": "Kies een Koreaans luisterboek op jouw niveau, test het in tien minuten, en verander wat je hoort in woorden die blijven met de luisteren-lezen-luisteren-lus.",
+          "draft": false
+        },
+        "pt": {
+          "slug": "korean-audiobooks-for-beginners",
+          "title": "Audiolivros em coreano para iniciantes: ouvir e aprender",
+          "excerpt": "Escolhe um audiolivro em coreano ao teu nível, testa-o em dez minutos e transforma o que ouves em palavras que ficam com o ciclo ouvir-ler-ouvir.",
+          "draft": false
+        },
+        "ru": {
+          "slug": "korean-audiobooks-for-beginners",
+          "title": "Аудиокниги на корейском для начинающих: слушать и учиться",
+          "excerpt": "Выбери аудиокнигу на корейском под свой уровень, проверь её за десять минут и преврати услышанное в слова, которые останутся, с циклом «слушай — читай — слушай».",
+          "draft": false
+        },
+        "zh-HK": {
+          "slug": "korean-audiobooks-for-beginners",
+          "title": "韓語有聲書入門：點聽，點學",
+          "excerpt": "揀一本啱你程度嘅韓語有聲書，用十分鐘試出佢啱唔啱，再用聽-讀-聽循環將聽到嘅詞留低。",
+          "draft": false
+        },
+        "zh": {
+          "slug": "korean-audiobooks-for-beginners",
+          "title": "韩语有声书入门：怎么听，怎么学",
+          "excerpt": "挑一本合你水平的韩语有声书，十分钟测出它合不合适，再用听-读-听循环把听到的词留下来。",
+          "draft": false
+        }
+      }
+    },
+    {
       "dir": "russian-audiobooks-for-beginners",
       "publishedAt": "2026-11-29",
       "cover": "cover.jpg",
