@@ -2,6 +2,90 @@
   "generatedBy": "lint.mjs",
   "posts": [
     {
+      "dir": "best-apps-to-read-books-in-a-foreign-language",
+      "publishedAt": "2026-12-01",
+      "cover": "cover.jpg",
+      "coverCredit": "James Jebusa Shannon, Woman Reading a Book on a Beach, c. 1891–96 · Metropolitan Museum of Art",
+      "coverLicense": "CC0",
+      "coverSource": "https://commons.wikimedia.org/wiki/File:Woman_Reading_a_Book_on_a_Beach_MET_224955.jpg",
+      "coverFocus": "center 40%",
+      "category": "tools",
+      "locales": {
+        "de": {
+          "slug": "best-apps-to-read-books-in-a-foreign-language",
+          "title": "Die besten Apps, um Bücher in einer Fremdsprache zu lesen",
+          "excerpt": "Sieben Lese-Apps, gemessen an einer Frage: Welche passt zu den Büchern, die Sie wirklich lesen? Preise und Limits geprüft am 1. Dezember 2026.",
+          "draft": false
+        },
+        "en": {
+          "slug": "best-apps-to-read-books-in-a-foreign-language",
+          "title": "Best Apps to Read Books in a Foreign Language",
+          "excerpt": "Seven reading apps compared on the question that decides it: which one fits the books you actually read? Prices and limits checked 1 December 2026.",
+          "draft": false
+        },
+        "es": {
+          "slug": "best-apps-to-read-books-in-a-foreign-language",
+          "title": "Las mejores apps para leer libros en otro idioma",
+          "excerpt": "Siete apps de lectura comparadas con una sola pregunta: ¿cuál se ajusta a los libros que realmente lees? Precios y límites revisados el 1 de diciembre de 2026.",
+          "draft": false
+        },
+        "fr": {
+          "slug": "best-apps-to-read-books-in-a-foreign-language",
+          "title": "Les meilleures applis pour lire dans une langue étrangère",
+          "excerpt": "Sept applis de lecture comparées à une seule question : laquelle convient aux livres que vous lisez vraiment ? Prix et limites vérifiés le 1er décembre 2026.",
+          "draft": false
+        },
+        "it": {
+          "slug": "best-apps-to-read-books-in-a-foreign-language",
+          "title": "Le migliori app per leggere libri in una lingua straniera",
+          "excerpt": "Sette app di lettura confrontate con una sola domanda: quale si adatta ai libri che leggi davvero? Prezzi e limiti verificati il 1º dicembre 2026.",
+          "draft": false
+        },
+        "ja": {
+          "slug": "best-apps-to-read-books-in-a-foreign-language",
+          "title": "外国語の本を読むアプリ7選",
+          "excerpt": "自分の本が読めるか、調べやすさはどうか、単語はどう残るか、1年いくらか。7つの読書アプリを同じ物差しで比べました。価格と制限は2026年12月1日確認。",
+          "draft": false
+        },
+        "ko": {
+          "slug": "best-apps-to-read-books-in-a-foreign-language",
+          "title": "외국어 책 읽기 앱 7가지 비교",
+          "excerpt": "내 책을 읽을 수 있는지, 모르는 단어를 얼마나 쉽게 찾을 수 있는지, 단어를 어떻게 저장하는지, 1년에 얼마인지. 7개 읽기 앱을 비교했습니다. 가격과 제한은 2026년 12월 1일 확인.",
+          "draft": false
+        },
+        "nl": {
+          "slug": "best-apps-to-read-books-in-a-foreign-language",
+          "title": "De beste apps om boeken in een vreemde taal te lezen",
+          "excerpt": "Zeven leesapps vergeleken aan de hand van één vraag: welke past bij de boeken die je echt leest? Prijzen en limieten gecontroleerd op 1 december 2026.",
+          "draft": false
+        },
+        "pt": {
+          "slug": "best-apps-to-read-books-in-a-foreign-language",
+          "title": "Os melhores apps para ler livros em outra língua",
+          "excerpt": "Sete apps de leitura comparados com uma só pergunta: qual deles serve para os livros que você realmente lê? Preços e limites conferidos em 1 de dezembro de 2026.",
+          "draft": false
+        },
+        "ru": {
+          "slug": "best-apps-to-read-books-in-a-foreign-language",
+          "title": "Лучшие приложения для чтения книг на иностранном языке",
+          "excerpt": "Семь приложений для чтения сравнили по одному вопросу: какое подходит для книг, которые вы действительно читаете? Цены и лимиты проверены 1 декабря 2026 года.",
+          "draft": false
+        },
+        "zh-HK": {
+          "slug": "best-apps-to-read-books-in-a-foreign-language",
+          "title": "外語閱讀 App：七款橫評",
+          "excerpt": "七款外語閱讀 App 同一把尺子量：能不能讀自己的書、查詞幫多少、生詞怎麼辦、一年多少錢。價格與額度 2026 年 12 月 1 日核對。",
+          "draft": false
+        },
+        "zh": {
+          "slug": "best-apps-to-read-books-in-a-foreign-language",
+          "title": "外语阅读 App：七款横评",
+          "excerpt": "七款外语阅读 App 同一把尺子量：能不能读自己的书、查词帮多少、生词怎么办、一年多少钱。价格与额度 2026 年 12 月 1 日核对。",
+          "draft": false
+        }
+      }
+    },
+    {
       "dir": "korean-audiobooks-for-beginners",
       "publishedAt": "2026-11-30",
       "cover": "cover.jpg",
