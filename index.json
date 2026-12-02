@@ -2,6 +2,90 @@
   "generatedBy": "lint.mjs",
   "posts": [
     {
+      "dir": "english-audiobooks-for-beginners",
+      "publishedAt": "2026-12-02",
+      "cover": "cover.jpg",
+      "coverCredit": "Lawrence Alma-Tadema, A Reading from Homer, 1885 · Philadelphia Museum of Art",
+      "coverLicense": "public-domain",
+      "coverSource": "https://commons.wikimedia.org/wiki/File:Sir_Lawrence_Alma-Tadema,_English_(born_Netherlands)_-_A_Reading_from_Homer_-_Google_Art_Project.jpg",
+      "coverFocus": "center 40%",
+      "category": "lists",
+      "locales": {
+        "de": {
+          "slug": "english-audiobooks-for-beginners",
+          "title": "Englische Hörbücher für Anfänger: Hören und lernen",
+          "excerpt": "Wähle ein englisches Hörbuch auf deinem Niveau, teste es in zehn Minuten und verwandle Gehörtes mit der Hör-Lese-Hör-Schleife in Wörter, die bleiben.",
+          "draft": false
+        },
+        "en": {
+          "slug": "english-audiobooks-for-beginners",
+          "title": "English Audiobooks for Beginners: How to Listen and Learn",
+          "excerpt": "Pick an English audiobook at your level, test it in ten minutes, and use a listen-read-listen loop to turn what you hear into words you keep.",
+          "draft": false
+        },
+        "es": {
+          "slug": "english-audiobooks-for-beginners",
+          "title": "Audiolibros en inglés para principiantes: cómo escuchar y aprender",
+          "excerpt": "Elige un audiolibro en inglés a tu nivel, pruébalo en diez minutos y convierte lo que escuchas en palabras que se quedan con el ciclo escuchar-leer-escuchar.",
+          "draft": false
+        },
+        "fr": {
+          "slug": "english-audiobooks-for-beginners",
+          "title": "Livres audio en anglais pour débutants : écouter et apprendre",
+          "excerpt": "Choisissez un livre audio en anglais à votre niveau, testez-le en dix minutes, et transformez ce que vous entendez en mots qui restent grâce à la boucle écouter-lire-écouter.",
+          "draft": false
+        },
+        "it": {
+          "slug": "english-audiobooks-for-beginners",
+          "title": "Audiolibri in inglese per principianti: ascoltare e imparare",
+          "excerpt": "Scegli un audiolibro in inglese al tuo livello, provalo in dieci minuti e trasforma ciò che ascolti in parole che restano con il ciclo ascolta-leggi-ascolta.",
+          "draft": false
+        },
+        "ja": {
+          "slug": "english-audiobooks-for-beginners",
+          "title": "初心者のための英語オーディオブック入門",
+          "excerpt": "自分のレベルに合った英語オーディオブックを選び、10分で試して、聴く・読む・聴くの流れで聞いた単語を定着させよう。",
+          "draft": false
+        },
+        "ko": {
+          "slug": "english-audiobooks-for-beginners",
+          "title": "초보자를 위한 영어 오디오북 입문",
+          "excerpt": "수준에 맞는 영어 오디오북을 골라 10분 만에 테스트하고, 듣기-읽기-듣기 순환으로 들은 단어를 내 것으로 만드세요.",
+          "draft": false
+        },
+        "nl": {
+          "slug": "english-audiobooks-for-beginners",
+          "title": "Engelse luisterboeken voor beginners: luisteren en leren",
+          "excerpt": "Kies een Engels luisterboek op jouw niveau, test het in tien minuten en verander wat je hoort in woorden die blijven met de luister-lees-luistercyclus.",
+          "draft": false
+        },
+        "pt": {
+          "slug": "english-audiobooks-for-beginners",
+          "title": "Audiolivros em inglês para iniciantes: como ouvir e aprender",
+          "excerpt": "Escolha um audiolivro em inglês no seu nível, teste-o em dez minutos e transforme o que ouve em palavras que ficam com o ciclo ouvir-ler-ouvir.",
+          "draft": false
+        },
+        "ru": {
+          "slug": "english-audiobooks-for-beginners",
+          "title": "Аудиокниги на английском для начинающих: как слушать и учиться",
+          "excerpt": "Выберите аудиокнигу на английском по своему уровню, проверьте её за десять минут и превратите услышанное в слова, которые останутся, с помощью цикла «слушать — читать — слушать».",
+          "draft": false
+        },
+        "zh-HK": {
+          "slug": "english-audiobooks-for-beginners",
+          "title": "英語有聲書入門：邊聽邊學",
+          "excerpt": "選一本合你程度的英語有聲書，十分鐘測一測，再用聽讀聽循環把聽到的詞留下來。",
+          "draft": false
+        },
+        "zh": {
+          "slug": "english-audiobooks-for-beginners",
+          "title": "英语有声书入门：边听边学",
+          "excerpt": "选一本合你水平的英语有声书，十分钟测一测，再用听读听循环把听到的词留下来。",
+          "draft": false
+        }
+      }
+    },
+    {
       "dir": "best-apps-to-read-books-in-a-foreign-language",
       "publishedAt": "2026-12-01",
       "cover": "cover.jpg",
