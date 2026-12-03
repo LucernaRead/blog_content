@@ -2,6 +2,90 @@
   "generatedBy": "lint.mjs",
   "posts": [
     {
+      "dir": "learn-a-language-by-listening",
+      "publishedAt": "2026-12-03",
+      "cover": "cover.jpg",
+      "coverCredit": "Nainsukh, Music in the Night: Balwant Singh Listening to Music, 1748",
+      "coverLicense": "public-domain",
+      "coverSource": "https://commons.wikimedia.org/wiki/File:Music_in_the_Night_-_Balwant_Singh_Listening_to_Music.jpg",
+      "coverFocus": "center 40%",
+      "category": "method",
+      "locales": {
+        "de": {
+          "slug": "learn-a-language-by-listening",
+          "title": "Eine Sprache durch Hören lernen: Methode, Test und Leiter",
+          "excerpt": "Hören wirkt, wenn du fast alles verstehst. Ein Zehn-Minuten-Test findet dein Niveau, die Hör-Lese-Hör-Schleife behält die Wörter, und vier Stufen führen dich zu echten Büchern.",
+          "draft": false
+        },
+        "en": {
+          "slug": "learn-a-language-by-listening",
+          "title": "Learn a Language by Listening: Method, Test, Ladder",
+          "excerpt": "Listening works when you can almost follow it. A ten-minute test finds your level, a listen-read-listen loop keeps the words, and a four-stage ladder carries you to real books.",
+          "draft": false
+        },
+        "es": {
+          "slug": "learn-a-language-by-listening",
+          "title": "Aprender un idioma escuchando: método, prueba y escalera",
+          "excerpt": "Escuchar funciona cuando casi todo se entiende. Un test de diez minutos halla tu nivel, el ciclo escucha-lectura-escucha guarda las palabras y cuatro peldaños llevan a los libros.",
+          "draft": false
+        },
+        "fr": {
+          "slug": "learn-a-language-by-listening",
+          "title": "Apprendre une langue en écoutant : méthode, test et progression",
+          "excerpt": "Écouter marche quand on comprend presque tout. Un test de dix minutes trouve votre niveau, la boucle écoute-lecture-écoute garde les mots, et quatre étapes mènent aux vrais livres.",
+          "draft": false
+        },
+        "it": {
+          "slug": "learn-a-language-by-listening",
+          "title": "Imparare una lingua ascoltando: metodo, test e percorso",
+          "excerpt": "Ascoltare funziona quando capisci quasi tutto. Un test di dieci minuti trova il livello, il ciclo ascolto-lettura-ascolto trattiene le parole e quattro gradini portano ai libri.",
+          "draft": false
+        },
+        "ja": {
+          "slug": "learn-a-language-by-listening",
+          "title": "聞いて外国語を学ぶ：テストと4つの段階",
+          "excerpt": "ほぼ聞き取れる音声こそ、聞く力を伸ばす。10分のテストでレベルを測り、聞く・読む・聞くの循環で単語を定着させ、4段階の梯子で本物の本へ。",
+          "draft": false
+        },
+        "ko": {
+          "slug": "learn-a-language-by-listening",
+          "title": "듣기로 배우는 외국어: 수준 테스트와 4단계",
+          "excerpt": "거의 알아들을 수 있을 때 듣기가 실력이 된다. 10분 테스트로 수준을 재고, 듣기-읽기-듣기 순환으로 단어를 남기며, 4단계 사다리로 진짜 책까지 간다.",
+          "draft": false
+        },
+        "nl": {
+          "slug": "learn-a-language-by-listening",
+          "title": "Een taal leren door te luisteren: methode, test en ladder",
+          "excerpt": "Luisteren werkt als je bijna alles verstaat. Een test van tien minuten vindt je niveau, een luister-lees-luisterlus houdt woorden vast en vier treden brengen je bij echte boeken.",
+          "draft": false
+        },
+        "pt": {
+          "slug": "learn-a-language-by-listening",
+          "title": "Aprender um idioma ouvindo: método, teste e escada",
+          "excerpt": "Ouvir funciona quando quase tudo se entende. Um teste de dez minutos acha o seu nível, o ciclo ouvir-ler-ouvir guarda as palavras e quatro degraus levam aos livros de verdade.",
+          "draft": false
+        },
+        "ru": {
+          "slug": "learn-a-language-by-listening",
+          "title": "Учить язык на слух: метод, тест и лестница",
+          "excerpt": "Слушание работает, когда понятно почти всё. Десятиминутный тест находит ваш уровень, цикл «слушай-читай-слушай» сохраняет слова, а лестница ведёт к настоящим книгам.",
+          "draft": false
+        },
+        "zh-HK": {
+          "slug": "learn-a-language-by-listening",
+          "title": "靠聽學會一門語言：方法、測試與階梯",
+          "excerpt": "聽得懂七八成，聽力先至有效。一個十分鐘測試定水平，聽讀聽循環留住生詞，四級階梯帶你走向真書。",
+          "draft": false
+        },
+        "zh": {
+          "slug": "learn-a-language-by-listening",
+          "title": "靠听学会一门语言：方法、测试与阶梯",
+          "excerpt": "听得懂七八成，听力才有效。一个十分钟测试定水平，听读听循环留住生词，四级阶梯带你走向真书。",
+          "draft": false
+        }
+      }
+    },
+    {
       "dir": "english-audiobooks-for-beginners",
       "publishedAt": "2026-12-02",
       "cover": "cover.jpg",
