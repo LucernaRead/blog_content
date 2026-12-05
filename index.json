@@ -2,6 +2,90 @@
   "generatedBy": "lint.mjs",
   "posts": [
     {
+      "dir": "best-podcasts-to-learn-spanish",
+      "publishedAt": "2026-12-05",
+      "cover": "cover.jpg",
+      "coverCredit": "Joaquín Sorolla, Sewing the Sail, 1896 · Galleria Internazionale d'Arte Moderna, Venice",
+      "coverLicense": "public-domain",
+      "coverSource": "https://commons.wikimedia.org/wiki/File:Sewing_the_Sail_by_Joaqu%C3%ADn_Sorolla_y_Bastida,_1896.jpg",
+      "coverFocus": "center 40%",
+      "category": "lists",
+      "locales": {
+        "de": {
+          "slug": "best-podcasts-to-learn-spanish",
+          "title": "Die besten Podcasts zum Spanischlernen: 10 Sendungen nach Niveau",
+          "excerpt": "Zehn spanische Podcasts, die noch erscheinen, nach Niveau sortiert, mit Zehn-Minuten-Test und Hör-Lese-Hör-Schleife, die Gehörtes in bleibende Wörter verwandelt.",
+          "draft": false
+        },
+        "en": {
+          "slug": "best-podcasts-to-learn-spanish",
+          "title": "Best Podcasts to Learn Spanish: 10 Shows by Level",
+          "excerpt": "Ten Spanish podcasts that still publish, sorted by level, with a ten-minute test for your level and a listen-read-listen loop that turns one episode into words that stick.",
+          "draft": false
+        },
+        "es": {
+          "slug": "best-podcasts-to-learn-spanish",
+          "title": "Los mejores pódcasts para aprender español: 10 programas por nivel",
+          "excerpt": "Diez pódcasts en español que siguen publicando, ordenados por nivel, con una prueba de diez minutos y un ciclo escuchar-leer-escuchar que convierte lo oído en palabras que quedan.",
+          "draft": false
+        },
+        "fr": {
+          "slug": "best-podcasts-to-learn-spanish",
+          "title": "Les meilleurs podcasts pour apprendre l'espagnol : 10 émissions par niveau",
+          "excerpt": "Dix podcasts d’espagnol encore actifs, classés par niveau, avec un test de dix minutes et une boucle écouter-lire-écouter qui transforme ce que vous entendez en mots retenus.",
+          "draft": false
+        },
+        "it": {
+          "slug": "best-podcasts-to-learn-spanish",
+          "title": "I migliori podcast per imparare lo spagnolo: 10 programmi per livello",
+          "excerpt": "Dieci podcast di spagnolo ancora attivi, divisi per livello, con un test di dieci minuti e un ciclo ascolta-leggi-ascolta che trasforma ciò che senti in parole che restano.",
+          "draft": false
+        },
+        "ja": {
+          "slug": "best-podcasts-to-learn-spanish",
+          "title": "スペイン語学習におすすめのポッドキャスト10選",
+          "excerpt": "今も更新が続くスペイン語ポッドキャスト10番組をレベル別に紹介。自分のレベルに合う回を見分ける10分テストと、聞いた言葉を定着させる「聞く・読む・聞く」学習法もあわせて解説します。",
+          "draft": false
+        },
+        "ko": {
+          "slug": "best-podcasts-to-learn-spanish",
+          "title": "스페인어 학습에 좋은 팟캐스트 10선",
+          "excerpt": "지금도 업데이트되는 스페인어 팟캐스트 10개를 수준별로 정리했습니다. 내 수준에 맞는 회차를 가리는 10분 테스트와 듣기·읽기·듣기 학습법도 함께 소개합니다.",
+          "draft": false
+        },
+        "nl": {
+          "slug": "best-podcasts-to-learn-spanish",
+          "title": "De beste podcasts om Spaans te leren: 10 shows per niveau",
+          "excerpt": "Tien Spaanse podcasts die nog verschijnen, gesorteerd per niveau, met een test van tien minuten en een luister-lees-luisterlus die van gehoord materiaal blijvende woorden maakt.",
+          "draft": false
+        },
+        "pt": {
+          "slug": "best-podcasts-to-learn-spanish",
+          "title": "Os melhores podcasts para aprender espanhol: 10 programas por nível",
+          "excerpt": "Dez podcasts de espanhol ainda ativos, organizados por nível, com um teste de dez minutos e um ciclo ouvir-ler-ouvir que transforma o que você ouve em palavras que ficam.",
+          "draft": false
+        },
+        "ru": {
+          "slug": "best-podcasts-to-learn-spanish",
+          "title": "Лучшие подкасты для изучения испанского: 10 шоу по уровням",
+          "excerpt": "Десять подкастов на испанском, которые выходят до сих пор, по уровням: десятиминутный тест и цикл «слушай, читай, слушай», который превращает услышанное в слова, которые остаются.",
+          "draft": false
+        },
+        "zh-HK": {
+          "slug": "best-podcasts-to-learn-spanish",
+          "title": "學西班牙語最好的播客：按級別選 10 檔",
+          "excerpt": "10 檔仍在更新的西班牙語播客，按級別排好；再加一個十分鐘測試，判斷一集是否合你的級別，以及聽讀聽循環，把聽到的變成留下的詞。",
+          "draft": false
+        },
+        "zh": {
+          "slug": "best-podcasts-to-learn-spanish",
+          "title": "学西班牙语最好的播客：按级别选 10 档",
+          "excerpt": "10 档仍在更新的西班牙语播客，按级别排好；再加一个十分钟测试，判断一集是否合你的级别，以及听读听循环，把听到的变成留下的词。",
+          "draft": false
+        }
+      }
+    },
+    {
       "dir": "learn-a-language-by-listening",
       "publishedAt": "2026-12-03",
       "cover": "cover.jpg",
