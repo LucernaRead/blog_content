@@ -2,6 +2,90 @@
   "generatedBy": "lint.mjs",
   "posts": [
     {
+      "dir": "best-podcasts-to-learn-french",
+      "publishedAt": "2026-12-06",
+      "cover": "cover.jpg",
+      "coverCredit": "Pierre-Auguste Renoir, Dance at Le Moulin de la Galette, 1876 · Musée d'Orsay",
+      "coverLicense": "public-domain",
+      "coverSource": "https://commons.wikimedia.org/wiki/File:Auguste_Renoir_-_Dance_at_Le_Moulin_de_la_Galette_-_Google_Art_Project.jpg",
+      "coverFocus": "center 40%",
+      "category": "lists",
+      "locales": {
+        "de": {
+          "slug": "best-podcasts-to-learn-french",
+          "title": "Die 10 besten Podcasts zum Französischlernen nach Niveau",
+          "excerpt": "Zehn französische Podcasts, die noch erscheinen, sortiert nach Niveau — mit einem Zehn-Minuten-Test und einem Hör-Lese-Hör-Kreislauf, der aus Folgen Wörter macht, die bleiben.",
+          "draft": false
+        },
+        "en": {
+          "slug": "best-podcasts-to-learn-french",
+          "title": "Best Podcasts to Learn French: 10 Shows by Level",
+          "excerpt": "Ten French podcasts that still publish, sorted by level, with a ten-minute test for your level and a listen-read-listen loop that turns one episode into words that stick.",
+          "draft": false
+        },
+        "es": {
+          "slug": "best-podcasts-to-learn-french",
+          "title": "Los 10 mejores pódcasts para aprender francés, por nivel",
+          "excerpt": "Diez pódcasts de francés en publicación, ordenados por nivel, con una prueba de diez minutos y un ciclo escuchar-leer-escuchar que convierte un episodio en palabras que se quedan.",
+          "draft": false
+        },
+        "fr": {
+          "slug": "best-podcasts-to-learn-french",
+          "title": "Les 10 meilleurs podcasts pour apprendre le français, par niveau",
+          "excerpt": "Dix podcasts de français qui paraissent encore, classés par niveau, avec un test de dix minutes et une boucle écouter-lire-écouter qui transforme un épisode en mots retenus.",
+          "draft": false
+        },
+        "it": {
+          "slug": "best-podcasts-to-learn-french",
+          "title": "I 10 migliori podcast per imparare il francese, per livello",
+          "excerpt": "Dieci podcast francesi in pubblicazione, ordinati per livello, con un test di dieci minuti e un ciclo ascolta-leggi-riascolta che trasforma un episodio in parole che restano.",
+          "draft": false
+        },
+        "ja": {
+          "slug": "best-podcasts-to-learn-french",
+          "title": "フランス語を学ぶポッドキャスト10選：レベル別",
+          "excerpt": "今も配信中のフランス語ポッドキャスト10番組をレベル別に紹介。10分テストと「聴く・読む・聴く」の循環で、1回分を覚えた単語に変える。",
+          "draft": false
+        },
+        "ko": {
+          "slug": "best-podcasts-to-learn-french",
+          "title": "프랑스어 배우기 좋은 팟캐스트 10선: 수준별",
+          "excerpt": "지금도 방송 중인 프랑스어 팟캐스트 10개를 수준별로 소개한다. 10분 테스트와 듣고 읽고 다시 듣는 순환으로 한 회분을 외워지는 단어로 바꾼다.",
+          "draft": false
+        },
+        "nl": {
+          "slug": "best-podcasts-to-learn-french",
+          "title": "De 10 beste podcasts om Frans te leren, per niveau",
+          "excerpt": "Tien Franse podcasts die verschijnen, gesorteerd op niveau, met een test van tien minuten en een luister-lees-luisterlus die van een aflevering woorden maakt die blijven.",
+          "draft": false
+        },
+        "pt": {
+          "slug": "best-podcasts-to-learn-french",
+          "title": "Os 10 melhores podcasts para aprender francês, por nível",
+          "excerpt": "Dez podcasts de francês ainda em publicação, ordenados por nível, com um teste de dez minutos e um ciclo ouvir-ler-ouvir que transforma um episódio em palavras que ficam.",
+          "draft": false
+        },
+        "ru": {
+          "slug": "best-podcasts-to-learn-french",
+          "title": "10 лучших подкастов для изучения французского по уровням",
+          "excerpt": "Десять французских подкастов, которые всё ещё выходят, — по уровням, с десятиминутным тестом и циклом «слушай — читай — слушай», превращающим выпуск в слова, которые остаются.",
+          "draft": false
+        },
+        "zh-HK": {
+          "slug": "best-podcasts-to-learn-french",
+          "title": "學法語最好的播客：按水平選的 10 檔",
+          "excerpt": "10 檔仍在更新的法語播客，按水平分級，附十分鐘水平測試與聽讀聽循環，把一集變成記得住的詞。",
+          "draft": false
+        },
+        "zh": {
+          "slug": "best-podcasts-to-learn-french",
+          "title": "学法语最好的播客：按水平选的 10 档",
+          "excerpt": "10 档仍在更新的法语播客，按水平分级，附十分钟水平测试与听读听循环，把一集变成记得住的词。",
+          "draft": false
+        }
+      }
+    },
+    {
       "dir": "best-podcasts-to-learn-spanish",
       "publishedAt": "2026-12-05",
       "cover": "cover.jpg",
