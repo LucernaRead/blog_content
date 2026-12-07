@@ -1,6 +1,6 @@
 ---
-title: "How to Choose Your First Book in a Foreign Language"
-excerpt: "The right first book does half the work for you. A practical, beginner-friendly guide to picking a book in your target language you'll actually finish."
+title: "Your First Book in a Foreign Language: Start With a Story You Already Know"
+excerpt: "Skip the classic you've always meant to read. The best first book is a story you already know, at a level you can actually read — and one you will finish."
 publishedAt: "2026-06-03"
 draft: false
 cover: cover.jpg

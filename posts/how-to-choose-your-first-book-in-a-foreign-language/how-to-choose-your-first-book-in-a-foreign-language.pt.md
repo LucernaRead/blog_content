@@ -1,6 +1,6 @@
 ---
-title: "Como escolher seu primeiro livro em outro idioma"
-excerpt: "O primeiro livro certo faz metade do trabalho por você. Um guia prático e amigável para iniciantes: como escolher, no seu idioma-alvo, um livro que você realmente vai terminar."
+title: "Seu primeiro livro em outro idioma: comece por uma história que você já conhece"
+excerpt: "Deixe de lado o clássico que você sempre quis ler. O melhor primeiro livro conta uma história que você já conhece, num nível que você realmente consegue ler — e que vai terminar."
 publishedAt: "2026-06-03"
 draft: false
 cover: cover.jpg

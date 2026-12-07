@@ -49,7 +49,7 @@ Dit zijn vertrekpunten, geen boeken waarvan wij beweren ze persoonlijk getest te
 
 **Wat volwassenen kunnen overslaan: tweetalige sets voor kinderen.** Een groot deel van de markt bestaat uit sets zoals Treasure Bay's We Both Read in tweetalige uitgaven — 10 titels voor eerste lezers per set voor 79,90 dollar, ingedeeld van kleuterklas tot groep 6, met Spaans, Chinees, Arabisch of Frans gepaard aan Engels. Ze zijn gemaakt opdat een ouder en een kind om de beurt hardop voorlezen. Een volwassene kan er in nood iets van leren, maar de woordenschat is gekozen voor moedertaalkinderen, de verhalen houden de meeste volwassenen niet vast, en de prijs is bemeten voor klaslokalen, niet voor één leerling.
 
-Let op het patroon van dit format: bijna elk paar bevat Engels. Als je eigen taal geen Engels is, verwacht dan een dunnere kast en Engels als brugtaal — nog een reden waarom de zelfbouwroute hieronder telt.
+Let op het patroon van dit format: bijna elk paar bevat Engels. Als je eigen taal geen Engels is, verwacht dan een dunnere kast en Engels als brugtaal — nog een reden waarom de zelfbouwroute hieronder telt. Als Engels de taal is die je leert, begint onze gids voor [Engelse boeken voor beginners](https://lucernaread.com/landing/blog/english-books-for-beginners) gratis en klimt dan een korte ladder van Roald Dahl naar Steinbeck.
 
 ---
 

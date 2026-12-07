@@ -1,6 +1,6 @@
 ---
-title: "Wie du dein erstes Buch in einer Fremdsprache auswählst"
-excerpt: "Das richtige erste Buch nimmt dir die halbe Arbeit ab. Ein praktischer, anfängerfreundlicher Leitfaden für ein Buch in deiner Zielsprache, das du wirklich zu Ende liest."
+title: "Erstes Buch in einer Fremdsprache: Fang mit einer bekannten Geschichte an"
+excerpt: "Lass den Klassiker liegen, den du schon immer lesen wolltest. Das beste erste Buch erzählt eine Geschichte, die du schon kennst — auf einem Niveau, das du wirklich lesen kannst."
 publishedAt: "2026-06-03"
 draft: false
 cover: cover.jpg

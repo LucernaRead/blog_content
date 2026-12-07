@@ -49,7 +49,7 @@ Son puntos de partida, no libros que afirmemos haber probado personalmente. Los 
 
 **Lo que un adulto puede saltarse: los paquetes bilingües infantiles.** Buena parte del mercado son paquetes como las ediciones bilingües We Both Read de Treasure Bay: 10 títulos de primeros lectores por paquete a 79,90 dólares, clasificados desde preescolar hasta cuarto grado, con español, chino, árabe o francés emparejados con inglés. Están hechos para que un padre y un niño lean en voz alta por turnos. Un adulto puede aprender de uno en un apuro, pero el vocabulario está elegido para niños nativos, las historias rara vez retienen a los adultos y el precio está fijado para aulas, no para un solo estudiante.
 
-Fíjate en el patrón de este formato: casi cada pareja incluye el inglés. Si tu propia lengua no es el inglés, espera un estante más delgado y el inglés como lengua puente: una razón más por la que importa la vía casera de más abajo.
+Fíjate en el patrón de este formato: casi cada pareja incluye el inglés. Si tu propia lengua no es el inglés, espera un estante más delgado y el inglés como lengua puente: una razón más por la que importa la vía casera de más abajo. Si el inglés es el idioma que estás aprendiendo, nuestra guía de [libros de inglés para principiantes](https://lucernaread.com/landing/blog/english-books-for-beginners) empieza gratis y luego sube una escalera corta de Roald Dahl a Steinbeck.
 
 ---
 

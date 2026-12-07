@@ -50,7 +50,7 @@ These are starting points, not books we claim to have personally tested. Edition
 
 **What to skip as an adult: children's bilingual sets.** Much of the market is sets like Treasure Bay's We Both Read bilingual editions — 10 early-reader titles per set at $79.90, graded for pre-kindergarten to grade 4, pairing Spanish, Chinese, Arabic or French with English. They are built for a parent and child taking turns aloud. An adult can learn from one in a pinch, but the vocabulary targets native-speaking children, the stories rarely hold adults, and the price is set for classrooms, not one learner.
 
-Notice the pattern in this format: almost every pair includes English. If your own language is not English, expect a thinner shelf and English as the bridge language — one more reason the self-made route below matters.
+Notice the pattern in this format: almost every pair includes English. If your own language is not English, expect a thinner shelf and English as the bridge language — one more reason the self-made route below matters. If English is the language you're learning, our guide to [English books for beginners](https://lucernaread.com/landing/blog/english-books-for-beginners) starts free, then climbs a short ladder from Roald Dahl to Steinbeck.
 
 ---
 

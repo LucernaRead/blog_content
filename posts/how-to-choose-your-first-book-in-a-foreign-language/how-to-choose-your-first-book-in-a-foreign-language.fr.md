@@ -1,6 +1,6 @@
 ---
-title: "Comment choisir votre premier livre en langue étrangère"
-excerpt: "Le bon premier livre fait la moitié du travail. Un guide pratique et accessible pour choisir, dans votre langue cible, un livre que vous finirez vraiment."
+title: "Premier livre en langue étrangère : une histoire que vous connaissez déjà"
+excerpt: "Laissez de côté le classique que vous vouliez lire depuis toujours. Le meilleur premier livre raconte une histoire que vous connaissez déjà, à un niveau que vous pouvez lire."
 publishedAt: "2026-06-03"
 draft: false
 cover: cover.jpg
