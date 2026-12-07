@@ -2,6 +2,90 @@
   "generatedBy": "lint.mjs",
   "posts": [
     {
+      "dir": "best-podcasts-to-learn-german",
+      "publishedAt": "2026-12-07",
+      "cover": "cover.jpg",
+      "coverCredit": "Wilhelm Leibl, The Village Politicians, 1877 · Wallraf–Richartz Museum, Cologne",
+      "coverLicense": "public-domain",
+      "coverSource": "https://commons.wikimedia.org/wiki/File:Wilhelm_Maria_Hubertus_Leibl_007.jpg",
+      "coverFocus": "center 40%",
+      "category": "lists",
+      "locales": {
+        "de": {
+          "slug": "best-podcasts-to-learn-german",
+          "title": "Die besten Podcasts zum Deutschlernen: 10 Sendungen nach Niveau",
+          "excerpt": "Zehn Deutsch-Podcasts, die noch erscheinen, nach Niveau sortiert, mit einem Zehn-Minuten-Test und einer Hör-Lese-Hör-Schleife.",
+          "draft": false
+        },
+        "en": {
+          "slug": "best-podcasts-to-learn-german",
+          "title": "Best Podcasts to Learn German: 10 Shows by Level",
+          "excerpt": "Ten German podcasts that still publish, sorted by level, with a ten-minute test for your level and a listen-read-listen loop that turns one episode into words that stick.",
+          "draft": false
+        },
+        "es": {
+          "slug": "best-podcasts-to-learn-german",
+          "title": "Los mejores pódcasts para aprender alemán: 10 programas por nivel",
+          "excerpt": "Diez pódcasts de alemán que siguen publicándose, ordenados por nivel, con una prueba de diez minutos y un ciclo de escuchar-leer-escuchar.",
+          "draft": false
+        },
+        "fr": {
+          "slug": "best-podcasts-to-learn-german",
+          "title": "Les meilleurs podcasts pour apprendre l'allemand : 10 émissions par niveau",
+          "excerpt": "Dix podcasts d'allemand toujours publiés, classés par niveau, avec un test de dix minutes et une boucle écouter-lire-écouter.",
+          "draft": false
+        },
+        "it": {
+          "slug": "best-podcasts-to-learn-german",
+          "title": "I migliori podcast per imparare il tedesco: 10 programmi per livello",
+          "excerpt": "Dieci podcast di tedesco ancora in onda, ordinati per livello, con un test di dieci minuti e un ciclo ascolta-leggi-riascolta.",
+          "draft": false
+        },
+        "ja": {
+          "slug": "best-podcasts-to-learn-german",
+          "title": "ドイツ語学習におすすめのポッドキャスト10選",
+          "excerpt": "今も更新中のドイツ語ポッドキャスト10番組をレベル別に紹介。10分テストと「聴く・読む・聴く」ループ付き。",
+          "draft": false
+        },
+        "ko": {
+          "slug": "best-podcasts-to-learn-german",
+          "title": "독일어 학습에 좋은 팟캐스트 10선",
+          "excerpt": "지금도 업데이트되는 독일어 팟캐스트 10개를 수준별로 정리했다. 10분 테스트와 듣기·읽기·듣기 루프도 함께.",
+          "draft": false
+        },
+        "nl": {
+          "slug": "best-podcasts-to-learn-german",
+          "title": "De beste podcasts om Duits te leren: 10 programma's per niveau",
+          "excerpt": "Tien Duitse podcasts die nog verschijnen, gesorteerd op niveau, met een test van tien minuten en een luister-lees-luisterlus.",
+          "draft": false
+        },
+        "pt": {
+          "slug": "best-podcasts-to-learn-german",
+          "title": "Os melhores podcasts para aprender alemão: 10 programas por nível",
+          "excerpt": "Dez podcasts de alemão que continuam a ser publicados, ordenados por nível, com um teste de dez minutos e um ciclo ouvir-ler-ouvir.",
+          "draft": false
+        },
+        "ru": {
+          "slug": "best-podcasts-to-learn-german",
+          "title": "Лучшие подкасты для изучения немецкого: 10 шоу по уровням",
+          "excerpt": "Десять немецких подкастов, которые до сих пор выходят, по уровням, с десятиминутным тестом и циклом «слушай — читай — слушай».",
+          "draft": false
+        },
+        "zh-HK": {
+          "slug": "best-podcasts-to-learn-german",
+          "title": "學德語最好的播客：按級別選 10 檔",
+          "excerpt": "十檔仍在更新的德語播客，按級別排好，附十分鐘水平測試和聽讀聽循環，聽一集就能留下生詞。",
+          "draft": false
+        },
+        "zh": {
+          "slug": "best-podcasts-to-learn-german",
+          "title": "学德语最好的播客：按级别选 10 档",
+          "excerpt": "十档仍在更新的德语播客，按级别排好，附十分钟水平测试和听读听循环，听一集就能留下生词。",
+          "draft": false
+        }
+      }
+    },
+    {
       "dir": "best-podcasts-to-learn-french",
       "publishedAt": "2026-12-06",
       "cover": "cover.jpg",
