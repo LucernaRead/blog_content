@@ -49,7 +49,7 @@ Dies sind Ausgangspunkte, keine Bücher, von denen wir behaupten, sie persönlic
 
 **Was Erwachsene auslassen können: zweisprachige Sets für Kinder.** Ein großer Teil des Marktes sind Sets wie Treasure Bays We Both Read in zweisprachigen Ausgaben — 10 Titel für erste Leser pro Set zu 79,90 US-Dollar, eingestuft von der Vorschule bis zur 4. Klasse, mit Spanisch, Chinesisch, Arabisch oder Französisch im Paar mit Englisch. Sie sind dafür gebaut, dass Eltern und Kind abwechselnd laut vorlesen. Ein Erwachsener kann zur Not daraus lernen, aber der Wortschatz ist für muttersprachliche Kinder gewählt, die Geschichten halten die meisten Erwachsenen nicht, und der Preis ist für Klassenzimmer bemessen, nicht für einen einzelnen Lernenden.
 
-Achten Sie auf das Muster dieses Formats: Fast jedes Paar enthält Englisch. Ist Ihre eigene Sprache nicht Englisch, erwarten Sie ein dünneres Regal und Englisch als Brückensprache — ein Grund mehr, warum der Eigenbau-Weg weiter unten zählt.
+Achten Sie auf das Muster dieses Formats: Fast jedes Paar enthält Englisch. Ist Ihre eigene Sprache nicht Englisch, erwarten Sie ein dünneres Regal und Englisch als Brückensprache — ein Grund mehr, warum der Eigenbau-Weg weiter unten zählt. Wenn Englisch die Sprache ist, die du lernst, beginnt unser Leitfaden zu [englischen Büchern für Anfänger](https://lucernaread.com/landing/blog/english-books-for-beginners) kostenlos und steigt dann eine kurze Leiter von Roald Dahl bis Steinbeck hinauf.
 
 ---
 

@@ -1,6 +1,6 @@
 ---
-title: "Hoe je je eerste boek in een vreemde taal kiest"
-excerpt: "Het juiste eerste boek doet de helft van het werk voor je. Een praktische gids voor beginners: hoe je in je doeltaal een boek kiest dat je echt uitleest."
+title: "Je eerste boek in een vreemde taal: begin met een verhaal dat je al kent"
+excerpt: "Laat de klassieker liggen die je altijd al wilde lezen. Het beste eerste boek vertelt een verhaal dat je al kent, op een niveau dat je echt kunt lezen — en dat je uitleest."
 publishedAt: "2026-06-03"
 draft: false
 cover: cover.jpg

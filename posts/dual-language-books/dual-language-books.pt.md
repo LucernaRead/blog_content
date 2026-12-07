@@ -49,7 +49,7 @@ São pontos de partida, não livros que afirmemos ter testado pessoalmente. Os d
 
 **O que um adulto pode pular: os conjuntos bilíngues infantis.** Boa parte do mercado são conjuntos como as edições bilíngues We Both Read da Treasure Bay — 10 títulos de primeiros leitores por conjunto a 79,90 dólares, classificados da pré-escola à quarta série, com espanhol, chinês, árabe ou francês emparelhados com inglês. Foram feitos para um pai e uma criança lerem em voz alta, em turnos. Um adulto pode aprender com um deles num aperto, mas o vocabulário é escolhido para crianças nativas, as histórias raramente prendem adultos e o preço é fixado para salas de aula, não para um único estudante.
 
-Repare no padrão deste formato: quase todos os pares incluem o inglês. Se a sua própria língua não é o inglês, espere uma prateleira mais fina e o inglês como língua-ponte — mais uma razão para o caminho caseiro abaixo importar.
+Repare no padrão deste formato: quase todos os pares incluem o inglês. Se a sua própria língua não é o inglês, espere uma prateleira mais fina e o inglês como língua-ponte — mais uma razão para o caminho caseiro abaixo importar. Se o inglês é o idioma que você está aprendendo, nosso guia de [livros de inglês para iniciantes](https://lucernaread.com/landing/blog/english-books-for-beginners) começa de graça e depois sobe uma escada curta de Roald Dahl a Steinbeck.
 
 ---
 

@@ -49,7 +49,7 @@ Sono punti di partenza, non libri che affermiamo di aver provato personalmente. 
 
 **Ciò che un adulto può saltare: i cofanetti bilingui per bambini.** Buona parte del mercato sono cofanetti come le edizioni bilingui We Both Read di Treasure Bay — 10 titoli per primi lettori per cofanetto a 79,90 dollari, classificati dalla scuola materna alla quarta elementare, con spagnolo, cinese, arabo o francese appaiati all'inglese. Sono fatti perché un genitore e un bambino leggano ad alta voce a turno. Un adulto può imparare da uno di essi in caso di necessità, ma il vocabolario è scelto per bambini madrelingua, le storie raramente trattengono gli adulti e il prezzo è fissato per le classi, non per un singolo studente.
 
-Nota lo schema di questo formato: quasi ogni coppia include l'inglese. Se la tua lingua non è l'inglese, aspettati uno scaffale più sottile e l'inglese come lingua ponte — una ragione in più perché la via fai-da-te qui sotto conti.
+Nota lo schema di questo formato: quasi ogni coppia include l'inglese. Se la tua lingua non è l'inglese, aspettati uno scaffale più sottile e l'inglese come lingua ponte — una ragione in più perché la via fai-da-te qui sotto conti. Se l'inglese è la lingua che stai imparando, la nostra guida ai [libri inglesi per principianti](https://lucernaread.com/landing/blog/english-books-for-beginners) parte gratis e poi sale una breve scala da Roald Dahl a Steinbeck.
 
 ---
 

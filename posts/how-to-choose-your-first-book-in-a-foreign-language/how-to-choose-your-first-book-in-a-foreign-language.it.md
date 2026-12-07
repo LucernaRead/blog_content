@@ -1,6 +1,6 @@
 ---
-title: "Come scegliere il primo libro in una lingua straniera"
-excerpt: "Il primo libro giusto ti aiuta a fare metà del lavoro: scegliere una lettura che riuscirai davvero a finire."
+title: "Il primo libro in una lingua straniera: comincia da una storia che conosci già"
+excerpt: "Lascia da parte il classico che volevi leggere da sempre. Il miglior primo libro racconta una storia che conosci già, a un livello che puoi davvero leggere — e che finirai."
 publishedAt: "2026-06-03"
 draft: false
 cover: cover.jpg

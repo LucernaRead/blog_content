@@ -49,7 +49,7 @@ Ce sont des points de départ, non des livres que nous prétendons avoir testés
 
 **À éviter en tant qu'adulte : les coffrets bilingues pour enfants.** Une grande partie du marché consiste en coffrets comme les éditions bilingues We Both Read de Treasure Bay — 10 titres de premiers lecteurs par coffret à 79,90 dollars, classés de la maternelle à la quatrième année, appariant l'espagnol, le chinois, l'arabe ou le français avec l'anglais. Ils sont faits pour qu'un parent et un enfant lisent à tour de rôle à voix haute. Un adulte peut y apprendre à la rigueur, mais le vocabulaire est choisi pour des enfants de langue maternelle, les histoires retiennent rarement les adultes, et le prix est fixé pour des classes, pas pour un apprenant seul.
 
-Remarquez le schéma de ce format : presque chaque paire comprend l'anglais. Si votre propre langue n'est pas l'anglais, attendez-vous à un rayon plus mince et à l'anglais comme langue-pont — une raison de plus pour laquelle la voie à faire soi-même, plus bas, compte.
+Remarquez le schéma de ce format : presque chaque paire comprend l'anglais. Si votre propre langue n'est pas l'anglais, attendez-vous à un rayon plus mince et à l'anglais comme langue-pont — une raison de plus pour laquelle la voie à faire soi-même, plus bas, compte. Si l'anglais est la langue que vous apprenez, notre guide des [livres anglais pour débutants](https://lucernaread.com/landing/blog/english-books-for-beginners) commence gratuitement, puis monte une courte échelle de Roald Dahl à Steinbeck.
 
 ---
 
