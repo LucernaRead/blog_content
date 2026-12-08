@@ -2,6 +2,90 @@
   "generatedBy": "lint.mjs",
   "posts": [
     {
+      "dir": "best-podcasts-to-learn-italian",
+      "publishedAt": "2026-12-08",
+      "cover": "cover.jpg",
+      "coverCredit": "Antonello da Messina, St Jerome in His Study, c. 1474 · National Gallery, London",
+      "coverLicense": "public-domain",
+      "coverSource": "https://commons.wikimedia.org/wiki/File:Antonello_da_Messina_-_St_Jerome_in_his_study_-_National_Gallery_London.jpg",
+      "coverFocus": "center 40%",
+      "category": "lists",
+      "locales": {
+        "de": {
+          "slug": "best-podcasts-to-learn-italian",
+          "title": "Die besten Podcasts zum Italienischlernen: 10 Sendungen nach Niveau",
+          "excerpt": "Zehn italienische Podcasts, die noch erscheinen, nach Niveau sortiert, mit einem Zehn-Minuten-Test und einer Hör-Lese-Hör-Schleife, die aus einer Folge Wörter macht, die bleiben.",
+          "draft": false
+        },
+        "en": {
+          "slug": "best-podcasts-to-learn-italian",
+          "title": "Best Podcasts to Learn Italian: 10 Shows by Level",
+          "excerpt": "Ten Italian podcasts that still publish, sorted by level, with a ten-minute test for your level and a listen-read-listen loop that turns one episode into words that stick.",
+          "draft": false
+        },
+        "es": {
+          "slug": "best-podcasts-to-learn-italian",
+          "title": "Los mejores pódcasts para aprender italiano: 10 programas por nivel",
+          "excerpt": "Diez pódcasts de italiano que siguen publicándose, ordenados por nivel, con una prueba de diez minutos y un ciclo de escuchar-leer-escuchar.",
+          "draft": false
+        },
+        "fr": {
+          "slug": "best-podcasts-to-learn-italian",
+          "title": "Les meilleurs podcasts pour apprendre l'italien : 10 émissions par niveau",
+          "excerpt": "Dix podcasts d'italien toujours publiés, classés par niveau, avec un test de dix minutes et une boucle écouter-lire-écouter qui transforme un épisode en mots qui restent.",
+          "draft": false
+        },
+        "it": {
+          "slug": "best-podcasts-to-learn-italian",
+          "title": "I migliori podcast per imparare l'italiano: 10 programmi per livello",
+          "excerpt": "Dieci podcast di italiano ancora in onda, ordinati per livello, con un test di dieci minuti e un ciclo ascolta-leggi-riascolta che trasforma un episodio in parole che restano.",
+          "draft": false
+        },
+        "ja": {
+          "slug": "best-podcasts-to-learn-italian",
+          "title": "イタリア語学習におすすめのポッドキャスト10選",
+          "excerpt": "今も更新中のイタリア語ポッドキャスト10番組をレベル別に紹介。10分テストと「聴く・読む・聴く」ループ付き。",
+          "draft": false
+        },
+        "ko": {
+          "slug": "best-podcasts-to-learn-italian",
+          "title": "이탈리아어 학습에 좋은 팟캐스트 10선",
+          "excerpt": "지금도 업데이트되는 이탈리아어 팟캐스트 10개를 수준별로 정리했다. 10분 테스트와 듣기·읽기·듣기 루프도 함께.",
+          "draft": false
+        },
+        "nl": {
+          "slug": "best-podcasts-to-learn-italian",
+          "title": "De beste podcasts om Italiaans te leren: 10 shows per niveau",
+          "excerpt": "Tien Italiaanse podcasts die nog verschijnen, gesorteerd op niveau, met een test van tien minuten en een luister-lees-luisterlus die van één aflevering woorden maakt die blijven.",
+          "draft": false
+        },
+        "pt": {
+          "slug": "best-podcasts-to-learn-italian",
+          "title": "Os melhores podcasts para aprender italiano: 10 programas por nível",
+          "excerpt": "Dez podcasts de italiano que continuam a ser publicados, ordenados por nível, com um teste de dez minutos e um ciclo ouvir-ler-ouvir.",
+          "draft": false
+        },
+        "ru": {
+          "slug": "best-podcasts-to-learn-italian",
+          "title": "Лучшие подкасты для изучения итальянского: 10 шоу по уровням",
+          "excerpt": "Десять итальянских подкастов, которые до сих пор выходят, по уровням, с десятиминутным тестом и циклом «слушай — читай — слушай».",
+          "draft": false
+        },
+        "zh-HK": {
+          "slug": "best-podcasts-to-learn-italian",
+          "title": "學意大利語最好的播客：按級別選 10 檔",
+          "excerpt": "十檔仍在更新的意大利語播客，按級別排好，附十分鐘水平測試和聽讀聽循環，聽一集就能留下生詞。",
+          "draft": false
+        },
+        "zh": {
+          "slug": "best-podcasts-to-learn-italian",
+          "title": "学意大利语最好的播客：按级别选 10 档",
+          "excerpt": "十档仍在更新的意大利语播客，按级别排好，附十分钟水平测试和听读听循环，听一集就能留下生词。",
+          "draft": false
+        }
+      }
+    },
+    {
       "dir": "best-podcasts-to-learn-german",
       "publishedAt": "2026-12-07",
       "cover": "cover.jpg",
