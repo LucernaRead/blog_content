@@ -2,6 +2,90 @@
   "generatedBy": "lint.mjs",
   "posts": [
     {
+      "dir": "best-podcasts-to-learn-portuguese",
+      "publishedAt": "2026-12-09",
+      "cover": "cover.jpg",
+      "coverCredit": "Columbano Bordalo Pinheiro, O Grupo do Leão, 1885",
+      "coverLicense": "public-domain",
+      "coverSource": "https://commons.wikimedia.org/wiki/File:Grupo_do_Le%C3%A3o_by_Columbano_Bordalo_Pinheiro.jpg",
+      "coverFocus": "center 40%",
+      "category": "lists",
+      "locales": {
+        "de": {
+          "slug": "best-podcasts-to-learn-portuguese",
+          "title": "Portugiesisch lernen mit Podcasts: 10 Sendungen nach Niveau",
+          "excerpt": "Zehn portugiesische Podcasts, die noch erscheinen, nach Niveau sortiert, mit Zehn-Minuten-Test und Hör-Lese-Hör-Schleife, die eine Folge in Wörter verwandelt, die bleiben.",
+          "draft": false
+        },
+        "en": {
+          "slug": "best-podcasts-to-learn-portuguese",
+          "title": "Best Podcasts to Learn Portuguese: 10 Shows by Level",
+          "excerpt": "Ten Portuguese podcasts that still publish, sorted by level, with a ten-minute test for your level and a listen-read-listen loop that turns one episode into words that stick.",
+          "draft": false
+        },
+        "es": {
+          "slug": "best-podcasts-to-learn-portuguese",
+          "title": "Aprender portugués con pódcasts: 10 programas por nivel",
+          "excerpt": "Diez pódcasts en portugués que siguen publicando, por nivel, con una prueba de diez minutos y un bucle escuchar-leer-escuchar que convierte un episodio en palabras que se quedan.",
+          "draft": false
+        },
+        "fr": {
+          "slug": "best-podcasts-to-learn-portuguese",
+          "title": "Apprendre le portugais en podcast : 10 émissions par niveau",
+          "excerpt": "Dix podcasts en portugais qui publient encore, classés par niveau, avec un test de dix minutes et une boucle écouter-lire-écouter qui transforme un épisode en mots qui restent.",
+          "draft": false
+        },
+        "it": {
+          "slug": "best-podcasts-to-learn-portuguese",
+          "title": "Imparare il portoghese con i podcast: 10 programmi per livello",
+          "excerpt": "Dieci podcast in portoghese che pubblicano ancora, per livello, con un test di dieci minuti e un ciclo ascolta-leggi-ascolta che trasforma un episodio in parole che restano.",
+          "draft": false
+        },
+        "ja": {
+          "slug": "best-podcasts-to-learn-portuguese",
+          "title": "ポルトガル語ポッドキャスト10選：レベル別",
+          "excerpt": "今も更新中のポルトガル語ポッドキャスト10本をレベル別に紹介。10分テストと「聴く・読む・聴く」ループで、1回分を定着する単語に変える。",
+          "draft": false
+        },
+        "ko": {
+          "slug": "best-podcasts-to-learn-portuguese",
+          "title": "포르투갈어 팟캐스트 10선: 수준별 추천",
+          "excerpt": "지금도 업데이트되는 포르투갈어 팟캐스트 10개를 수준별로 정리했다. 10분 테스트와 듣기-읽기-듣기 루프로 한 회분을 오래 남는 단어로 바꾼다.",
+          "draft": false
+        },
+        "nl": {
+          "slug": "best-podcasts-to-learn-portuguese",
+          "title": "Portugees leren met podcasts: 10 shows per niveau",
+          "excerpt": "Tien Portugese podcasts die nog verschijnen, per niveau, met een test van tien minuten en een luister-lees-luisterlus die van één aflevering woorden maakt die blijven hangen.",
+          "draft": false
+        },
+        "pt": {
+          "slug": "best-podcasts-to-learn-portuguese",
+          "title": "Aprender português com podcasts: 10 programas por nível",
+          "excerpt": "Dez podcasts em português que ainda publicam, ordenados por nível, com um teste de dez minutos e um ciclo ouvir-ler-ouvir que transforma um episódio em palavras que ficam.",
+          "draft": false
+        },
+        "ru": {
+          "slug": "best-podcasts-to-learn-portuguese",
+          "title": "Португальский по подкастам: 10 шоу по уровням",
+          "excerpt": "Десять подкастов на португальском, которые выходят, по уровням, с десятиминутным тестом и циклом «слушай — читай — слушай», который превращает выпуск в слова, которые запоминаются.",
+          "draft": false
+        },
+        "zh-HK": {
+          "slug": "best-podcasts-to-learn-portuguese",
+          "title": "學葡語的10個播客：按程度揀",
+          "excerpt": "十檔仍在更新的葡語播客，按程度分級，附十分鐘測程度法與聽讀聽循環，把一集變成記得住的詞。",
+          "draft": false
+        },
+        "zh": {
+          "slug": "best-podcasts-to-learn-portuguese",
+          "title": "学葡语的10个播客：按水平选",
+          "excerpt": "十档仍在更新的葡语播客，按水平分级，附十分钟测水平法与听读听循环，把一集变成记得住的词。",
+          "draft": false
+        }
+      }
+    },
+    {
       "dir": "best-podcasts-to-learn-italian",
       "publishedAt": "2026-12-08",
       "cover": "cover.jpg",
