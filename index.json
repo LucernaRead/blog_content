@@ -2,6 +2,90 @@
   "generatedBy": "lint.mjs",
   "posts": [
     {
+      "dir": "best-podcasts-to-learn-japanese",
+      "publishedAt": "2026-12-10",
+      "cover": "cover.jpg",
+      "coverCredit": "Katsushika Hokusai, Woman Reading a Letter, Edo period · Cincinnati Art Museum",
+      "coverLicense": "public-domain",
+      "coverSource": "https://commons.wikimedia.org/wiki/File:'Woman_Reading_a_Letter'_painting_by_Katsushika_Hokusai,_Cincinnati_Art_Museum.JPG",
+      "coverFocus": "center 40%",
+      "category": "lists",
+      "locales": {
+        "de": {
+          "slug": "best-podcasts-to-learn-japanese",
+          "title": "Japanisch lernen mit Podcasts: 10 Sendungen nach Niveau",
+          "excerpt": "Zehn japanische Podcasts, die noch erscheinen, nach JLPT-Niveau sortiert, mit einem Zehn-Minuten-Test für dein Niveau und einer Hör-Lese-Hör-Schleife, die Wörter haften lässt.",
+          "draft": false
+        },
+        "en": {
+          "slug": "best-podcasts-to-learn-japanese",
+          "title": "Best Podcasts to Learn Japanese: 10 Shows by Level",
+          "excerpt": "Ten Japanese podcasts that still publish, sorted by JLPT level, with a ten-minute test for your level and a listen-read-listen loop that turns one episode into words that stick.",
+          "draft": false
+        },
+        "es": {
+          "slug": "best-podcasts-to-learn-japanese",
+          "title": "Aprender japonés con pódcasts: 10 programas por nivel",
+          "excerpt": "Diez pódcasts japoneses que siguen publicando, por nivel JLPT, con una prueba de diez minutos y un ciclo escuchar-leer-escuchar que convierte un episodio en palabras que se quedan.",
+          "draft": false
+        },
+        "fr": {
+          "slug": "best-podcasts-to-learn-japanese",
+          "title": "Apprendre le japonais en podcast : 10 émissions par niveau",
+          "excerpt": "Dix podcasts japonais encore en activité, classés par niveau JLPT, avec un test de dix minutes et une boucle écouter-lire-écouter qui transforme un épisode en mots qui restent.",
+          "draft": false
+        },
+        "it": {
+          "slug": "best-podcasts-to-learn-japanese",
+          "title": "Imparare il giapponese con i podcast: 10 programmi per livello",
+          "excerpt": "Dieci podcast giapponesi ancora attivi, ordinati per livello JLPT, con un test di dieci minuti e un ciclo ascolta-leggi-riascolta che trasforma un episodio in parole che restano.",
+          "draft": false
+        },
+        "ja": {
+          "slug": "best-podcasts-to-learn-japanese",
+          "title": "日本語学習ポッドキャスト10選：レベル別ガイド",
+          "excerpt": "今も更新中の日本語ポッドキャスト10番組を、JLPTレベル別に紹介。10分テストと「聴く・読む・聴く」ループで、1回分を定着する単語に変える。",
+          "draft": false
+        },
+        "ko": {
+          "slug": "best-podcasts-to-learn-japanese",
+          "title": "일본어 학습 팟캐스트 10선: 수준별 추천",
+          "excerpt": "지금도 업데이트되는 일본어 팟캐스트 10개를 JLPT 수준별로 정리했다. 10분 테스트와 듣기-읽기-듣기 루프로 한 편을 오래 남는 단어로 바꾸는 법.",
+          "draft": false
+        },
+        "nl": {
+          "slug": "best-podcasts-to-learn-japanese",
+          "title": "Japans leren met podcasts: 10 shows per niveau",
+          "excerpt": "Tien Japanse podcasts die nog verschijnen, per JLPT-niveau, met een test van tien minuten en een luister-lees-luisterlus die van één aflevering woorden maakt die blijven hangen.",
+          "draft": false
+        },
+        "pt": {
+          "slug": "best-podcasts-to-learn-japanese",
+          "title": "Aprender japonês com podcasts: 10 programas por nível",
+          "excerpt": "Dez podcasts japoneses que ainda publicam, por nível JLPT, com um teste de dez minutos e um ciclo ouvir-ler-ouvir que transforma um episódio em palavras que ficam.",
+          "draft": false
+        },
+        "ru": {
+          "slug": "best-podcasts-to-learn-japanese",
+          "title": "Японский по подкастам: 10 шоу по уровням",
+          "excerpt": "Десять японских подкастов, которые всё ещё выходят, по уровням JLPT: десятиминутный тест и цикл «слушай — читай — слушай», превращающий выпуск в слова, которые запоминаются.",
+          "draft": false
+        },
+        "zh-HK": {
+          "slug": "best-podcasts-to-learn-japanese",
+          "title": "學日語播客 10 檔：按 JLPT 等級分",
+          "excerpt": "10 檔仍在更新的日語播客，按 JLPT 等級排好。附十分鐘水平測試，和一套聽讀循環，讓一期節目變成記得住的詞。",
+          "draft": false
+        },
+        "zh": {
+          "slug": "best-podcasts-to-learn-japanese",
+          "title": "学日语播客 10 档：按 JLPT 等级分",
+          "excerpt": "10 档仍在更新的日语播客，按 JLPT 等级排好。附十分钟水平测试，和一套听读循环，让一期节目变成记得住的词。",
+          "draft": false
+        }
+      }
+    },
+    {
       "dir": "best-podcasts-to-learn-portuguese",
       "publishedAt": "2026-12-09",
       "cover": "cover.jpg",
