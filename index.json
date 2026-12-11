@@ -2,6 +2,90 @@
   "generatedBy": "lint.mjs",
   "posts": [
     {
+      "dir": "best-podcasts-to-learn-korean",
+      "publishedAt": "2026-12-11",
+      "cover": "cover.jpg",
+      "coverCredit": "Shin Yun-bok, Throwing Arrows into a Pot under the Trees (Imhatuho)",
+      "coverLicense": "public-domain",
+      "coverSource": "https://commons.wikimedia.org/wiki/File:Hyewon-Imhatuho.jpg",
+      "coverFocus": "center 40%",
+      "category": "lists",
+      "locales": {
+        "de": {
+          "slug": "best-podcasts-to-learn-korean",
+          "title": "Koreanisch lernen mit Podcasts: 10 Sendungen nach Niveau",
+          "excerpt": "Zehn koreanische Podcasts nach TOPIK-Niveau, mit einem Zehn-Minuten-Test, einem ehrlichen Blick auf beendete Sendungen und einer Hör-Lese-Hör-Schleife für neue Wörter.",
+          "draft": false
+        },
+        "en": {
+          "slug": "best-podcasts-to-learn-korean",
+          "title": "Best Podcasts to Learn Korean: 10 Shows by Level",
+          "excerpt": "Ten Korean podcasts by TOPIK level, with a ten-minute test, an honest note on stopped shows, and a listen-read-listen loop that makes words stick.",
+          "draft": false
+        },
+        "es": {
+          "slug": "best-podcasts-to-learn-korean",
+          "title": "Los mejores podcasts para aprender coreano por nivel",
+          "excerpt": "Diez podcasts en coreano ordenados por nivel TOPIK, con una prueba de diez minutos, qué programas han parado y un ciclo de escuchar, leer y volver a escuchar.",
+          "draft": false
+        },
+        "fr": {
+          "slug": "best-podcasts-to-learn-korean",
+          "title": "Apprendre le coréen en podcasts : 10 émissions par niveau",
+          "excerpt": "Dix podcasts coréens classés par niveau TOPIK, avec un test de dix minutes, un point honnête sur les émissions arrêtées et une boucle écoute-lecture-écoute pour les mots.",
+          "draft": false
+        },
+        "it": {
+          "slug": "best-podcasts-to-learn-korean",
+          "title": "Podcast per imparare il coreano: 10 programmi per livello",
+          "excerpt": "Dieci podcast in coreano divisi per livello TOPIK, un test di dieci minuti per capire da dove partire e un metodo ascolta-leggi-ascolta per fissare le parole.",
+          "draft": false
+        },
+        "ja": {
+          "slug": "best-podcasts-to-learn-korean",
+          "title": "韓国語ポッドキャスト10選、レベル別",
+          "excerpt": "韓国語ポッドキャスト10番組をTOPIKレベル別に並べ、10分の判定テスト、配信が止まった番組の正直な注記、1話を単語に変える聞く・読む・聞くの手順を添えた。",
+          "draft": false
+        },
+        "ko": {
+          "slug": "best-podcasts-to-learn-korean",
+          "title": "한국어 학습 팟캐스트 10선: 수준별 추천",
+          "excerpt": "TOPIK 수준별로 정리한 한국어 팟캐스트 10개. 10분 테스트로 내 수준을 확인하고, 업데이트가 멈춘 방송을 가려내고, 듣기-읽기-듣기 루프로 단어를 남기는 법.",
+          "draft": false
+        },
+        "nl": {
+          "slug": "best-podcasts-to-learn-korean",
+          "title": "De beste podcasts om Koreaans te leren, per niveau",
+          "excerpt": "Tien Koreaanse podcasts gesorteerd op TOPIK-niveau, met een test van tien minuten, welke shows zijn gestopt en een luister-lees-luisterlus die woorden laat beklijven.",
+          "draft": false
+        },
+        "pt": {
+          "slug": "best-podcasts-to-learn-korean",
+          "title": "Os melhores podcasts para aprender coreano por nível",
+          "excerpt": "Dez podcasts em coreano organizados por nível TOPIK, com um teste de dez minutos, quais programas pararam e um ciclo de ouvir, ler e ouvir de novo.",
+          "draft": false
+        },
+        "ru": {
+          "slug": "best-podcasts-to-learn-korean",
+          "title": "Подкасты для изучения корейского: 10 шоу по уровням",
+          "excerpt": "Десять корейских подкастов по уровням TOPIK, десятиминутный тест уровня и цикл «слушай, читай, слушай», который превращает выпуск в слова.",
+          "draft": false
+        },
+        "zh-HK": {
+          "slug": "best-podcasts-to-learn-korean",
+          "title": "學韓語Podcast：按等級選十檔",
+          "excerpt": "十檔韓語Podcast按TOPIK等級排好，附十分鐘自測、哪些已停更的實話，還有聽讀聽一輪把一集變成生詞的方法。",
+          "draft": false
+        },
+        "zh": {
+          "slug": "best-podcasts-to-learn-korean",
+          "title": "学韩语的播客：按等级选十档",
+          "excerpt": "十档韩语播客按TOPIK等级排好，附十分钟自测、哪些已停更的实话，还有听读听一轮把一集变成生词的方法。",
+          "draft": false
+        }
+      }
+    },
+    {
       "dir": "best-podcasts-to-learn-japanese",
       "publishedAt": "2026-12-10",
       "cover": "cover.jpg",
