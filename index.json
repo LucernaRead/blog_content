@@ -2,6 +2,90 @@
   "generatedBy": "lint.mjs",
   "posts": [
     {
+      "dir": "best-podcasts-to-learn-russian",
+      "publishedAt": "2026-12-12",
+      "cover": "cover.jpg",
+      "coverCredit": "Wassily Kandinsky, Impression III (Concert), 1911 · Städtische Galerie im Lenbachhaus",
+      "coverLicense": "public-domain",
+      "coverSource": "https://commons.wikimedia.org/wiki/File:Wassily_Kandinsky_-_Impression_III_(Concert)_-_Google_Art_Project.jpg",
+      "coverFocus": "center 40%",
+      "category": "lists",
+      "locales": {
+        "de": {
+          "slug": "best-podcasts-to-learn-russian",
+          "title": "Russisch-Podcasts: 10 Sendungen für jedes Niveau",
+          "excerpt": "Zehn russische Podcasts nach GER-Niveau, ein Zehn-Minuten-Test und eine Hör-Lese-Schleife, mit der Wörter wirklich hängen bleiben.",
+          "draft": false
+        },
+        "en": {
+          "slug": "best-podcasts-to-learn-russian",
+          "title": "Best Podcasts to Learn Russian: 10 Shows by Level",
+          "excerpt": "Ten Russian podcasts by CEFR level, with a ten-minute test, an honest note on finished shows, and a listen-read-listen loop that makes words stick.",
+          "draft": false
+        },
+        "es": {
+          "slug": "best-podcasts-to-learn-russian",
+          "title": "Podcasts para aprender ruso: 10 programas por nivel",
+          "excerpt": "Diez podcasts en ruso por nivel MCER, una prueba de diez minutos y un ciclo de escuchar-leer que fija el vocabulario.",
+          "draft": false
+        },
+        "fr": {
+          "slug": "best-podcasts-to-learn-russian",
+          "title": "Podcasts en russe : 10 émissions pour chaque niveau",
+          "excerpt": "Dix podcasts russes classés par niveau CECR, un test de dix minutes et une boucle écoute-lecture qui fait retenir les mots.",
+          "draft": false
+        },
+        "it": {
+          "slug": "best-podcasts-to-learn-russian",
+          "title": "Podcast per imparare il russo: 10 programmi per livello",
+          "excerpt": "Dieci podcast di russo per livello QCER, con un test di dieci minuti, programmi già conclusi e un ciclo ascolta-leggi-ascolta che fissa le parole.",
+          "draft": false
+        },
+        "ja": {
+          "slug": "best-podcasts-to-learn-russian",
+          "title": "ロシア語ポッドキャスト10選、レベル別ガイド",
+          "excerpt": "CEFRレベル別にロシア語ポッドキャスト10番組を紹介。10分テスト、終了した番組の正直な注記、聞く・読む・聞く循環まで。",
+          "draft": false
+        },
+        "ko": {
+          "slug": "best-podcasts-to-learn-russian",
+          "title": "레벨별 러시아어 팟캐스트 10선",
+          "excerpt": "CEFR 레벨별로 고른 러시아어 팟캐스트 10개. 10분 테스트, 종료된 프로그램에 대한 솔직한 안내, 듣기-읽기-듣기 루프까지.",
+          "draft": false
+        },
+        "nl": {
+          "slug": "best-podcasts-to-learn-russian",
+          "title": "Russisch leren met podcasts: 10 shows per niveau",
+          "excerpt": "Tien Russische podcasts per ERK-niveau, met een test van tien minuten, eerlijke notities over gestopte shows en een luister-lees-luisterlus.",
+          "draft": false
+        },
+        "pt": {
+          "slug": "best-podcasts-to-learn-russian",
+          "title": "Podcasts para aprender russo: 10 programas por nível",
+          "excerpt": "Dez podcasts de russo por nível do QECR, com um teste de dez minutos, programas já encerrados e um ciclo ouvir-ler-ouvir que fixa as palavras.",
+          "draft": false
+        },
+        "ru": {
+          "slug": "best-podcasts-to-learn-russian",
+          "title": "Подкасты для изучения русского: 10 шоу по уровням",
+          "excerpt": "Десять подкастов по русскому по уровням CEFR, тест на десять минут, честная пометка о завершённых шоу и цикл «слушай-читай-слушай».",
+          "draft": false
+        },
+        "zh-HK": {
+          "slug": "best-podcasts-to-learn-russian",
+          "title": "學俄語播客：按程度選10個節目",
+          "excerpt": "十個俄語播客按CEFR等級排好，附十分鐘自測、停更提醒，與聽讀聽循環，幫生詞記牢。",
+          "draft": false
+        },
+        "zh": {
+          "slug": "best-podcasts-to-learn-russian",
+          "title": "学俄语播客：按水平选10个节目",
+          "excerpt": "十个俄语播客按CEFR等级排好，附十分钟自测、停更提醒，和听读听循环，帮生词记牢。",
+          "draft": false
+        }
+      }
+    },
+    {
       "dir": "best-podcasts-to-learn-korean",
       "publishedAt": "2026-12-11",
       "cover": "cover.jpg",
