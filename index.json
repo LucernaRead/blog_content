@@ -2,6 +2,90 @@
   "generatedBy": "lint.mjs",
   "posts": [
     {
+      "dir": "best-podcasts-to-learn-chinese",
+      "publishedAt": "2026-12-13",
+      "cover": "cover.jpg",
+      "coverCredit": "Liu Songnian, Listening to the Qin (Zither), 1150–after 1225 · Cleveland Museum of Art",
+      "coverLicense": "CC0",
+      "coverSource": "https://commons.wikimedia.org/wiki/File:Liu_Songnian_-_Listening_to_the_Qin_(Zither)_-_1983.85_-_Cleveland_Museum_of_Art.tif",
+      "coverFocus": "center 40%",
+      "category": "lists",
+      "locales": {
+        "de": {
+          "slug": "best-podcasts-to-learn-chinese",
+          "title": "Chinesisch lernen mit Podcasts: 10 Sendungen nach Niveau",
+          "excerpt": "Zehn Mandarin-Podcasts nach HSK-Niveau, mit Zehn-Minuten-Test, ehrlicher Angabe zu beendeten Sendungen und einer Hör-Lese-Schleife, die Wörter festigt.",
+          "draft": false
+        },
+        "en": {
+          "slug": "best-podcasts-to-learn-chinese",
+          "title": "Best Podcasts to Learn Chinese: 10 Shows by Level",
+          "excerpt": "Ten Mandarin podcasts by HSK level, with a ten-minute test, an honest note on finished shows, and a listen-read-listen loop that makes words stick.",
+          "draft": false
+        },
+        "es": {
+          "slug": "best-podcasts-to-learn-chinese",
+          "title": "Los mejores pódcasts para aprender chino por nivel",
+          "excerpt": "Diez pódcasts de mandarín por nivel HSK, con una prueba de diez minutos y un ciclo de escuchar, leer y volver a escuchar.",
+          "draft": false
+        },
+        "fr": {
+          "slug": "best-podcasts-to-learn-chinese",
+          "title": "Apprendre le chinois avec des podcasts : 10 émissions par niveau",
+          "excerpt": "Dix podcasts en mandarin par niveau HSK, un test de dix minutes, le point sur les émissions terminées et une boucle écoute-lecture-écoute qui ancre les mots.",
+          "draft": false
+        },
+        "it": {
+          "slug": "best-podcasts-to-learn-chinese",
+          "title": "I migliori podcast per imparare il cinese: 10 per livello",
+          "excerpt": "Dieci podcast in mandarino per livello HSK, con un test di dieci minuti, una nota onesta sulle serie finite e un ciclo ascolta-leggi-ascolta.",
+          "draft": false
+        },
+        "ja": {
+          "slug": "best-podcasts-to-learn-chinese",
+          "title": "中国語ポッドキャスト10選：レベル別",
+          "excerpt": "HSKレベル別に中国語ポッドキャストを10本紹介。10分テスト、配信終了番組の見分け方、単語が残る聞く・読む・聞く循環も解説します。",
+          "draft": false
+        },
+        "ko": {
+          "slug": "best-podcasts-to-learn-chinese",
+          "title": "중국어 팟캐스트 10선: 수준별 추천",
+          "excerpt": "HSK 수준별로 중국어 팟캐스트 10개를 골랐습니다. 10분 테스트, 종료된 프로그램 확인법, 단어가 남는 듣기·읽기·듣기 순환까지 담았습니다.",
+          "draft": false
+        },
+        "nl": {
+          "slug": "best-podcasts-to-learn-chinese",
+          "title": "Beste podcasts om Chinees te leren: 10 shows per niveau",
+          "excerpt": "Tien Mandarijn-podcasts per HSK-niveau, met een test van tien minuten, een eerlijke noot over gestopte shows en een luister-lees-luisterlus.",
+          "draft": false
+        },
+        "pt": {
+          "slug": "best-podcasts-to-learn-chinese",
+          "title": "Os melhores podcasts para aprender chinês por nível",
+          "excerpt": "Dez podcasts de mandarim por nível HSK, com um teste de dez minutos e um ciclo de ouvir, ler e ouvir de novo.",
+          "draft": false
+        },
+        "ru": {
+          "slug": "best-podcasts-to-learn-chinese",
+          "title": "Лучшие подкасты для изучения китайского: 10 по уровням",
+          "excerpt": "Десять подкастов на мандаринском по уровням HSK: тест на десять минут, честная заметка о завершённых шоу и цикл «слушай — читай — слушай».",
+          "draft": false
+        },
+        "zh-HK": {
+          "slug": "best-podcasts-to-learn-chinese",
+          "title": "學中文的播客：依程度選10個",
+          "excerpt": "十個華語播客，依HSK程度分好，附十分鐘測試和聽讀聽循環，幫你把聽到的詞留下來。",
+          "draft": false
+        },
+        "zh": {
+          "slug": "best-podcasts-to-learn-chinese",
+          "title": "学中文的播客：按等级选10个",
+          "excerpt": "十个普通话播客，按HSK等级分好，附十分钟测试和听读听循环，帮你把听到的词留下来。",
+          "draft": false
+        }
+      }
+    },
+    {
       "dir": "best-podcasts-to-learn-russian",
       "publishedAt": "2026-12-12",
       "cover": "cover.jpg",
