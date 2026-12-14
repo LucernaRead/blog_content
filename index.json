@@ -2,6 +2,90 @@
   "generatedBy": "lint.mjs",
   "posts": [
     {
+      "dir": "best-podcasts-to-learn-dutch",
+      "publishedAt": "2026-12-14",
+      "cover": "cover.jpg",
+      "coverCredit": "Gerard ter Borch, Young Man Reading, c. 1680 · Detroit Institute of Arts",
+      "coverLicense": "public-domain",
+      "coverSource": "https://commons.wikimedia.org/wiki/File:Gerard_ter_Borch_-_Young_Man_Reading_29.256_o2.jpg",
+      "coverFocus": "center 35%",
+      "category": "lists",
+      "locales": {
+        "de": {
+          "slug": "best-podcasts-to-learn-dutch",
+          "title": "Niederländisch lernen mit Podcasts: 10 Sendungen nach Niveau",
+          "excerpt": "Zehn niederländische Podcasts nach GER-Niveau, mit Zehn-Minuten-Test, Transkript-Angaben und einer Hören-Lesen-Hören-Schleife, die Wörter festigt.",
+          "draft": false
+        },
+        "en": {
+          "slug": "best-podcasts-to-learn-dutch",
+          "title": "Best Podcasts to Learn Dutch: 10 Shows by Level",
+          "excerpt": "Ten Dutch podcasts by CEFR level, with a ten-minute test, transcript notes, and a listen-read-listen loop that makes words stick.",
+          "draft": false
+        },
+        "es": {
+          "slug": "best-podcasts-to-learn-dutch",
+          "title": "Los mejores podcasts para aprender neerlandés, por nivel",
+          "excerpt": "Diez podcasts en neerlandés por nivel del MCER, con una prueba de diez minutos, notas sobre transcripciones y un ciclo escuchar-leer-escuchar.",
+          "draft": false
+        },
+        "fr": {
+          "slug": "best-podcasts-to-learn-dutch",
+          "title": "10 podcasts pour apprendre le néerlandais, par niveau",
+          "excerpt": "Dix podcasts en néerlandais par niveau du CECR, avec un test de dix minutes, les transcriptions et une boucle écouter-lire-écouter qui fixe les mots.",
+          "draft": false
+        },
+        "it": {
+          "slug": "best-podcasts-to-learn-dutch",
+          "title": "Podcast per imparare l'olandese: 10 show per livello",
+          "excerpt": "Dieci podcast in olandese per livello CEFR, con un test di dieci minuti, note sulle trascrizioni e un ciclo ascolta-leggi-ascolta.",
+          "draft": false
+        },
+        "ja": {
+          "slug": "best-podcasts-to-learn-dutch",
+          "title": "オランダ語ポッドキャスト10選、レベル別",
+          "excerpt": "CEFRレベル別に並べたオランダ語ポッドキャスト10番組。10分テスト、文字起こしの有無、聞く・読む・聞く循環つき。",
+          "draft": false
+        },
+        "ko": {
+          "slug": "best-podcasts-to-learn-dutch",
+          "title": "네덜란드어 팟캐스트 10선, 레벨별 추천",
+          "excerpt": "CEFR 레벨별로 정리한 네덜란드어 팟캐스트 10개. 10분 테스트, 대본 유무, 듣기·읽기·듣기 순환까지 담았습니다.",
+          "draft": false
+        },
+        "nl": {
+          "slug": "best-podcasts-to-learn-dutch",
+          "title": "Nederlands leren met podcasts: 10 shows per niveau",
+          "excerpt": "Tien Nederlandse podcasts per ERK-niveau, met een test van tien minuten, transcripten en een luister-lees-luisterlus die woorden laat beklijven.",
+          "draft": false
+        },
+        "pt": {
+          "slug": "best-podcasts-to-learn-dutch",
+          "title": "Os melhores podcasts para aprender neerlandês, por nível",
+          "excerpt": "Dez podcasts em neerlandês por nível do QECR, com um teste de dez minutos, notas sobre transcrições e um ciclo ouvir-ler-ouvir que fixa as palavras.",
+          "draft": false
+        },
+        "ru": {
+          "slug": "best-podcasts-to-learn-dutch",
+          "title": "Подкасты для изучения нидерландского: 10 шоу по уровням",
+          "excerpt": "Десять подкастов на нидерландском по уровням CEFR: тест на десять минут, транскрипты и цикл «слушай — читай — слушай».",
+          "draft": false
+        },
+        "zh-HK": {
+          "slug": "best-podcasts-to-learn-dutch",
+          "title": "學荷蘭語播客：10檔按程度選",
+          "excerpt": "按CEFR程度排好的10檔荷蘭語播客，附十分鐘自測、逐字稿說明和聽讀聽循環，幫你留住聽到的詞。",
+          "draft": false
+        },
+        "zh": {
+          "slug": "best-podcasts-to-learn-dutch",
+          "title": "学荷兰语的播客：10档按等级选",
+          "excerpt": "按CEFR等级排好的10档荷兰语播客，附十分钟自测、逐字稿说明和听读听循环，帮你把听到的词留下来。",
+          "draft": false
+        }
+      }
+    },
+    {
       "dir": "best-podcasts-to-learn-chinese",
       "publishedAt": "2026-12-13",
       "cover": "cover.jpg",
