@@ -1,6 +1,6 @@
 ---
-title: "Best Apps to Read Books in a Foreign Language"
-excerpt: "Seven reading apps compared on the question that decides it: which one fits the books you actually read? Prices and limits checked 1 December 2026."
+title: "Best Apps to Read Books in a Foreign Language: 7 Readers for Your Own Books"
+excerpt: "Most app lists put their own app first. Seven readers compared on the same scale instead: your own books or their library, help while you read, saved words, and what a year costs."
 publishedAt: "2026-12-01"
 draft: false
 cover: cover.jpg

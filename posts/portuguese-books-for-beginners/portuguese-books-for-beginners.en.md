@@ -1,6 +1,6 @@
 ---
-title: "Portuguese Books for Beginners: First Books Worth Reading"
-excerpt: "Most Portuguese book lists are textbook lists or children's classics. Start by job instead: one main course, one grammar reference, one vocabulary book, and a free reading start."
+title: "Portuguese Books for Beginners: Brazilian or European, Pick a Side First"
+excerpt: "Pick Brazilian or European first: the wrong course teaches the other side. Then one book per job, from Complete Portuguese or Ponto de Encontro to a free reading start."
 publishedAt: "2026-11-10"
 draft: false
 cover: cover.jpg
