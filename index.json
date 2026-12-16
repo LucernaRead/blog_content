@@ -2,6 +2,90 @@
   "generatedBy": "lint.mjs",
   "posts": [
     {
+      "dir": "best-podcasts-to-learn-english",
+      "publishedAt": "2026-12-15",
+      "cover": "cover.jpg",
+      "coverCredit": "John Everett Millais, News from Home, 1856 · Walters Art Museum",
+      "coverLicense": "public-domain",
+      "coverSource": "https://commons.wikimedia.org/wiki/File:John_Everett_Millais_-_News_from_Home_-_Walters_3785.jpg",
+      "coverFocus": "center 35%",
+      "category": "lists",
+      "locales": {
+        "de": {
+          "slug": "best-podcasts-to-learn-english",
+          "title": "Englisch lernen mit Podcasts: 10 Shows nach Niveau",
+          "excerpt": "Zehn englische Podcasts nach CEFR-Niveau, im Dezember 2026 auf neue Folgen geprüft, mit Zehn-Minuten-Test und Hören-Lesen-Hören-Schleife.",
+          "draft": false
+        },
+        "en": {
+          "slug": "best-podcasts-to-learn-english",
+          "title": "Best Podcasts to Learn English: 10 Shows by Level",
+          "excerpt": "Ten English podcasts by CEFR level, checked for new episodes in December 2026, with a ten-minute test and a listen-read-listen loop.",
+          "draft": false
+        },
+        "es": {
+          "slug": "best-podcasts-to-learn-english",
+          "title": "Podcasts para aprender inglés: 10 programas por nivel",
+          "excerpt": "Diez podcasts en inglés por nivel del MCER, comprobados en diciembre de 2026, con una prueba de diez minutos y un ciclo de escuchar, leer y volver a escuchar.",
+          "draft": false
+        },
+        "fr": {
+          "slug": "best-podcasts-to-learn-english",
+          "title": "Podcasts pour apprendre l'anglais : 10 émissions par niveau",
+          "excerpt": "Dix podcasts en anglais par niveau CECR, vérifiés en décembre 2026 pour leurs nouveaux épisodes, avec un test de dix minutes et une boucle écouter-lire-réécouter.",
+          "draft": false
+        },
+        "it": {
+          "slug": "best-podcasts-to-learn-english",
+          "title": "Podcast per imparare l'inglese: 10 programmi per livello",
+          "excerpt": "Dieci podcast in inglese per livello CEFR, verificati a dicembre 2026, con un test di dieci minuti e il metodo ascolta-leggi-ascolta.",
+          "draft": false
+        },
+        "ja": {
+          "slug": "best-podcasts-to-learn-english",
+          "title": "英語学習ポッドキャスト10選・レベル別",
+          "excerpt": "CEFRレベル別に英語ポッドキャスト10番組を紹介。2026年12月に更新を確認済み。10分テストと聞く・読む・聞く循環つき。",
+          "draft": false
+        },
+        "ko": {
+          "slug": "best-podcasts-to-learn-english",
+          "title": "레벨별 영어 팟캐스트 10선",
+          "excerpt": "CEFR 레벨별로 고른 영어 팟캐스트 10개. 2026년 12월 새 에피소드를 확인했고, 10분 테스트와 듣기·읽기·다시 듣기 방법도 담았습니다.",
+          "draft": false
+        },
+        "nl": {
+          "slug": "best-podcasts-to-learn-english",
+          "title": "Podcasts om Engels te leren: 10 shows per niveau",
+          "excerpt": "Tien Engelstalige podcasts per ERK-niveau, gecontroleerd in december 2026, met een test van tien minuten en een luister-lees-luisterlus.",
+          "draft": false
+        },
+        "pt": {
+          "slug": "best-podcasts-to-learn-english",
+          "title": "Podcasts para aprender inglês: 10 programas por nível",
+          "excerpt": "Dez podcasts em inglês por nível do QECR, verificados em dezembro de 2026, com um teste de dez minutos e um ciclo de ouvir, ler e ouvir de novo.",
+          "draft": false
+        },
+        "ru": {
+          "slug": "best-podcasts-to-learn-english",
+          "title": "Подкасты для изучения английского: 10 программ по уровням",
+          "excerpt": "Десять подкастов на английском по уровням CEFR, проверенных в декабре 2026 года, с десятиминутным тестом и циклом «слушай — читай — слушай».",
+          "draft": false
+        },
+        "zh-HK": {
+          "slug": "best-podcasts-to-learn-english",
+          "title": "學英語Podcast推薦：按程度揀10個節目",
+          "excerpt": "按CEFR程度推介10個英語Podcast，2026年12月剛核對更新，附十分鐘自測同聽、讀、再聽循環。",
+          "draft": false
+        },
+        "zh": {
+          "slug": "best-podcasts-to-learn-english",
+          "title": "学英语播客推荐：按等级选10个节目",
+          "excerpt": "按CEFR等级推荐10个英语播客，2026年12月刚核对过更新，附十分钟自测和听读听循环。",
+          "draft": false
+        }
+      }
+    },
+    {
       "dir": "best-podcasts-to-learn-dutch",
       "publishedAt": "2026-12-14",
       "cover": "cover.jpg",
