@@ -2,6 +2,90 @@
   "generatedBy": "lint.mjs",
   "posts": [
     {
+      "dir": "best-youtube-channels-to-learn-spanish",
+      "publishedAt": "2026-12-16",
+      "cover": "cover.jpg",
+      "coverCredit": "Ignacio Zuloaga, My Cousins · Museu Nacional d'Art de Catalunya",
+      "coverLicense": "public-domain",
+      "coverSource": "https://commons.wikimedia.org/wiki/File:(Barcelona)_My_Cousins_by_Ignacio_Zuloaga_-_Museu_Nacional_d%27Art_de_Catalunya.jpg",
+      "coverFocus": "center 35%",
+      "category": "lists",
+      "locales": {
+        "de": {
+          "slug": "best-youtube-channels-to-learn-spanish",
+          "title": "Spanisch lernen auf YouTube: 10 Kanäle nach Niveau",
+          "excerpt": "Zehn spanische YouTube-Kanäle nach CEFR-Niveau, im Dezember 2026 auf neue Uploads geprüft, mit Zehn-Minuten-Test und Sehen-Lesen-Sehen-Schleife.",
+          "draft": false
+        },
+        "en": {
+          "slug": "best-youtube-channels-to-learn-spanish",
+          "title": "Best YouTube Channels to Learn Spanish: 10 by Level",
+          "excerpt": "Ten Spanish YouTube channels by CEFR level, checked for recent uploads in December 2026, with a ten-minute test and a watch-read-watch loop.",
+          "draft": false
+        },
+        "es": {
+          "slug": "best-youtube-channels-to-learn-spanish",
+          "title": "10 canales de YouTube para aprender español, por nivel",
+          "excerpt": "Diez canales de español en YouTube por nivel MCER, revisados en diciembre de 2026, con una prueba de diez minutos y un ciclo de ver, leer y volver a ver.",
+          "draft": false
+        },
+        "fr": {
+          "slug": "best-youtube-channels-to-learn-spanish",
+          "title": "Apprendre l'espagnol sur YouTube : 10 chaînes par niveau",
+          "excerpt": "Dix chaînes YouTube en espagnol par niveau CECR, vérifiées en décembre 2026 pour leurs vidéos récentes, avec un test de dix minutes et une boucle regarder-lire-regarder.",
+          "draft": false
+        },
+        "it": {
+          "slug": "best-youtube-channels-to-learn-spanish",
+          "title": "10 canali YouTube per imparare lo spagnolo, per livello",
+          "excerpt": "Dieci canali YouTube in spagnolo divisi per livello QCER, verificati a dicembre 2026, con un test di dieci minuti e il ciclo guarda-leggi-guarda.",
+          "draft": false
+        },
+        "ja": {
+          "slug": "best-youtube-channels-to-learn-spanish",
+          "title": "レベル別スペイン語YouTube10選",
+          "excerpt": "CEFRレベル別に選んだスペイン語YouTube10チャンネル。2026年12月に更新を確認し、10分テストと観る・読む・観る循環つき。",
+          "draft": false
+        },
+        "ko": {
+          "slug": "best-youtube-channels-to-learn-spanish",
+          "title": "스페인어 유튜브 채널 10곳, 레벨별 정리",
+          "excerpt": "CEFR 레벨별로 고른 스페인어 유튜브 채널 10곳. 2026년 12월 최근 업로드까지 확인했고, 10분 테스트와 보고-읽고-다시 보기 루프도 담았어요.",
+          "draft": false
+        },
+        "nl": {
+          "slug": "best-youtube-channels-to-learn-spanish",
+          "title": "10 YouTube-kanalen om Spaans te leren, per niveau",
+          "excerpt": "Tien Spaanse YouTube-kanalen per ERK-niveau, gecontroleerd in december 2026, met een test van tien minuten en een kijk-lees-kijk-lus.",
+          "draft": false
+        },
+        "pt": {
+          "slug": "best-youtube-channels-to-learn-spanish",
+          "title": "10 canais do YouTube para aprender espanhol, por nível",
+          "excerpt": "Dez canais de espanhol no YouTube por nível do QECR, verificados em dezembro de 2026, com um teste de dez minutos e um ciclo de assistir, ler e assistir.",
+          "draft": false
+        },
+        "ru": {
+          "slug": "best-youtube-channels-to-learn-spanish",
+          "title": "10 YouTube-каналов для изучения испанского по уровням",
+          "excerpt": "Десять испанских YouTube-каналов по уровням CEFR, проверенных в декабре 2026 года, с десятиминутным тестом и циклом «посмотри — прочитай — посмотри».",
+          "draft": false
+        },
+        "zh-HK": {
+          "slug": "best-youtube-channels-to-learn-spanish",
+          "title": "按級別選：10個西班牙語YouTube頻道",
+          "excerpt": "按CEFR級別整理的10個西班牙語YouTube頻道，2026年12月核對過更新，附十分鐘測試和看、讀、再看的循環。",
+          "draft": false
+        },
+        "zh": {
+          "slug": "best-youtube-channels-to-learn-spanish",
+          "title": "按级别选：10个西班牙语YouTube频道",
+          "excerpt": "按CEFR级别整理的10个西班牙语YouTube频道，2026年12月核对过更新，附十分钟测试和看、读、再看的循环。",
+          "draft": false
+        }
+      }
+    },
+    {
       "dir": "best-podcasts-to-learn-english",
       "publishedAt": "2026-12-15",
       "cover": "cover.jpg",
