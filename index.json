@@ -2,6 +2,90 @@
   "generatedBy": "lint.mjs",
   "posts": [
     {
+      "dir": "best-youtube-channels-to-learn-french",
+      "publishedAt": "2026-12-17",
+      "cover": "cover.jpg",
+      "coverCredit": "Mary Cassatt, Reading Le Figaro, 1878",
+      "coverLicense": "public-domain",
+      "coverSource": "https://commons.wikimedia.org/wiki/File:Mary_Cassatt_Reading_Le_Figaro.jpg",
+      "coverFocus": "center 30%",
+      "category": "lists",
+      "locales": {
+        "de": {
+          "slug": "best-youtube-channels-to-learn-french",
+          "title": "10 YouTube-Kanäle für Französisch, sortiert nach Niveau",
+          "excerpt": "Zehn französische YouTube-Kanäle nach GER-Niveau, im Dezember 2026 auf neue Videos geprüft, mit Zehn-Minuten-Test und Hören-Lesen-Hören-Schleife.",
+          "draft": false
+        },
+        "en": {
+          "slug": "best-youtube-channels-to-learn-french",
+          "title": "Best YouTube Channels to Learn French: 10 by Level",
+          "excerpt": "Ten French YouTube channels by CEFR level, checked for recent uploads in December 2026, with a ten-minute test and a watch-read-watch loop.",
+          "draft": false
+        },
+        "es": {
+          "slug": "best-youtube-channels-to-learn-french",
+          "title": "10 canales de YouTube para aprender francés por nivel",
+          "excerpt": "Diez canales de YouTube en francés por nivel del MCER, revisados en diciembre de 2026, con una prueba de diez minutos y un ciclo de escuchar, leer y escuchar.",
+          "draft": false
+        },
+        "fr": {
+          "slug": "best-youtube-channels-to-learn-french",
+          "title": "Français sur YouTube : 10 chaînes classées par niveau",
+          "excerpt": "Dix chaînes YouTube en français classées par niveau du CECR, vérifiées en décembre 2026, avec un test de dix minutes et une boucle écoute-lecture-écoute.",
+          "draft": false
+        },
+        "it": {
+          "slug": "best-youtube-channels-to-learn-french",
+          "title": "I migliori canali YouTube per imparare il francese: 10",
+          "excerpt": "Dieci canali YouTube in francese per livello CEFR, controllati per i caricamenti recenti a dicembre 2026, con un test di dieci minuti.",
+          "draft": false
+        },
+        "ja": {
+          "slug": "best-youtube-channels-to-learn-french",
+          "title": "レベル別フランス語YouTube10選",
+          "excerpt": "CEFRレベル別に選んだフランス語YouTube10チャンネル。2026年12月に更新を確認し、10分テストと観る・読む循環も紹介。",
+          "draft": false
+        },
+        "ko": {
+          "slug": "best-youtube-channels-to-learn-french",
+          "title": "수준별 프랑스어 유튜브 채널 10선",
+          "excerpt": "CEFR 수준별로 고른 프랑스어 유튜브 채널 10곳. 2026년 12월 업데이트를 확인했고, 10분 테스트와 보기-읽기 순환도 소개합니다.",
+          "draft": false
+        },
+        "nl": {
+          "slug": "best-youtube-channels-to-learn-french",
+          "title": "Beste YouTube-kanalen om Frans te leren: 10 per niveau",
+          "excerpt": "Tien Franse YouTube-kanalen per CEFR-niveau, gecontroleerd op recente uploads in december 2026, met een test van tien minuten.",
+          "draft": false
+        },
+        "pt": {
+          "slug": "best-youtube-channels-to-learn-french",
+          "title": "10 canais do YouTube para aprender francês por nível",
+          "excerpt": "Dez canais do YouTube em francês por nível do QECR, verificados em dezembro de 2026, com um teste de dez minutos e um ciclo de ouvir, ler e ouvir.",
+          "draft": false
+        },
+        "ru": {
+          "slug": "best-youtube-channels-to-learn-french",
+          "title": "Лучшие YouTube-каналы для французского: 10 по уровням",
+          "excerpt": "Десять французских YouTube-каналов по уровням CEFR, проверенных по свежим видео в декабре 2026 года, с тестом на десять минут.",
+          "draft": false
+        },
+        "zh-HK": {
+          "slug": "best-youtube-channels-to-learn-french",
+          "title": "學法語看甚麼頻道：按程度選10個",
+          "excerpt": "按CEFR程度分好的10個法語YouTube頻道，2026年12月核過更新，附十分鐘自測和看讀循環。",
+          "draft": false
+        },
+        "zh": {
+          "slug": "best-youtube-channels-to-learn-french",
+          "title": "学法语看什么频道：按水平选10个",
+          "excerpt": "按CEFR水平分好的10个法语YouTube频道，2026年12月核过更新，附十分钟自测和看读循环。",
+          "draft": false
+        }
+      }
+    },
+    {
       "dir": "best-youtube-channels-to-learn-spanish",
       "publishedAt": "2026-12-16",
       "cover": "cover.jpg",
