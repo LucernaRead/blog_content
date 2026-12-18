@@ -2,6 +2,90 @@
   "generatedBy": "lint.mjs",
   "posts": [
     {
+      "dir": "best-youtube-channels-to-learn-german",
+      "publishedAt": "2026-12-18",
+      "cover": "cover.jpg",
+      "coverCredit": "Carl Spitzweg, Die Lektüre (The Reading)",
+      "coverLicense": "public-domain",
+      "coverSource": "https://commons.wikimedia.org/wiki/File:Carl_Spitzweg_-_Die_Lekt%C3%BCre.jpg",
+      "coverFocus": "center 35%",
+      "category": "lists",
+      "locales": {
+        "de": {
+          "slug": "best-youtube-channels-to-learn-german",
+          "title": "Deutsch lernen auf YouTube: 10 Kanäle nach Niveau",
+          "excerpt": "Zehn YouTube-Kanäle zum Deutschlernen nach GER-Niveau, im Dezember 2026 geprüft, mit Zehn-Minuten-Test und Schau-Lies-Schau-Runde.",
+          "draft": false
+        },
+        "en": {
+          "slug": "best-youtube-channels-to-learn-german",
+          "title": "Best YouTube Channels to Learn German: 10 by Level",
+          "excerpt": "Ten German YouTube channels by CEFR level, checked in December 2026, with a ten-minute test and a watch-read-watch loop.",
+          "draft": false
+        },
+        "es": {
+          "slug": "best-youtube-channels-to-learn-german",
+          "title": "Aprender alemán en YouTube: 10 canales por nivel",
+          "excerpt": "Diez canales de YouTube para aprender alemán por nivel del MCER, comprobados en diciembre de 2026, con una prueba de diez minutos.",
+          "draft": false
+        },
+        "fr": {
+          "slug": "best-youtube-channels-to-learn-german",
+          "title": "Apprendre l'allemand sur YouTube : 10 chaînes par niveau",
+          "excerpt": "Dix chaînes YouTube pour apprendre l'allemand, classées par niveau CECR et vérifiées en décembre 2026, avec un test de dix minutes.",
+          "draft": false
+        },
+        "it": {
+          "slug": "best-youtube-channels-to-learn-german",
+          "title": "Canali YouTube per imparare il tedesco: 10 per livello",
+          "excerpt": "Dieci canali YouTube in tedesco per livello QCER, verificati a dicembre 2026, con un test di dieci minuti e un ciclo guarda-leggi-guarda.",
+          "draft": false
+        },
+        "ja": {
+          "slug": "best-youtube-channels-to-learn-german",
+          "title": "ドイツ語YouTubeチャンネル10選",
+          "excerpt": "CEFRレベル別に並べたドイツ語YouTubeチャンネル10選。2026年12月に確認済み。10分テストと、見る・読む・もう一度見る循環つき。",
+          "draft": false
+        },
+        "ko": {
+          "slug": "best-youtube-channels-to-learn-german",
+          "title": "독일어 유튜브 채널 10곳, 레벨별 정리",
+          "excerpt": "CEFR 레벨별로 정리한 독일어 유튜브 채널 10곳. 2026년 12월에 확인했고, 10분 테스트와 보고 읽고 다시 보는 순환을 함께 실었습니다.",
+          "draft": false
+        },
+        "nl": {
+          "slug": "best-youtube-channels-to-learn-german",
+          "title": "Duits leren op YouTube: 10 kanalen per niveau",
+          "excerpt": "Tien Duitse YouTube-kanalen per ERK-niveau, gecontroleerd in december 2026, met een test van tien minuten en een kijk-lees-kijkroutine.",
+          "draft": false
+        },
+        "pt": {
+          "slug": "best-youtube-channels-to-learn-german",
+          "title": "Aprender alemão no YouTube: 10 canais por nível",
+          "excerpt": "Dez canais do YouTube para aprender alemão por nível do QECR, verificados em dezembro de 2026, com um teste de dez minutos.",
+          "draft": false
+        },
+        "ru": {
+          "slug": "best-youtube-channels-to-learn-german",
+          "title": "YouTube-каналы для изучения немецкого: 10 по уровням",
+          "excerpt": "Десять немецких YouTube-каналов по уровням CEFR, проверенных в декабре 2026 года, с тестом на десять минут и циклом смотреть-читать-смотреть.",
+          "draft": false
+        },
+        "zh-HK": {
+          "slug": "best-youtube-channels-to-learn-german",
+          "title": "學德語的10個YouTube頻道",
+          "excerpt": "按CEFR等級排好的10個德語YouTube頻道，2026年12月核對過，附十分鐘自測和看、讀、再看的循環。",
+          "draft": false
+        },
+        "zh": {
+          "slug": "best-youtube-channels-to-learn-german",
+          "title": "学德语的10个YouTube频道",
+          "excerpt": "按CEFR等级排好的10个德语YouTube频道，2026年12月核对过，附十分钟自测和看、读、再看的循环。",
+          "draft": false
+        }
+      }
+    },
+    {
       "dir": "best-youtube-channels-to-learn-french",
       "publishedAt": "2026-12-17",
       "cover": "cover.jpg",
