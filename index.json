@@ -2,6 +2,90 @@
   "generatedBy": "lint.mjs",
   "posts": [
     {
+      "dir": "best-youtube-channels-to-learn-portuguese",
+      "publishedAt": "2026-12-20",
+      "cover": "cover.jpg",
+      "coverCredit": "Henrique Pousão, Cecília, 1882",
+      "coverLicense": "public-domain",
+      "coverSource": "https://commons.wikimedia.org/wiki/File:Cecilia_Henrique_Pous%C3%A3o_1882.jpg",
+      "coverFocus": "center 30%",
+      "category": "lists",
+      "locales": {
+        "de": {
+          "slug": "best-youtube-channels-to-learn-portuguese",
+          "title": "Portugiesisch lernen auf YouTube: 10 Kanäle nach Niveau",
+          "excerpt": "Zehn YouTube-Kanäle für Portugiesisch nach CEFR-Niveau, brasilianisch und europäisch, geprüft im Dezember 2026, mit Zehn-Minuten-Test.",
+          "draft": false
+        },
+        "en": {
+          "slug": "best-youtube-channels-to-learn-portuguese",
+          "title": "Best YouTube Channels to Learn Portuguese: 10 by Level",
+          "excerpt": "Ten Portuguese YouTube channels by CEFR level, Brazilian and European, checked in December 2026, with a ten-minute test.",
+          "draft": false
+        },
+        "es": {
+          "slug": "best-youtube-channels-to-learn-portuguese",
+          "title": "Aprender portugués en YouTube: 10 canales por nivel",
+          "excerpt": "Diez canales de YouTube para portugués por nivel MCER, brasileño y europeo, comprobados en diciembre de 2026, con una prueba de diez minutos.",
+          "draft": false
+        },
+        "fr": {
+          "slug": "best-youtube-channels-to-learn-portuguese",
+          "title": "Apprendre le portugais sur YouTube : 10 chaînes par niveau",
+          "excerpt": "Dix chaînes YouTube pour le portugais par niveau CECR, brésilien et européen, vérifiées en décembre 2026, avec un test de dix minutes.",
+          "draft": false
+        },
+        "it": {
+          "slug": "best-youtube-channels-to-learn-portuguese",
+          "title": "Canali YouTube per imparare il portoghese: 10 per livello",
+          "excerpt": "Dieci canali YouTube in portoghese per livello CEFR, brasiliano ed europeo, verificati a dicembre 2026, con un test di dieci minuti.",
+          "draft": false
+        },
+        "ja": {
+          "slug": "best-youtube-channels-to-learn-portuguese",
+          "title": "ポルトガル語YouTube10選、レベル別",
+          "excerpt": "CEFRレベル別に選んだポルトガル語チャンネル10選。ブラジルとポルトガルが半々。2026年12月に確認。10分テスト付き。",
+          "draft": false
+        },
+        "ko": {
+          "slug": "best-youtube-channels-to-learn-portuguese",
+          "title": "레벨별 포르투갈어 유튜브 채널 10선",
+          "excerpt": "CEFR 레벨별로 고른 포르투갈어 채널 10선. 브라질과 포르투갈이 절반씩. 2026년 12월 확인. 10분 테스트 포함.",
+          "draft": false
+        },
+        "nl": {
+          "slug": "best-youtube-channels-to-learn-portuguese",
+          "title": "Portugees leren op YouTube: 10 kanalen per niveau",
+          "excerpt": "Tien Portugese YouTube-kanalen per CEFR-niveau, Braziliaans en Europees, gecontroleerd in december 2026, met een test van tien minuten.",
+          "draft": false
+        },
+        "pt": {
+          "slug": "best-youtube-channels-to-learn-portuguese",
+          "title": "Aprender português no YouTube: 10 canais por nível",
+          "excerpt": "Dez canais de YouTube para português por nível QECR, brasileiro e europeu, verificados em dezembro de 2026, com um teste de dez minutos.",
+          "draft": false
+        },
+        "ru": {
+          "slug": "best-youtube-channels-to-learn-portuguese",
+          "title": "YouTube-каналы для изучения португальского: 10 по уровням",
+          "excerpt": "Десять португальских YouTube-каналов по уровням CEFR, бразильский и европейский варианты, проверено в декабре 2026 года, плюс десятиминутный тест.",
+          "draft": false
+        },
+        "zh-HK": {
+          "slug": "best-youtube-channels-to-learn-portuguese",
+          "title": "學葡萄牙語的10個YouTube頻道",
+          "excerpt": "按CEFR等級分好的10個葡萄牙語頻道，巴西與葡萄牙各半，2026年12月核查，附十分鐘自測法。",
+          "draft": false
+        },
+        "zh": {
+          "slug": "best-youtube-channels-to-learn-portuguese",
+          "title": "学葡萄牙语的10个YouTube频道",
+          "excerpt": "按CEFR等级分好的10个葡萄牙语频道，巴西与葡萄牙各半，2026年12月核查，附十分钟自测法。",
+          "draft": false
+        }
+      }
+    },
+    {
       "dir": "best-youtube-channels-to-learn-italian",
       "publishedAt": "2026-12-19",
       "cover": "cover.jpg",
