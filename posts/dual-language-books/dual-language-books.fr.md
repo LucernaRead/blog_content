@@ -106,7 +106,7 @@ Brièvement, au tout début, si rien d'autre n'est à portée de main. Leurs phr
 
 ### En quoi un livre bilingue diffère-t-il de lire avec une traduction ouverte ?
 
-Le livre est une forme de ce dispositif — celle alignée par l'éditeur, où le passage correspondant est toujours à une place fixe. Lire avec une traduction ouverte couvre aussi les livres séparés, les onglets et les applications, où l'alignement est votre propre travail. Les habitudes qui décident si l'une ou l'autre forme aide ou nuit sont les mêmes.
+Le livre est une forme de ce dispositif — celle alignée par l'éditeur, où le passage correspondant est toujours à une place fixe. Lire avec une traduction ouverte couvre aussi les livres séparés, les onglets et les applications, où l'alignement est votre propre travail. Les habitudes qui décident si l'une ou l'autre forme aide ou nuit sont les mêmes. Si votre dispositif est une application, notre guide des [meilleures applications pour lire des livres en langue étrangère](https://lucernaread.com/landing/blog/best-apps-to-read-books-in-a-foreign-language) compare sept lecteurs pour vos propres livres.
 
 ### Les livres bilingues fonctionnent-ils pour des langues comme le japonais ou le chinois ?
 

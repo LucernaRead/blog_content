@@ -107,7 +107,7 @@ Briefly, at the very start, if nothing else is at hand. Their sentences are shor
 
 ### How is a dual language book different from reading with a translation open?
 
-The book is one kind of that setup — the publisher-aligned kind, where the matching passage is always in a fixed place. Reading with a translation open also covers separate books, tabs and apps, where alignment is your own work. The habits that make either version help or hurt are the same.
+The book is one kind of that setup — the publisher-aligned kind, where the matching passage is always in a fixed place. Reading with a translation open also covers separate books, tabs and apps, where alignment is your own work. The habits that make either version help or hurt are the same. If an app is your setup, our guide to [the best apps to read books in a foreign language](https://lucernaread.com/landing/blog/best-apps-to-read-books-in-a-foreign-language) compares seven readers for your own books.
 
 ### Do dual language books work for languages like Japanese or Chinese?
 

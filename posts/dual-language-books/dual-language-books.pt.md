@@ -106,7 +106,7 @@ Brevemente, bem no início, se não houver outra coisa à mão. As frases são c
 
 ### Em que um livro bilíngue difere de ler com uma tradução aberta?
 
-O livro é uma forma desse arranjo — a alinhada pela editora, onde o trecho correspondente está sempre num lugar fixo. Ler com uma tradução aberta também cobre livros separados, abas e aplicativos, onde o alinhamento é trabalho seu. Os hábitos que decidem se uma ou outra forma ajuda ou prejudica são os mesmos.
+O livro é uma forma desse arranjo — a alinhada pela editora, onde o trecho correspondente está sempre num lugar fixo. Ler com uma tradução aberta também cobre livros separados, abas e aplicativos, onde o alinhamento é trabalho seu. Os hábitos que decidem se uma ou outra forma ajuda ou prejudica são os mesmos. Se o seu arranjo é um aplicativo, nosso guia de [aplicativos para ler livros em língua estrangeira](https://lucernaread.com/landing/blog/best-apps-to-read-books-in-a-foreign-language) compara sete leitores para os seus próprios livros.
 
 ### Os livros bilíngues funcionam para idiomas como o japonês ou o chinês?
 

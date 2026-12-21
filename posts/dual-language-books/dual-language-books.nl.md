@@ -106,7 +106,7 @@ Kort, helemaal aan het begin, als er anders niets bij de hand is. Hun zinnen zij
 
 ### Waarin verschilt een tweetalig boek van lezen met een vertaling open?
 
-Het boek is een vorm van die opstelling — de door de uitgever uitgelijnde, waarbij de bijpassende passage altijd op een vaste plek staat. Lezen met een vertaling open omvat ook losse boeken, tabbladen en apps, waar het uitlijnen je eigen werk is. De gewoonten die bepalen of een van beide vormen helpt of schaadt, zijn dezelfde.
+Het boek is een vorm van die opstelling — de door de uitgever uitgelijnde, waarbij de bijpassende passage altijd op een vaste plek staat. Lezen met een vertaling open omvat ook losse boeken, tabbladen en apps, waar het uitlijnen je eigen werk is. De gewoonten die bepalen of een van beide vormen helpt of schaadt, zijn dezelfde. Als een app je opstelling is, vergelijkt onze gids over [apps om boeken in een vreemde taal te lezen](https://lucernaread.com/landing/blog/best-apps-to-read-books-in-a-foreign-language) zeven readers voor je eigen boeken.
 
 ### Werken tweetalige boeken voor talen als Japans of Chinees?
 
