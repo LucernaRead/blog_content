@@ -2,6 +2,90 @@
   "generatedBy": "lint.mjs",
   "posts": [
     {
+      "dir": "best-youtube-channels-to-learn-dutch",
+      "publishedAt": "2026-12-21",
+      "cover": "cover.jpg",
+      "coverCredit": "Gerard ter Borch, A Lady Reading a Letter, c. 1660",
+      "coverLicense": "public-domain",
+      "coverSource": "https://commons.wikimedia.org/wiki/File:Gerard_ter_Borch_-_A_Lady_Reading_a_Letter.JPG",
+      "coverFocus": "center 30%",
+      "category": "lists",
+      "locales": {
+        "de": {
+          "slug": "best-youtube-channels-to-learn-dutch",
+          "title": "Niederländisch auf YouTube: zehn Kanäle nach Niveau",
+          "excerpt": "Zehn niederländische YouTube-Kanäle nach GER-Niveau, Niederlande und Flandern, geprüft im Dezember 2026, mit Zehn-Minuten-Test.",
+          "draft": false
+        },
+        "en": {
+          "slug": "best-youtube-channels-to-learn-dutch",
+          "title": "Best YouTube Channels to Learn Dutch: 10 by Level",
+          "excerpt": "Ten Dutch YouTube channels by CEFR level, Netherlands and Flanders, checked in December 2026, with a ten-minute test.",
+          "draft": false
+        },
+        "es": {
+          "slug": "best-youtube-channels-to-learn-dutch",
+          "title": "Canales de YouTube para aprender neerlandés: 10 por nivel",
+          "excerpt": "Diez canales de YouTube en neerlandés por nivel MCER, de Países Bajos y Flandes, revisados en diciembre de 2026.",
+          "draft": false
+        },
+        "fr": {
+          "slug": "best-youtube-channels-to-learn-dutch",
+          "title": "Le néerlandais sur YouTube : dix chaînes par niveau",
+          "excerpt": "Dix chaînes YouTube en néerlandais par niveau du CECR, Pays-Bas et Flandre, vérifiées en décembre 2026, avec un test de dix minutes.",
+          "draft": false
+        },
+        "it": {
+          "slug": "best-youtube-channels-to-learn-dutch",
+          "title": "Canali YouTube per imparare l'olandese: 10 per livello",
+          "excerpt": "Dieci canali YouTube per imparare l'olandese, da A1 a C1, dai Paesi Bassi e dalle Fiandre, verificati a dicembre 2026.",
+          "draft": false
+        },
+        "ja": {
+          "slug": "best-youtube-channels-to-learn-dutch",
+          "title": "オランダ語YouTubeチャンネル10選（レベル別）",
+          "excerpt": "オランダとフランドルの10チャンネルをCEFRレベル別に紹介。2026年12月確認済み、10分テスト付き。",
+          "draft": false
+        },
+        "ko": {
+          "slug": "best-youtube-channels-to-learn-dutch",
+          "title": "레벨별 네덜란드어 유튜브 채널 10곳",
+          "excerpt": "네덜란드와 플랑드르 채널 10곳을 CEFR 레벨별로 정리했습니다. 2026년 12월 확인, 10분 테스트 포함.",
+          "draft": false
+        },
+        "nl": {
+          "slug": "best-youtube-channels-to-learn-dutch",
+          "title": "Nederlands leren op YouTube: 10 kanalen per niveau",
+          "excerpt": "Tien YouTube-kanalen om Nederlands te leren, van A1 tot C1, uit Nederland en Vlaanderen, gecontroleerd in december 2026.",
+          "draft": false
+        },
+        "pt": {
+          "slug": "best-youtube-channels-to-learn-dutch",
+          "title": "Canais do YouTube para aprender neerlandês: 10 por nível",
+          "excerpt": "Dez canais de neerlandês no YouTube por nível do QECR, dos Países Baixos e de Flandres, verificados em dezembro de 2026.",
+          "draft": false
+        },
+        "ru": {
+          "slug": "best-youtube-channels-to-learn-dutch",
+          "title": "YouTube-каналы для изучения нидерландского: 10 по уровням",
+          "excerpt": "Десять YouTube-каналов для изучения нидерландского, от A1 до C1, из Нидерландов и Фландрии, проверено в декабре 2026 года.",
+          "draft": false
+        },
+        "zh-HK": {
+          "slug": "best-youtube-channels-to-learn-dutch",
+          "title": "學荷蘭語的10個YouTube頻道",
+          "excerpt": "按程度排好的10個荷蘭語YouTube頻道，荷蘭同佛蘭德都有，2026年12月核對過，附一個十分鐘自測方法。",
+          "draft": false
+        },
+        "zh": {
+          "slug": "best-youtube-channels-to-learn-dutch",
+          "title": "学荷兰语的10个YouTube频道",
+          "excerpt": "按等级排好的10个荷兰语YouTube频道，荷兰和佛兰德都有，2026年12月核对过，附一个十分钟自测法。",
+          "draft": false
+        }
+      }
+    },
+    {
       "dir": "best-youtube-channels-to-learn-portuguese",
       "publishedAt": "2026-12-20",
       "cover": "cover.jpg",
