@@ -106,7 +106,7 @@ Brevemente, al principio del todo, si no hay otra cosa a mano. Sus frases son co
 
 ### ¿En qué se diferencia un libro bilingüe de leer con una traducción abierta?
 
-El libro es una forma de ese montaje: la alineada por la editorial, donde el pasaje correspondiente está siempre en un sitio fijo. Leer con una traducción abierta también cubre libros separados, pestañas y aplicaciones, donde la alineación es trabajo tuyo. Los hábitos que deciden si una u otra forma ayuda o perjudica son los mismos.
+El libro es una forma de ese montaje: la alineada por la editorial, donde el pasaje correspondiente está siempre en un sitio fijo. Leer con una traducción abierta también cubre libros separados, pestañas y aplicaciones, donde la alineación es trabajo tuyo. Los hábitos que deciden si una u otra forma ayuda o perjudica son los mismos. Si tu montaje es una aplicación, nuestra guía de [aplicaciones para leer libros en un idioma extranjero](https://lucernaread.com/landing/blog/best-apps-to-read-books-in-a-foreign-language) compara siete lectores para tus propios libros.
 
 ### ¿Funcionan los libros bilingües para idiomas como el japonés o el chino?
 

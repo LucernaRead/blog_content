@@ -106,7 +106,7 @@ Kurz, ganz am Anfang, wenn sonst nichts zur Hand ist. Ihre Sätze sind kurz, abe
 
 ### Wie unterscheidet sich ein zweisprachiges Buch vom Lesen mit offener Übersetzung?
 
-Das Buch ist eine Art dieser Anordnung — die vom Verlag ausgerichtete, bei der die passende Passage immer an einem festen Platz steht. Lesen mit offener Übersetzung umfasst auch getrennte Bücher, Tabs und Apps, wo die Ausrichtung Ihre eigene Arbeit ist. Die Gewohnheiten, die entscheiden, ob eine der beiden Formen hilft oder schadet, sind dieselben.
+Das Buch ist eine Art dieser Anordnung — die vom Verlag ausgerichtete, bei der die passende Passage immer an einem festen Platz steht. Lesen mit offener Übersetzung umfasst auch getrennte Bücher, Tabs und Apps, wo die Ausrichtung Ihre eigene Arbeit ist. Die Gewohnheiten, die entscheiden, ob eine der beiden Formen hilft oder schadet, sind dieselben. Wenn eine App Ihre Anordnung ist, vergleicht unser Leitfaden zu [Apps zum Lesen fremdsprachiger Bücher](https://lucernaread.com/landing/blog/best-apps-to-read-books-in-a-foreign-language) sieben Reader für Ihre eigenen Bücher.
 
 ### Funktionieren zweisprachige Bücher für Sprachen wie Japanisch oder Chinesisch?
 
