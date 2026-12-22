@@ -2,6 +2,90 @@
   "generatedBy": "lint.mjs",
   "posts": [
     {
+      "dir": "best-youtube-channels-to-learn-japanese",
+      "publishedAt": "2026-12-22",
+      "cover": "cover.jpg",
+      "coverCredit": "Kitagawa Utamaro, Tomimoto Toyohisa Reading a Letter, 1792-96, Rijksmuseum",
+      "coverLicense": "public-domain",
+      "coverSource": "https://commons.wikimedia.org/wiki/File:Utamaro_(1792-96)_Tomimoto_Toyohisa_reading_a_letter_(Rijksmuseum,_cropped).jpg",
+      "coverFocus": "center 30%",
+      "category": "lists",
+      "locales": {
+        "de": {
+          "slug": "best-youtube-channels-to-learn-japanese",
+          "title": "Die besten YouTube-Kanäle zum Japanischlernen: 10 nach Niveau",
+          "excerpt": "Zehn japanische YouTube-Kanäle nach JLPT-Niveau, im Dezember 2026 geprüft, mit Zehn-Minuten-Test und Schrift-Check.",
+          "draft": false
+        },
+        "en": {
+          "slug": "best-youtube-channels-to-learn-japanese",
+          "title": "Best YouTube Channels to Learn Japanese: 10 by Level",
+          "excerpt": "Ten Japanese YouTube channels by JLPT level, checked in December 2026, with a ten-minute test and a subtitle script check.",
+          "draft": false
+        },
+        "es": {
+          "slug": "best-youtube-channels-to-learn-japanese",
+          "title": "Mejores canales de YouTube para aprender japonés: 10 por nivel",
+          "excerpt": "Diez canales de YouTube en japonés por nivel JLPT, revisados en diciembre de 2026, con una prueba de diez minutos y revisión de subtítulos.",
+          "draft": false
+        },
+        "fr": {
+          "slug": "best-youtube-channels-to-learn-japanese",
+          "title": "Meilleures chaînes YouTube pour apprendre le japonais : 10 par niveau",
+          "excerpt": "Dix chaînes YouTube japonaises par niveau JLPT, vérifiées en décembre 2026, avec un test de dix minutes et un contrôle de l'écriture.",
+          "draft": false
+        },
+        "it": {
+          "slug": "best-youtube-channels-to-learn-japanese",
+          "title": "Canali YouTube per imparare il giapponese: 10 per livello",
+          "excerpt": "Dieci canali YouTube in giapponese per livello JLPT, verificati nel dicembre 2026, con un test di dieci minuti e un controllo dei sottotitoli.",
+          "draft": false
+        },
+        "ja": {
+          "slug": "best-youtube-channels-to-learn-japanese",
+          "title": "日本語学習に使えるYouTubeチャンネル10選",
+          "excerpt": "JLPTのレベル別に10チャンネルを紹介。2026年12月に確認し、10分テストと字幕の文字チェックも解説します。",
+          "draft": false
+        },
+        "ko": {
+          "slug": "best-youtube-channels-to-learn-japanese",
+          "title": "일본어 공부 유튜브 채널 10개, 레벨별 정리",
+          "excerpt": "JLPT 레벨별로 고른 일본어 유튜브 채널 10개. 2026년 12월 확인, 10분 테스트와 자막 문자 점검법 포함.",
+          "draft": false
+        },
+        "nl": {
+          "slug": "best-youtube-channels-to-learn-japanese",
+          "title": "Japans leren op YouTube: 10 kanalen per niveau",
+          "excerpt": "Tien Japanse YouTube-kanalen per JLPT-niveau, gecontroleerd in december 2026, met een test van tien minuten en een controle van het schrift.",
+          "draft": false
+        },
+        "pt": {
+          "slug": "best-youtube-channels-to-learn-japanese",
+          "title": "Melhores canais do YouTube para aprender japonês: 10 por nível",
+          "excerpt": "Dez canais de YouTube em japonês por nível JLPT, conferidos em dezembro de 2026, com teste de dez minutos e checagem de legendas.",
+          "draft": false
+        },
+        "ru": {
+          "slug": "best-youtube-channels-to-learn-japanese",
+          "title": "YouTube-каналы для японского: 10 по уровням JLPT",
+          "excerpt": "Десять японских YouTube-каналов по уровням JLPT, проверенных в декабре 2026 года, с тестом на десять минут и проверкой субтитров.",
+          "draft": false
+        },
+        "zh-HK": {
+          "slug": "best-youtube-channels-to-learn-japanese",
+          "title": "學日語 YouTube頻道推薦：按等級分10個",
+          "excerpt": "10個日語YouTube頻道按JLPT等級分好，2026年12月核對過，附十分鐘測試和字幕文字檢查法。",
+          "draft": false
+        },
+        "zh": {
+          "slug": "best-youtube-channels-to-learn-japanese",
+          "title": "学日语 YouTube频道推荐：按等级分10个",
+          "excerpt": "10个日语YouTube频道按JLPT等级分好，2026年12月核对过，附十分钟测试和字幕文字检查法。",
+          "draft": false
+        }
+      }
+    },
+    {
       "dir": "best-youtube-channels-to-learn-dutch",
       "publishedAt": "2026-12-21",
       "cover": "cover.jpg",
