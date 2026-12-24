@@ -2,6 +2,90 @@
   "generatedBy": "lint.mjs",
   "posts": [
     {
+      "dir": "best-youtube-channels-to-learn-russian",
+      "publishedAt": "2026-12-24",
+      "cover": "cover.jpg",
+      "coverCredit": "Valentin Serov, Girl with Peaches, 1887",
+      "coverLicense": "public-domain",
+      "coverSource": "https://commons.wikimedia.org/wiki/File:Serov_devochka_s_persikami.jpg",
+      "coverFocus": "center 35%",
+      "category": "lists",
+      "locales": {
+        "de": {
+          "slug": "best-youtube-channels-to-learn-russian",
+          "title": "Russisch auf YouTube: zehn Kanäle nach Niveau",
+          "excerpt": "Zehn russische YouTube-Kanäle nach GER-Niveau, im Dezember 2026 geprüft, mit Zehn-Minuten-Test und Blick auf kyrillische Untertitel.",
+          "draft": false
+        },
+        "en": {
+          "slug": "best-youtube-channels-to-learn-russian",
+          "title": "Best YouTube Channels to Learn Russian: 10 by Level",
+          "excerpt": "Ten Russian YouTube channels by CEFR level, checked in December 2026, with a ten-minute test and a Cyrillic subtitle check.",
+          "draft": false
+        },
+        "es": {
+          "slug": "best-youtube-channels-to-learn-russian",
+          "title": "Ruso en YouTube: diez canales por nivel",
+          "excerpt": "Diez canales de YouTube para aprender ruso por nivel del MCER, revisados en diciembre de 2026, con una prueba de diez minutos.",
+          "draft": false
+        },
+        "fr": {
+          "slug": "best-youtube-channels-to-learn-russian",
+          "title": "Le russe sur YouTube : dix chaînes par niveau",
+          "excerpt": "Dix chaînes YouTube pour le russe, classées par niveau du CECR et vérifiées en décembre 2026, avec un test de dix minutes.",
+          "draft": false
+        },
+        "it": {
+          "slug": "best-youtube-channels-to-learn-russian",
+          "title": "Canali YouTube per imparare il russo: 10 per livello",
+          "excerpt": "Dieci canali YouTube di russo per livello QCER, verificati a dicembre 2026, con un test di dieci minuti e i sottotitoli in cirillico.",
+          "draft": false
+        },
+        "ja": {
+          "slug": "best-youtube-channels-to-learn-russian",
+          "title": "レベル別ロシア語YouTubeチャンネル10選",
+          "excerpt": "2026年12月に確認したロシア語チャンネル10件をCEFRレベル別に紹介。10分テストとキリル文字字幕の見分け方つき。",
+          "draft": false
+        },
+        "ko": {
+          "slug": "best-youtube-channels-to-learn-russian",
+          "title": "레벨별 러시아어 유튜브 채널 10선",
+          "excerpt": "2026년 12월에 확인한 러시아어 채널 열 곳을 CEFR 레벨별로 정리했습니다. 10분 테스트와 키릴 문자 자막 확인법도 담았습니다.",
+          "draft": false
+        },
+        "nl": {
+          "slug": "best-youtube-channels-to-learn-russian",
+          "title": "YouTube-kanalen om Russisch te leren: 10 per niveau",
+          "excerpt": "Tien Russische YouTube-kanalen per ERK-niveau, gecontroleerd in december 2026, met een test van tien minuten en cyrillische ondertitels.",
+          "draft": false
+        },
+        "pt": {
+          "slug": "best-youtube-channels-to-learn-russian",
+          "title": "Canais do YouTube para aprender russo: 10 por nível",
+          "excerpt": "Dez canais de russo no YouTube por nível do QECR, verificados em dezembro de 2026, com um teste de dez minutos e a legenda em cirílico.",
+          "draft": false
+        },
+        "ru": {
+          "slug": "best-youtube-channels-to-learn-russian",
+          "title": "Каналы YouTube для изучения русского: 10 по уровням",
+          "excerpt": "Десять каналов YouTube по русскому по уровням CEFR, проверено в декабре 2026 года: тест на десять минут и проверка кириллицы в субтитрах.",
+          "draft": false
+        },
+        "zh-HK": {
+          "slug": "best-youtube-channels-to-learn-russian",
+          "title": "學俄語的10個YouTube頻道",
+          "excerpt": "按A1到C1分級的10個俄語YouTube頻道，2026年12月核查，附十分鐘自測和西里爾字幕檢查。",
+          "draft": false
+        },
+        "zh": {
+          "slug": "best-youtube-channels-to-learn-russian",
+          "title": "学俄语的10个YouTube频道",
+          "excerpt": "按A1到C1分级的10个俄语YouTube频道，2026年12月核查，附十分钟自测和西里尔字幕检查。",
+          "draft": false
+        }
+      }
+    },
+    {
       "dir": "best-youtube-channels-to-learn-korean",
       "publishedAt": "2026-12-23",
       "cover": "cover.jpg",
