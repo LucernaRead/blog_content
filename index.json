@@ -2,6 +2,90 @@
   "generatedBy": "lint.mjs",
   "posts": [
     {
+      "dir": "best-youtube-channels-to-learn-chinese",
+      "publishedAt": "2026-12-25",
+      "cover": "cover.jpg",
+      "coverCredit": "Tang Yin, The Gathering at the Orchid Pavilion, 1483 · Art Institute of Chicago",
+      "coverLicense": "public-domain",
+      "coverSource": "https://commons.wikimedia.org/wiki/File:Tang_Yin_-_The_Gathering_at_the_Orchid_Pavilion_-_1941.1021_-_Art_Institute_of_Chicago.jpg",
+      "coverFocus": "center 40%",
+      "category": "lists",
+      "locales": {
+        "de": {
+          "slug": "best-youtube-channels-to-learn-chinese",
+          "title": "Die besten YouTube-Kanäle, um Chinesisch zu lernen: 10 nach Niveau",
+          "excerpt": "Zehn chinesische YouTube-Kanäle nach Niveau, geprüft im Dezember 2026, mit Zehn-Minuten-Test und Blick auf die Schrift in den Untertiteln.",
+          "draft": false
+        },
+        "en": {
+          "slug": "best-youtube-channels-to-learn-chinese",
+          "title": "Best YouTube Channels to Learn Chinese: 10 by Level",
+          "excerpt": "Ten Chinese YouTube channels by level, checked in December 2026, with a ten-minute test and a subtitle script check.",
+          "draft": false
+        },
+        "es": {
+          "slug": "best-youtube-channels-to-learn-chinese",
+          "title": "Canales de YouTube para aprender chino: 10 por nivel",
+          "excerpt": "Diez canales de chino en YouTube por nivel, revisados en diciembre de 2026, con una prueba de diez minutos y el guion de los subtítulos.",
+          "draft": false
+        },
+        "fr": {
+          "slug": "best-youtube-channels-to-learn-chinese",
+          "title": "Les meilleures chaînes YouTube pour apprendre le chinois : 10 par niveau",
+          "excerpt": "Dix chaînes YouTube pour le chinois, classées par niveau et vérifiées en décembre 2026, avec un test de dix minutes et un contrôle de l'écriture des sous-titres.",
+          "draft": false
+        },
+        "it": {
+          "slug": "best-youtube-channels-to-learn-chinese",
+          "title": "I migliori canali YouTube per imparare il cinese: 10 per livello",
+          "excerpt": "Dieci canali YouTube in cinese divisi per livello, verificati a dicembre 2026, con un test di dieci minuti e il controllo dei caratteri.",
+          "draft": false
+        },
+        "ja": {
+          "slug": "best-youtube-channels-to-learn-chinese",
+          "title": "中国語が伸びるYouTubeチャンネル10選",
+          "excerpt": "中国語のYouTubeチャンネル10件をレベル別に整理。2026年12月に確認済みで、10分テストと字幕の字形チェック付き。",
+          "draft": false
+        },
+        "ko": {
+          "slug": "best-youtube-channels-to-learn-chinese",
+          "title": "중국어 유튜브 채널 10곳, 수준별로",
+          "excerpt": "2026년 12월 확인한 중국어 유튜브 채널 10곳을 수준별로 정리했다. 10분 테스트와 자막 글자 확인법도 함께 담았다.",
+          "draft": false
+        },
+        "nl": {
+          "slug": "best-youtube-channels-to-learn-chinese",
+          "title": "YouTube-kanalen om Chinees te leren: 10 per niveau",
+          "excerpt": "Tien Chinese YouTube-kanalen per niveau, gecontroleerd in december 2026, met een test van tien minuten en een controle van het schrift.",
+          "draft": false
+        },
+        "pt": {
+          "slug": "best-youtube-channels-to-learn-chinese",
+          "title": "Canais do YouTube para aprender chinês: 10 por nível",
+          "excerpt": "Dez canais de chinês no YouTube por nível, verificados em dezembro de 2026, com um teste de dez minutos e o roteiro das legendas.",
+          "draft": false
+        },
+        "ru": {
+          "slug": "best-youtube-channels-to-learn-chinese",
+          "title": "Лучшие YouTube-каналы для изучения китайского: 10 по уровням",
+          "excerpt": "Десять китайских каналов на YouTube по уровням, проверены в декабре 2026 года: тест на десять минут и проверка иероглифов на экране.",
+          "draft": false
+        },
+        "zh-HK": {
+          "slug": "best-youtube-channels-to-learn-chinese",
+          "title": "學中文看什麼頻道：按水平選10個",
+          "excerpt": "十個中文YouTube頻道按水平排好，2026年12月核對過，附十分鐘自測和字幕字形檢查。",
+          "draft": false
+        },
+        "zh": {
+          "slug": "best-youtube-channels-to-learn-chinese",
+          "title": "学中文看什么频道：按水平选10个",
+          "excerpt": "十个中文YouTube频道按水平排好，2026年12月核对过，附十分钟自测和字幕字形检查。",
+          "draft": false
+        }
+      }
+    },
+    {
       "dir": "best-youtube-channels-to-learn-russian",
       "publishedAt": "2026-12-24",
       "cover": "cover.jpg",
