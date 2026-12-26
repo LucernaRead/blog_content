@@ -2,6 +2,90 @@
   "generatedBy": "lint.mjs",
   "posts": [
     {
+      "dir": "best-youtube-channels-to-learn-english",
+      "publishedAt": "2026-12-26",
+      "cover": "cover.jpg",
+      "coverCredit": "Beatrix Whistler, Woman in an Armchair Reading a Book · Hunterian Museum and Art Gallery",
+      "coverLicense": "public-domain",
+      "coverSource": "https://commons.wikimedia.org/wiki/File:Beatrix_Whistler_(1857-1896)_-_Woman_in_an_Armchair_Reading_a_Book_-_GLAHA_46416_-_Hunterian_Museum_and_Art_Gallery.jpg",
+      "coverFocus": "center 35%",
+      "category": "lists",
+      "locales": {
+        "de": {
+          "slug": "best-youtube-channels-to-learn-english",
+          "title": "Englisch lernen auf YouTube: 10 Kanäle nach Niveau",
+          "excerpt": "Zehn englische YouTube-Kanäle nach Niveau und Akzent, geprüft im Dezember 2026, mit einem Zehn-Minuten-Test vor dem Abonnieren.",
+          "draft": false
+        },
+        "en": {
+          "slug": "best-youtube-channels-to-learn-english",
+          "title": "Best YouTube Channels to Learn English: 10 by Level",
+          "excerpt": "Ten English YouTube channels by level and accent, checked in December 2026, with a ten-minute test before you subscribe.",
+          "draft": false
+        },
+        "es": {
+          "slug": "best-youtube-channels-to-learn-english",
+          "title": "Canales de YouTube para aprender inglés: 10 por nivel",
+          "excerpt": "Diez canales de YouTube en inglés por nivel y acento, revisados en diciembre de 2026, con una prueba de diez minutos antes de suscribirte.",
+          "draft": false
+        },
+        "fr": {
+          "slug": "best-youtube-channels-to-learn-english",
+          "title": "Apprendre l'anglais sur YouTube : 10 chaînes par niveau",
+          "excerpt": "Dix chaînes YouTube en anglais par niveau et accent, vérifiées en décembre 2026, avec un test de dix minutes avant de s'abonner.",
+          "draft": false
+        },
+        "it": {
+          "slug": "best-youtube-channels-to-learn-english",
+          "title": "Imparare l'inglese su YouTube: 10 canali per livello",
+          "excerpt": "Dieci canali YouTube per imparare l'inglese, per livello e accento, verificati a dicembre 2026, con un test di dieci minuti prima di iscriverti.",
+          "draft": false
+        },
+        "ja": {
+          "slug": "best-youtube-channels-to-learn-english",
+          "title": "英語学習YouTubeチャンネル10選【レベル別】",
+          "excerpt": "レベルとアクセント別に選んだ英語チャンネル10選。2026年12月に確認済み。登録前に10分テストで合うか確かめられます。",
+          "draft": false
+        },
+        "ko": {
+          "slug": "best-youtube-channels-to-learn-english",
+          "title": "영어 공부 유튜브 채널 10곳, 레벨별로",
+          "excerpt": "레벨과 억양별로 고른 영어 채널 10곳. 2026년 12월에 확인했습니다. 구독 전에 10분 테스트로 맞는지 확인하세요.",
+          "draft": false
+        },
+        "nl": {
+          "slug": "best-youtube-channels-to-learn-english",
+          "title": "Engels leren op YouTube: 10 kanalen per niveau",
+          "excerpt": "Tien YouTube-kanalen om Engels te leren, per niveau en accent, gecontroleerd in december 2026. Met een test van tien minuten voor je je abonneert.",
+          "draft": false
+        },
+        "pt": {
+          "slug": "best-youtube-channels-to-learn-english",
+          "title": "Canais do YouTube para aprender inglês: 10 por nível",
+          "excerpt": "Dez canais do YouTube em inglês por nível e sotaque, verificados em dezembro de 2026, com um teste de dez minutos antes de assinar.",
+          "draft": false
+        },
+        "ru": {
+          "slug": "best-youtube-channels-to-learn-english",
+          "title": "Английский на YouTube: 10 каналов по уровням",
+          "excerpt": "Десять каналов YouTube для изучения английского по уровням и акцентам, проверено в декабре 2026 года, с десятиминутным тестом перед подпиской.",
+          "draft": false
+        },
+        "zh-HK": {
+          "slug": "best-youtube-channels-to-learn-english",
+          "title": "學英文 YouTube 頻道：按程度揀 10 個",
+          "excerpt": "10 個英文頻道，按程度同口音分好，2026 年 12 月查過。訂閱之前，花十分鐘試下啱唔啱你程度。",
+          "draft": false
+        },
+        "zh": {
+          "slug": "best-youtube-channels-to-learn-english",
+          "title": "学英语 YouTube 频道：按水平选 10 个",
+          "excerpt": "10 个英语频道，按水平和口音分好，2026 年 12 月核查过。订阅前先花十分钟测一测合不合你的水平。",
+          "draft": false
+        }
+      }
+    },
+    {
       "dir": "best-youtube-channels-to-learn-chinese",
       "publishedAt": "2026-12-25",
       "cover": "cover.jpg",
