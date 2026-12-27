@@ -1107,73 +1107,85 @@
           "slug": "best-podcasts-to-learn-chinese",
           "title": "Chinesisch lernen mit Podcasts: 10 Sendungen nach Niveau",
           "excerpt": "Zehn Mandarin-Podcasts nach HSK-Niveau, mit Zehn-Minuten-Test, ehrlicher Angabe zu beendeten Sendungen und einer Hör-Lese-Schleife, die Wörter festigt.",
-          "draft": false
+          "draft": false,
+          "updatedAt": "2026-12-26"
         },
         "en": {
           "slug": "best-podcasts-to-learn-chinese",
           "title": "Best Podcasts to Learn Chinese: 10 Shows by Level",
           "excerpt": "Ten Mandarin podcasts by HSK level, with a ten-minute test, an honest note on finished shows, and a listen-read-listen loop that makes words stick.",
-          "draft": false
+          "draft": false,
+          "updatedAt": "2026-12-26"
         },
         "es": {
           "slug": "best-podcasts-to-learn-chinese",
           "title": "Los mejores pódcasts para aprender chino por nivel",
           "excerpt": "Diez pódcasts de mandarín por nivel HSK, con una prueba de diez minutos y un ciclo de escuchar, leer y volver a escuchar.",
-          "draft": false
+          "draft": false,
+          "updatedAt": "2026-12-26"
         },
         "fr": {
           "slug": "best-podcasts-to-learn-chinese",
           "title": "Apprendre le chinois avec des podcasts : 10 émissions par niveau",
           "excerpt": "Dix podcasts en mandarin par niveau HSK, un test de dix minutes, le point sur les émissions terminées et une boucle écoute-lecture-écoute qui ancre les mots.",
-          "draft": false
+          "draft": false,
+          "updatedAt": "2026-12-26"
         },
         "it": {
           "slug": "best-podcasts-to-learn-chinese",
           "title": "I migliori podcast per imparare il cinese: 10 per livello",
           "excerpt": "Dieci podcast in mandarino per livello HSK, con un test di dieci minuti, una nota onesta sulle serie finite e un ciclo ascolta-leggi-ascolta.",
-          "draft": false
+          "draft": false,
+          "updatedAt": "2026-12-26"
         },
         "ja": {
           "slug": "best-podcasts-to-learn-chinese",
           "title": "中国語ポッドキャスト10選：レベル別",
           "excerpt": "HSKレベル別に中国語ポッドキャストを10本紹介。10分テスト、配信終了番組の見分け方、単語が残る聞く・読む・聞く循環も解説します。",
-          "draft": false
+          "draft": false,
+          "updatedAt": "2026-12-26"
         },
         "ko": {
           "slug": "best-podcasts-to-learn-chinese",
           "title": "중국어 팟캐스트 10선: 수준별 추천",
           "excerpt": "HSK 수준별로 중국어 팟캐스트 10개를 골랐습니다. 10분 테스트, 종료된 프로그램 확인법, 단어가 남는 듣기·읽기·듣기 순환까지 담았습니다.",
-          "draft": false
+          "draft": false,
+          "updatedAt": "2026-12-26"
         },
         "nl": {
           "slug": "best-podcasts-to-learn-chinese",
           "title": "Beste podcasts om Chinees te leren: 10 shows per niveau",
           "excerpt": "Tien Mandarijn-podcasts per HSK-niveau, met een test van tien minuten, een eerlijke noot over gestopte shows en een luister-lees-luisterlus.",
-          "draft": false
+          "draft": false,
+          "updatedAt": "2026-12-26"
         },
         "pt": {
           "slug": "best-podcasts-to-learn-chinese",
           "title": "Os melhores podcasts para aprender chinês por nível",
           "excerpt": "Dez podcasts de mandarim por nível HSK, com um teste de dez minutos e um ciclo de ouvir, ler e ouvir de novo.",
-          "draft": false
+          "draft": false,
+          "updatedAt": "2026-12-26"
         },
         "ru": {
           "slug": "best-podcasts-to-learn-chinese",
           "title": "Лучшие подкасты для изучения китайского: 10 по уровням",
           "excerpt": "Десять подкастов на мандаринском по уровням HSK: тест на десять минут, честная заметка о завершённых шоу и цикл «слушай — читай — слушай».",
-          "draft": false
+          "draft": false,
+          "updatedAt": "2026-12-26"
         },
         "zh-HK": {
           "slug": "best-podcasts-to-learn-chinese",
           "title": "學中文的播客：依程度選10個",
           "excerpt": "十個華語播客，依HSK程度分好，附十分鐘測試和聽讀聽循環，幫你把聽到的詞留下來。",
-          "draft": false
+          "draft": false,
+          "updatedAt": "2026-12-26"
         },
         "zh": {
           "slug": "best-podcasts-to-learn-chinese",
           "title": "学中文的播客：按等级选10个",
           "excerpt": "十个普通话播客，按HSK等级分好，附十分钟测试和听读听循环，帮你把听到的词留下来。",
-          "draft": false
+          "draft": false,
+          "updatedAt": "2026-12-26"
         }
       }
     },
@@ -1191,73 +1203,85 @@
           "slug": "best-podcasts-to-learn-russian",
           "title": "Russisch-Podcasts: 10 Sendungen für jedes Niveau",
           "excerpt": "Zehn russische Podcasts nach GER-Niveau, ein Zehn-Minuten-Test und eine Hör-Lese-Schleife, mit der Wörter wirklich hängen bleiben.",
-          "draft": false
+          "draft": false,
+          "updatedAt": "2026-12-26"
         },
         "en": {
           "slug": "best-podcasts-to-learn-russian",
           "title": "Best Podcasts to Learn Russian: 10 Shows by Level",
           "excerpt": "Ten Russian podcasts by CEFR level, with a ten-minute test, an honest note on finished shows, and a listen-read-listen loop that makes words stick.",
-          "draft": false
+          "draft": false,
+          "updatedAt": "2026-12-26"
         },
         "es": {
           "slug": "best-podcasts-to-learn-russian",
           "title": "Podcasts para aprender ruso: 10 programas por nivel",
           "excerpt": "Diez podcasts en ruso por nivel MCER, una prueba de diez minutos y un ciclo de escuchar-leer que fija el vocabulario.",
-          "draft": false
+          "draft": false,
+          "updatedAt": "2026-12-26"
         },
         "fr": {
           "slug": "best-podcasts-to-learn-russian",
           "title": "Podcasts en russe : 10 émissions pour chaque niveau",
           "excerpt": "Dix podcasts russes classés par niveau CECR, un test de dix minutes et une boucle écoute-lecture qui fait retenir les mots.",
-          "draft": false
+          "draft": false,
+          "updatedAt": "2026-12-26"
         },
         "it": {
           "slug": "best-podcasts-to-learn-russian",
           "title": "Podcast per imparare il russo: 10 programmi per livello",
           "excerpt": "Dieci podcast di russo per livello QCER, con un test di dieci minuti, programmi già conclusi e un ciclo ascolta-leggi-ascolta che fissa le parole.",
-          "draft": false
+          "draft": false,
+          "updatedAt": "2026-12-26"
         },
         "ja": {
           "slug": "best-podcasts-to-learn-russian",
           "title": "ロシア語ポッドキャスト10選、レベル別ガイド",
           "excerpt": "CEFRレベル別にロシア語ポッドキャスト10番組を紹介。10分テスト、終了した番組の正直な注記、聞く・読む・聞く循環まで。",
-          "draft": false
+          "draft": false,
+          "updatedAt": "2026-12-26"
         },
         "ko": {
           "slug": "best-podcasts-to-learn-russian",
           "title": "레벨별 러시아어 팟캐스트 10선",
           "excerpt": "CEFR 레벨별로 고른 러시아어 팟캐스트 10개. 10분 테스트, 종료된 프로그램에 대한 솔직한 안내, 듣기-읽기-듣기 루프까지.",
-          "draft": false
+          "draft": false,
+          "updatedAt": "2026-12-26"
         },
         "nl": {
           "slug": "best-podcasts-to-learn-russian",
           "title": "Russisch leren met podcasts: 10 shows per niveau",
           "excerpt": "Tien Russische podcasts per ERK-niveau, met een test van tien minuten, eerlijke notities over gestopte shows en een luister-lees-luisterlus.",
-          "draft": false
+          "draft": false,
+          "updatedAt": "2026-12-26"
         },
         "pt": {
           "slug": "best-podcasts-to-learn-russian",
           "title": "Podcasts para aprender russo: 10 programas por nível",
           "excerpt": "Dez podcasts de russo por nível do QECR, com um teste de dez minutos, programas já encerrados e um ciclo ouvir-ler-ouvir que fixa as palavras.",
-          "draft": false
+          "draft": false,
+          "updatedAt": "2026-12-26"
         },
         "ru": {
           "slug": "best-podcasts-to-learn-russian",
           "title": "Подкасты для изучения русского: 10 шоу по уровням",
           "excerpt": "Десять подкастов по русскому по уровням CEFR, тест на десять минут, честная пометка о завершённых шоу и цикл «слушай-читай-слушай».",
-          "draft": false
+          "draft": false,
+          "updatedAt": "2026-12-26"
         },
         "zh-HK": {
           "slug": "best-podcasts-to-learn-russian",
           "title": "學俄語播客：按程度選10個節目",
           "excerpt": "十個俄語播客按CEFR等級排好，附十分鐘自測、停更提醒，與聽讀聽循環，幫生詞記牢。",
-          "draft": false
+          "draft": false,
+          "updatedAt": "2026-12-26"
         },
         "zh": {
           "slug": "best-podcasts-to-learn-russian",
           "title": "学俄语播客：按水平选10个节目",
           "excerpt": "十个俄语播客按CEFR等级排好，附十分钟自测、停更提醒，和听读听循环，帮生词记牢。",
-          "draft": false
+          "draft": false,
+          "updatedAt": "2026-12-26"
         }
       }
     },
@@ -1275,73 +1299,85 @@
           "slug": "best-podcasts-to-learn-korean",
           "title": "Koreanisch lernen mit Podcasts: 10 Sendungen nach Niveau",
           "excerpt": "Zehn koreanische Podcasts nach TOPIK-Niveau, mit einem Zehn-Minuten-Test, einem ehrlichen Blick auf beendete Sendungen und einer Hör-Lese-Hör-Schleife für neue Wörter.",
-          "draft": false
+          "draft": false,
+          "updatedAt": "2026-12-26"
         },
         "en": {
           "slug": "best-podcasts-to-learn-korean",
           "title": "Best Podcasts to Learn Korean: 10 Shows by Level",
           "excerpt": "Ten Korean podcasts by TOPIK level, with a ten-minute test, an honest note on stopped shows, and a listen-read-listen loop that makes words stick.",
-          "draft": false
+          "draft": false,
+          "updatedAt": "2026-12-26"
         },
         "es": {
           "slug": "best-podcasts-to-learn-korean",
           "title": "Los mejores podcasts para aprender coreano por nivel",
           "excerpt": "Diez podcasts en coreano ordenados por nivel TOPIK, con una prueba de diez minutos, qué programas han parado y un ciclo de escuchar, leer y volver a escuchar.",
-          "draft": false
+          "draft": false,
+          "updatedAt": "2026-12-26"
         },
         "fr": {
           "slug": "best-podcasts-to-learn-korean",
           "title": "Apprendre le coréen en podcasts : 10 émissions par niveau",
           "excerpt": "Dix podcasts coréens classés par niveau TOPIK, avec un test de dix minutes, un point honnête sur les émissions arrêtées et une boucle écoute-lecture-écoute pour les mots.",
-          "draft": false
+          "draft": false,
+          "updatedAt": "2026-12-26"
         },
         "it": {
           "slug": "best-podcasts-to-learn-korean",
           "title": "Podcast per imparare il coreano: 10 programmi per livello",
           "excerpt": "Dieci podcast in coreano divisi per livello TOPIK, un test di dieci minuti per capire da dove partire e un metodo ascolta-leggi-ascolta per fissare le parole.",
-          "draft": false
+          "draft": false,
+          "updatedAt": "2026-12-26"
         },
         "ja": {
           "slug": "best-podcasts-to-learn-korean",
           "title": "韓国語ポッドキャスト10選、レベル別",
           "excerpt": "韓国語ポッドキャスト10番組をTOPIKレベル別に並べ、10分の判定テスト、配信が止まった番組の正直な注記、1話を単語に変える聞く・読む・聞くの手順を添えた。",
-          "draft": false
+          "draft": false,
+          "updatedAt": "2026-12-26"
         },
         "ko": {
           "slug": "best-podcasts-to-learn-korean",
           "title": "한국어 학습 팟캐스트 10선: 수준별 추천",
           "excerpt": "TOPIK 수준별로 정리한 한국어 팟캐스트 10개. 10분 테스트로 내 수준을 확인하고, 업데이트가 멈춘 방송을 가려내고, 듣기-읽기-듣기 루프로 단어를 남기는 법.",
-          "draft": false
+          "draft": false,
+          "updatedAt": "2026-12-26"
         },
         "nl": {
           "slug": "best-podcasts-to-learn-korean",
           "title": "De beste podcasts om Koreaans te leren, per niveau",
           "excerpt": "Tien Koreaanse podcasts gesorteerd op TOPIK-niveau, met een test van tien minuten, welke shows zijn gestopt en een luister-lees-luisterlus die woorden laat beklijven.",
-          "draft": false
+          "draft": false,
+          "updatedAt": "2026-12-26"
         },
         "pt": {
           "slug": "best-podcasts-to-learn-korean",
           "title": "Os melhores podcasts para aprender coreano por nível",
           "excerpt": "Dez podcasts em coreano organizados por nível TOPIK, com um teste de dez minutos, quais programas pararam e um ciclo de ouvir, ler e ouvir de novo.",
-          "draft": false
+          "draft": false,
+          "updatedAt": "2026-12-26"
         },
         "ru": {
           "slug": "best-podcasts-to-learn-korean",
           "title": "Подкасты для изучения корейского: 10 шоу по уровням",
           "excerpt": "Десять корейских подкастов по уровням TOPIK, десятиминутный тест уровня и цикл «слушай, читай, слушай», который превращает выпуск в слова.",
-          "draft": false
+          "draft": false,
+          "updatedAt": "2026-12-26"
         },
         "zh-HK": {
           "slug": "best-podcasts-to-learn-korean",
           "title": "學韓語Podcast：按等級選十檔",
           "excerpt": "十檔韓語Podcast按TOPIK等級排好，附十分鐘自測、哪些已停更的實話，還有聽讀聽一輪把一集變成生詞的方法。",
-          "draft": false
+          "draft": false,
+          "updatedAt": "2026-12-26"
         },
         "zh": {
           "slug": "best-podcasts-to-learn-korean",
           "title": "学韩语的播客：按等级选十档",
           "excerpt": "十档韩语播客按TOPIK等级排好，附十分钟自测、哪些已停更的实话，还有听读听一轮把一集变成生词的方法。",
-          "draft": false
+          "draft": false,
+          "updatedAt": "2026-12-26"
         }
       }
     },
@@ -1359,73 +1395,85 @@
           "slug": "best-podcasts-to-learn-japanese",
           "title": "Japanisch lernen mit Podcasts: 10 Sendungen nach Niveau",
           "excerpt": "Zehn japanische Podcasts, die noch erscheinen, nach JLPT-Niveau sortiert, mit einem Zehn-Minuten-Test für dein Niveau und einer Hör-Lese-Hör-Schleife, die Wörter haften lässt.",
-          "draft": false
+          "draft": false,
+          "updatedAt": "2026-12-26"
         },
         "en": {
           "slug": "best-podcasts-to-learn-japanese",
           "title": "Best Podcasts to Learn Japanese: 10 Shows by Level",
           "excerpt": "Ten Japanese podcasts that still publish, sorted by JLPT level, with a ten-minute test for your level and a listen-read-listen loop that turns one episode into words that stick.",
-          "draft": false
+          "draft": false,
+          "updatedAt": "2026-12-26"
         },
         "es": {
           "slug": "best-podcasts-to-learn-japanese",
           "title": "Aprender japonés con pódcasts: 10 programas por nivel",
           "excerpt": "Diez pódcasts japoneses que siguen publicando, por nivel JLPT, con una prueba de diez minutos y un ciclo escuchar-leer-escuchar que convierte un episodio en palabras que se quedan.",
-          "draft": false
+          "draft": false,
+          "updatedAt": "2026-12-26"
         },
         "fr": {
           "slug": "best-podcasts-to-learn-japanese",
           "title": "Apprendre le japonais en podcast : 10 émissions par niveau",
           "excerpt": "Dix podcasts japonais encore en activité, classés par niveau JLPT, avec un test de dix minutes et une boucle écouter-lire-écouter qui transforme un épisode en mots qui restent.",
-          "draft": false
+          "draft": false,
+          "updatedAt": "2026-12-26"
         },
         "it": {
           "slug": "best-podcasts-to-learn-japanese",
           "title": "Imparare il giapponese con i podcast: 10 programmi per livello",
           "excerpt": "Dieci podcast giapponesi ancora attivi, ordinati per livello JLPT, con un test di dieci minuti e un ciclo ascolta-leggi-riascolta che trasforma un episodio in parole che restano.",
-          "draft": false
+          "draft": false,
+          "updatedAt": "2026-12-26"
         },
         "ja": {
           "slug": "best-podcasts-to-learn-japanese",
           "title": "日本語学習ポッドキャスト10選：レベル別ガイド",
           "excerpt": "今も更新中の日本語ポッドキャスト10番組を、JLPTレベル別に紹介。10分テストと「聴く・読む・聴く」ループで、1回分を定着する単語に変える。",
-          "draft": false
+          "draft": false,
+          "updatedAt": "2026-12-26"
         },
         "ko": {
           "slug": "best-podcasts-to-learn-japanese",
           "title": "일본어 학습 팟캐스트 10선: 수준별 추천",
           "excerpt": "지금도 업데이트되는 일본어 팟캐스트 10개를 JLPT 수준별로 정리했다. 10분 테스트와 듣기-읽기-듣기 루프로 한 편을 오래 남는 단어로 바꾸는 법.",
-          "draft": false
+          "draft": false,
+          "updatedAt": "2026-12-26"
         },
         "nl": {
           "slug": "best-podcasts-to-learn-japanese",
           "title": "Japans leren met podcasts: 10 shows per niveau",
           "excerpt": "Tien Japanse podcasts die nog verschijnen, per JLPT-niveau, met een test van tien minuten en een luister-lees-luisterlus die van één aflevering woorden maakt die blijven hangen.",
-          "draft": false
+          "draft": false,
+          "updatedAt": "2026-12-26"
         },
         "pt": {
           "slug": "best-podcasts-to-learn-japanese",
           "title": "Aprender japonês com podcasts: 10 programas por nível",
           "excerpt": "Dez podcasts japoneses que ainda publicam, por nível JLPT, com um teste de dez minutos e um ciclo ouvir-ler-ouvir que transforma um episódio em palavras que ficam.",
-          "draft": false
+          "draft": false,
+          "updatedAt": "2026-12-26"
         },
         "ru": {
           "slug": "best-podcasts-to-learn-japanese",
           "title": "Японский по подкастам: 10 шоу по уровням",
           "excerpt": "Десять японских подкастов, которые всё ещё выходят, по уровням JLPT: десятиминутный тест и цикл «слушай — читай — слушай», превращающий выпуск в слова, которые запоминаются.",
-          "draft": false
+          "draft": false,
+          "updatedAt": "2026-12-26"
         },
         "zh-HK": {
           "slug": "best-podcasts-to-learn-japanese",
           "title": "學日語播客 10 檔：按 JLPT 等級分",
           "excerpt": "10 檔仍在更新的日語播客，按 JLPT 等級排好。附十分鐘水平測試，和一套聽讀循環，讓一期節目變成記得住的詞。",
-          "draft": false
+          "draft": false,
+          "updatedAt": "2026-12-26"
         },
         "zh": {
           "slug": "best-podcasts-to-learn-japanese",
           "title": "学日语播客 10 档：按 JLPT 等级分",
           "excerpt": "10 档仍在更新的日语播客，按 JLPT 等级排好。附十分钟水平测试，和一套听读循环，让一期节目变成记得住的词。",
-          "draft": false
+          "draft": false,
+          "updatedAt": "2026-12-26"
         }
       }
     },
@@ -1443,73 +1491,85 @@
           "slug": "best-podcasts-to-learn-portuguese",
           "title": "Portugiesisch lernen mit Podcasts: 10 Sendungen nach Niveau",
           "excerpt": "Zehn portugiesische Podcasts, die noch erscheinen, nach Niveau sortiert, mit Zehn-Minuten-Test und Hör-Lese-Hör-Schleife, die eine Folge in Wörter verwandelt, die bleiben.",
-          "draft": false
+          "draft": false,
+          "updatedAt": "2026-12-26"
         },
         "en": {
           "slug": "best-podcasts-to-learn-portuguese",
           "title": "Best Podcasts to Learn Portuguese: 10 Shows by Level",
           "excerpt": "Ten Portuguese podcasts that still publish, sorted by level, with a ten-minute test for your level and a listen-read-listen loop that turns one episode into words that stick.",
-          "draft": false
+          "draft": false,
+          "updatedAt": "2026-12-26"
         },
         "es": {
           "slug": "best-podcasts-to-learn-portuguese",
           "title": "Aprender portugués con pódcasts: 10 programas por nivel",
           "excerpt": "Diez pódcasts en portugués que siguen publicando, por nivel, con una prueba de diez minutos y un bucle escuchar-leer-escuchar que convierte un episodio en palabras que se quedan.",
-          "draft": false
+          "draft": false,
+          "updatedAt": "2026-12-26"
         },
         "fr": {
           "slug": "best-podcasts-to-learn-portuguese",
           "title": "Apprendre le portugais en podcast : 10 émissions par niveau",
           "excerpt": "Dix podcasts en portugais qui publient encore, classés par niveau, avec un test de dix minutes et une boucle écouter-lire-écouter qui transforme un épisode en mots qui restent.",
-          "draft": false
+          "draft": false,
+          "updatedAt": "2026-12-26"
         },
         "it": {
           "slug": "best-podcasts-to-learn-portuguese",
           "title": "Imparare il portoghese con i podcast: 10 programmi per livello",
           "excerpt": "Dieci podcast in portoghese che pubblicano ancora, per livello, con un test di dieci minuti e un ciclo ascolta-leggi-ascolta che trasforma un episodio in parole che restano.",
-          "draft": false
+          "draft": false,
+          "updatedAt": "2026-12-26"
         },
         "ja": {
           "slug": "best-podcasts-to-learn-portuguese",
           "title": "ポルトガル語ポッドキャスト10選：レベル別",
           "excerpt": "今も更新中のポルトガル語ポッドキャスト10本をレベル別に紹介。10分テストと「聴く・読む・聴く」ループで、1回分を定着する単語に変える。",
-          "draft": false
+          "draft": false,
+          "updatedAt": "2026-12-26"
         },
         "ko": {
           "slug": "best-podcasts-to-learn-portuguese",
           "title": "포르투갈어 팟캐스트 10선: 수준별 추천",
           "excerpt": "지금도 업데이트되는 포르투갈어 팟캐스트 10개를 수준별로 정리했다. 10분 테스트와 듣기-읽기-듣기 루프로 한 회분을 오래 남는 단어로 바꾼다.",
-          "draft": false
+          "draft": false,
+          "updatedAt": "2026-12-26"
         },
         "nl": {
           "slug": "best-podcasts-to-learn-portuguese",
           "title": "Portugees leren met podcasts: 10 shows per niveau",
           "excerpt": "Tien Portugese podcasts die nog verschijnen, per niveau, met een test van tien minuten en een luister-lees-luisterlus die van één aflevering woorden maakt die blijven hangen.",
-          "draft": false
+          "draft": false,
+          "updatedAt": "2026-12-26"
         },
         "pt": {
           "slug": "best-podcasts-to-learn-portuguese",
           "title": "Aprender português com podcasts: 10 programas por nível",
           "excerpt": "Dez podcasts em português que ainda publicam, ordenados por nível, com um teste de dez minutos e um ciclo ouvir-ler-ouvir que transforma um episódio em palavras que ficam.",
-          "draft": false
+          "draft": false,
+          "updatedAt": "2026-12-26"
         },
         "ru": {
           "slug": "best-podcasts-to-learn-portuguese",
           "title": "Португальский по подкастам: 10 шоу по уровням",
           "excerpt": "Десять подкастов на португальском, которые выходят, по уровням, с десятиминутным тестом и циклом «слушай — читай — слушай», который превращает выпуск в слова, которые запоминаются.",
-          "draft": false
+          "draft": false,
+          "updatedAt": "2026-12-26"
         },
         "zh-HK": {
           "slug": "best-podcasts-to-learn-portuguese",
           "title": "學葡語的10個播客：按程度揀",
           "excerpt": "十檔仍在更新的葡語播客，按程度分級，附十分鐘測程度法與聽讀聽循環，把一集變成記得住的詞。",
-          "draft": false
+          "draft": false,
+          "updatedAt": "2026-12-26"
         },
         "zh": {
           "slug": "best-podcasts-to-learn-portuguese",
           "title": "学葡语的10个播客：按水平选",
           "excerpt": "十档仍在更新的葡语播客，按水平分级，附十分钟测水平法与听读听循环，把一集变成记得住的词。",
-          "draft": false
+          "draft": false,
+          "updatedAt": "2026-12-26"
         }
       }
     },
@@ -1527,73 +1587,85 @@
           "slug": "best-podcasts-to-learn-italian",
           "title": "Die besten Podcasts zum Italienischlernen: 10 Sendungen nach Niveau",
           "excerpt": "Zehn italienische Podcasts, die noch erscheinen, nach Niveau sortiert, mit einem Zehn-Minuten-Test und einer Hör-Lese-Hör-Schleife, die aus einer Folge Wörter macht, die bleiben.",
-          "draft": false
+          "draft": false,
+          "updatedAt": "2026-12-26"
         },
         "en": {
           "slug": "best-podcasts-to-learn-italian",
           "title": "Best Podcasts to Learn Italian: 10 Shows by Level",
           "excerpt": "Ten Italian podcasts that still publish, sorted by level, with a ten-minute test for your level and a listen-read-listen loop that turns one episode into words that stick.",
-          "draft": false
+          "draft": false,
+          "updatedAt": "2026-12-26"
         },
         "es": {
           "slug": "best-podcasts-to-learn-italian",
           "title": "Los mejores pódcasts para aprender italiano: 10 programas por nivel",
           "excerpt": "Diez pódcasts de italiano que siguen publicándose, ordenados por nivel, con una prueba de diez minutos y un ciclo de escuchar-leer-escuchar.",
-          "draft": false
+          "draft": false,
+          "updatedAt": "2026-12-26"
         },
         "fr": {
           "slug": "best-podcasts-to-learn-italian",
           "title": "Les meilleurs podcasts pour apprendre l'italien : 10 émissions par niveau",
           "excerpt": "Dix podcasts d'italien toujours publiés, classés par niveau, avec un test de dix minutes et une boucle écouter-lire-écouter qui transforme un épisode en mots qui restent.",
-          "draft": false
+          "draft": false,
+          "updatedAt": "2026-12-26"
         },
         "it": {
           "slug": "best-podcasts-to-learn-italian",
           "title": "I migliori podcast per imparare l'italiano: 10 programmi per livello",
           "excerpt": "Dieci podcast di italiano ancora in onda, ordinati per livello, con un test di dieci minuti e un ciclo ascolta-leggi-riascolta che trasforma un episodio in parole che restano.",
-          "draft": false
+          "draft": false,
+          "updatedAt": "2026-12-26"
         },
         "ja": {
           "slug": "best-podcasts-to-learn-italian",
           "title": "イタリア語学習におすすめのポッドキャスト10選",
           "excerpt": "今も更新中のイタリア語ポッドキャスト10番組をレベル別に紹介。10分テストと「聴く・読む・聴く」ループ付き。",
-          "draft": false
+          "draft": false,
+          "updatedAt": "2026-12-26"
         },
         "ko": {
           "slug": "best-podcasts-to-learn-italian",
           "title": "이탈리아어 학습에 좋은 팟캐스트 10선",
           "excerpt": "지금도 업데이트되는 이탈리아어 팟캐스트 10개를 수준별로 정리했다. 10분 테스트와 듣기·읽기·듣기 루프도 함께.",
-          "draft": false
+          "draft": false,
+          "updatedAt": "2026-12-26"
         },
         "nl": {
           "slug": "best-podcasts-to-learn-italian",
           "title": "De beste podcasts om Italiaans te leren: 10 shows per niveau",
           "excerpt": "Tien Italiaanse podcasts die nog verschijnen, gesorteerd op niveau, met een test van tien minuten en een luister-lees-luisterlus die van één aflevering woorden maakt die blijven.",
-          "draft": false
+          "draft": false,
+          "updatedAt": "2026-12-26"
         },
         "pt": {
           "slug": "best-podcasts-to-learn-italian",
           "title": "Os melhores podcasts para aprender italiano: 10 programas por nível",
           "excerpt": "Dez podcasts de italiano que continuam a ser publicados, ordenados por nível, com um teste de dez minutos e um ciclo ouvir-ler-ouvir.",
-          "draft": false
+          "draft": false,
+          "updatedAt": "2026-12-26"
         },
         "ru": {
           "slug": "best-podcasts-to-learn-italian",
           "title": "Лучшие подкасты для изучения итальянского: 10 шоу по уровням",
           "excerpt": "Десять итальянских подкастов, которые до сих пор выходят, по уровням, с десятиминутным тестом и циклом «слушай — читай — слушай».",
-          "draft": false
+          "draft": false,
+          "updatedAt": "2026-12-26"
         },
         "zh-HK": {
           "slug": "best-podcasts-to-learn-italian",
           "title": "學意大利語最好的播客：按級別選 10 檔",
           "excerpt": "十檔仍在更新的意大利語播客，按級別排好，附十分鐘水平測試和聽讀聽循環，聽一集就能留下生詞。",
-          "draft": false
+          "draft": false,
+          "updatedAt": "2026-12-26"
         },
         "zh": {
           "slug": "best-podcasts-to-learn-italian",
           "title": "学意大利语最好的播客：按级别选 10 档",
           "excerpt": "十档仍在更新的意大利语播客，按级别排好，附十分钟水平测试和听读听循环，听一集就能留下生词。",
-          "draft": false
+          "draft": false,
+          "updatedAt": "2026-12-26"
         }
       }
     },
@@ -1611,73 +1683,85 @@
           "slug": "best-podcasts-to-learn-german",
           "title": "Die besten Podcasts zum Deutschlernen: 10 Sendungen nach Niveau",
           "excerpt": "Zehn Deutsch-Podcasts, die noch erscheinen, nach Niveau sortiert, mit einem Zehn-Minuten-Test und einer Hör-Lese-Hör-Schleife.",
-          "draft": false
+          "draft": false,
+          "updatedAt": "2026-12-26"
         },
         "en": {
           "slug": "best-podcasts-to-learn-german",
           "title": "Best Podcasts to Learn German: 10 Shows by Level",
           "excerpt": "Ten German podcasts that still publish, sorted by level, with a ten-minute test for your level and a listen-read-listen loop that turns one episode into words that stick.",
-          "draft": false
+          "draft": false,
+          "updatedAt": "2026-12-26"
         },
         "es": {
           "slug": "best-podcasts-to-learn-german",
           "title": "Los mejores pódcasts para aprender alemán: 10 programas por nivel",
           "excerpt": "Diez pódcasts de alemán que siguen publicándose, ordenados por nivel, con una prueba de diez minutos y un ciclo de escuchar-leer-escuchar.",
-          "draft": false
+          "draft": false,
+          "updatedAt": "2026-12-26"
         },
         "fr": {
           "slug": "best-podcasts-to-learn-german",
           "title": "Les meilleurs podcasts pour apprendre l'allemand : 10 émissions par niveau",
           "excerpt": "Dix podcasts d'allemand toujours publiés, classés par niveau, avec un test de dix minutes et une boucle écouter-lire-écouter.",
-          "draft": false
+          "draft": false,
+          "updatedAt": "2026-12-26"
         },
         "it": {
           "slug": "best-podcasts-to-learn-german",
           "title": "I migliori podcast per imparare il tedesco: 10 programmi per livello",
           "excerpt": "Dieci podcast di tedesco ancora in onda, ordinati per livello, con un test di dieci minuti e un ciclo ascolta-leggi-riascolta.",
-          "draft": false
+          "draft": false,
+          "updatedAt": "2026-12-26"
         },
         "ja": {
           "slug": "best-podcasts-to-learn-german",
           "title": "ドイツ語学習におすすめのポッドキャスト10選",
           "excerpt": "今も更新中のドイツ語ポッドキャスト10番組をレベル別に紹介。10分テストと「聴く・読む・聴く」ループ付き。",
-          "draft": false
+          "draft": false,
+          "updatedAt": "2026-12-26"
         },
         "ko": {
           "slug": "best-podcasts-to-learn-german",
           "title": "독일어 학습에 좋은 팟캐스트 10선",
           "excerpt": "지금도 업데이트되는 독일어 팟캐스트 10개를 수준별로 정리했다. 10분 테스트와 듣기·읽기·듣기 루프도 함께.",
-          "draft": false
+          "draft": false,
+          "updatedAt": "2026-12-26"
         },
         "nl": {
           "slug": "best-podcasts-to-learn-german",
           "title": "De beste podcasts om Duits te leren: 10 programma's per niveau",
           "excerpt": "Tien Duitse podcasts die nog verschijnen, gesorteerd op niveau, met een test van tien minuten en een luister-lees-luisterlus.",
-          "draft": false
+          "draft": false,
+          "updatedAt": "2026-12-26"
         },
         "pt": {
           "slug": "best-podcasts-to-learn-german",
           "title": "Os melhores podcasts para aprender alemão: 10 programas por nível",
           "excerpt": "Dez podcasts de alemão que continuam a ser publicados, ordenados por nível, com um teste de dez minutos e um ciclo ouvir-ler-ouvir.",
-          "draft": false
+          "draft": false,
+          "updatedAt": "2026-12-26"
         },
         "ru": {
           "slug": "best-podcasts-to-learn-german",
           "title": "Лучшие подкасты для изучения немецкого: 10 шоу по уровням",
           "excerpt": "Десять немецких подкастов, которые до сих пор выходят, по уровням, с десятиминутным тестом и циклом «слушай — читай — слушай».",
-          "draft": false
+          "draft": false,
+          "updatedAt": "2026-12-26"
         },
         "zh-HK": {
           "slug": "best-podcasts-to-learn-german",
           "title": "學德語最好的播客：按級別選 10 檔",
           "excerpt": "十檔仍在更新的德語播客，按級別排好，附十分鐘水平測試和聽讀聽循環，聽一集就能留下生詞。",
-          "draft": false
+          "draft": false,
+          "updatedAt": "2026-12-26"
         },
         "zh": {
           "slug": "best-podcasts-to-learn-german",
           "title": "学德语最好的播客：按级别选 10 档",
           "excerpt": "十档仍在更新的德语播客，按级别排好，附十分钟水平测试和听读听循环，听一集就能留下生词。",
-          "draft": false
+          "draft": false,
+          "updatedAt": "2026-12-26"
         }
       }
     },
@@ -1695,73 +1779,85 @@
           "slug": "best-podcasts-to-learn-french",
           "title": "Die 10 besten Podcasts zum Französischlernen nach Niveau",
           "excerpt": "Zehn französische Podcasts, die noch erscheinen, sortiert nach Niveau — mit einem Zehn-Minuten-Test und einem Hör-Lese-Hör-Kreislauf, der aus Folgen Wörter macht, die bleiben.",
-          "draft": false
+          "draft": false,
+          "updatedAt": "2026-12-26"
         },
         "en": {
           "slug": "best-podcasts-to-learn-french",
           "title": "Best Podcasts to Learn French: 10 Shows by Level",
           "excerpt": "Ten French podcasts that still publish, sorted by level, with a ten-minute test for your level and a listen-read-listen loop that turns one episode into words that stick.",
-          "draft": false
+          "draft": false,
+          "updatedAt": "2026-12-26"
         },
         "es": {
           "slug": "best-podcasts-to-learn-french",
           "title": "Los 10 mejores pódcasts para aprender francés, por nivel",
           "excerpt": "Diez pódcasts de francés en publicación, ordenados por nivel, con una prueba de diez minutos y un ciclo escuchar-leer-escuchar que convierte un episodio en palabras que se quedan.",
-          "draft": false
+          "draft": false,
+          "updatedAt": "2026-12-26"
         },
         "fr": {
           "slug": "best-podcasts-to-learn-french",
           "title": "Les 10 meilleurs podcasts pour apprendre le français, par niveau",
           "excerpt": "Dix podcasts de français qui paraissent encore, classés par niveau, avec un test de dix minutes et une boucle écouter-lire-écouter qui transforme un épisode en mots retenus.",
-          "draft": false
+          "draft": false,
+          "updatedAt": "2026-12-26"
         },
         "it": {
           "slug": "best-podcasts-to-learn-french",
           "title": "I 10 migliori podcast per imparare il francese, per livello",
           "excerpt": "Dieci podcast francesi in pubblicazione, ordinati per livello, con un test di dieci minuti e un ciclo ascolta-leggi-riascolta che trasforma un episodio in parole che restano.",
-          "draft": false
+          "draft": false,
+          "updatedAt": "2026-12-26"
         },
         "ja": {
           "slug": "best-podcasts-to-learn-french",
           "title": "フランス語を学ぶポッドキャスト10選：レベル別",
           "excerpt": "今も配信中のフランス語ポッドキャスト10番組をレベル別に紹介。10分テストと「聴く・読む・聴く」の循環で、1回分を覚えた単語に変える。",
-          "draft": false
+          "draft": false,
+          "updatedAt": "2026-12-26"
         },
         "ko": {
           "slug": "best-podcasts-to-learn-french",
           "title": "프랑스어 배우기 좋은 팟캐스트 10선: 수준별",
           "excerpt": "지금도 방송 중인 프랑스어 팟캐스트 10개를 수준별로 소개한다. 10분 테스트와 듣고 읽고 다시 듣는 순환으로 한 회분을 외워지는 단어로 바꾼다.",
-          "draft": false
+          "draft": false,
+          "updatedAt": "2026-12-26"
         },
         "nl": {
           "slug": "best-podcasts-to-learn-french",
           "title": "De 10 beste podcasts om Frans te leren, per niveau",
           "excerpt": "Tien Franse podcasts die verschijnen, gesorteerd op niveau, met een test van tien minuten en een luister-lees-luisterlus die van een aflevering woorden maakt die blijven.",
-          "draft": false
+          "draft": false,
+          "updatedAt": "2026-12-26"
         },
         "pt": {
           "slug": "best-podcasts-to-learn-french",
           "title": "Os 10 melhores podcasts para aprender francês, por nível",
           "excerpt": "Dez podcasts de francês ainda em publicação, ordenados por nível, com um teste de dez minutos e um ciclo ouvir-ler-ouvir que transforma um episódio em palavras que ficam.",
-          "draft": false
+          "draft": false,
+          "updatedAt": "2026-12-26"
         },
         "ru": {
           "slug": "best-podcasts-to-learn-french",
           "title": "10 лучших подкастов для изучения французского по уровням",
           "excerpt": "Десять французских подкастов, которые всё ещё выходят, — по уровням, с десятиминутным тестом и циклом «слушай — читай — слушай», превращающим выпуск в слова, которые остаются.",
-          "draft": false
+          "draft": false,
+          "updatedAt": "2026-12-26"
         },
         "zh-HK": {
           "slug": "best-podcasts-to-learn-french",
           "title": "學法語最好的播客：按水平選的 10 檔",
           "excerpt": "10 檔仍在更新的法語播客，按水平分級，附十分鐘水平測試與聽讀聽循環，把一集變成記得住的詞。",
-          "draft": false
+          "draft": false,
+          "updatedAt": "2026-12-26"
         },
         "zh": {
           "slug": "best-podcasts-to-learn-french",
           "title": "学法语最好的播客：按水平选的 10 档",
           "excerpt": "10 档仍在更新的法语播客，按水平分级，附十分钟水平测试与听读听循环，把一集变成记得住的词。",
-          "draft": false
+          "draft": false,
+          "updatedAt": "2026-12-26"
         }
       }
     },
@@ -1779,73 +1875,85 @@
           "slug": "best-podcasts-to-learn-spanish",
           "title": "Die besten Podcasts zum Spanischlernen: 10 Sendungen nach Niveau",
           "excerpt": "Zehn spanische Podcasts, die noch erscheinen, nach Niveau sortiert, mit Zehn-Minuten-Test und Hör-Lese-Hör-Schleife, die Gehörtes in bleibende Wörter verwandelt.",
-          "draft": false
+          "draft": false,
+          "updatedAt": "2026-12-26"
         },
         "en": {
           "slug": "best-podcasts-to-learn-spanish",
           "title": "Best Podcasts to Learn Spanish: 10 Shows by Level",
           "excerpt": "Ten Spanish podcasts that still publish, sorted by level, with a ten-minute test for your level and a listen-read-listen loop that turns one episode into words that stick.",
-          "draft": false
+          "draft": false,
+          "updatedAt": "2026-12-26"
         },
         "es": {
           "slug": "best-podcasts-to-learn-spanish",
           "title": "Los mejores pódcasts para aprender español: 10 programas por nivel",
           "excerpt": "Diez pódcasts en español que siguen publicando, ordenados por nivel, con una prueba de diez minutos y un ciclo escuchar-leer-escuchar que convierte lo oído en palabras que quedan.",
-          "draft": false
+          "draft": false,
+          "updatedAt": "2026-12-26"
         },
         "fr": {
           "slug": "best-podcasts-to-learn-spanish",
           "title": "Les meilleurs podcasts pour apprendre l'espagnol : 10 émissions par niveau",
           "excerpt": "Dix podcasts d’espagnol encore actifs, classés par niveau, avec un test de dix minutes et une boucle écouter-lire-écouter qui transforme ce que vous entendez en mots retenus.",
-          "draft": false
+          "draft": false,
+          "updatedAt": "2026-12-26"
         },
         "it": {
           "slug": "best-podcasts-to-learn-spanish",
           "title": "I migliori podcast per imparare lo spagnolo: 10 programmi per livello",
           "excerpt": "Dieci podcast di spagnolo ancora attivi, divisi per livello, con un test di dieci minuti e un ciclo ascolta-leggi-ascolta che trasforma ciò che senti in parole che restano.",
-          "draft": false
+          "draft": false,
+          "updatedAt": "2026-12-26"
         },
         "ja": {
           "slug": "best-podcasts-to-learn-spanish",
           "title": "スペイン語学習におすすめのポッドキャスト10選",
           "excerpt": "今も更新が続くスペイン語ポッドキャスト10番組をレベル別に紹介。自分のレベルに合う回を見分ける10分テストと、聞いた言葉を定着させる「聞く・読む・聞く」学習法もあわせて解説します。",
-          "draft": false
+          "draft": false,
+          "updatedAt": "2026-12-26"
         },
         "ko": {
           "slug": "best-podcasts-to-learn-spanish",
           "title": "스페인어 학습에 좋은 팟캐스트 10선",
           "excerpt": "지금도 업데이트되는 스페인어 팟캐스트 10개를 수준별로 정리했습니다. 내 수준에 맞는 회차를 가리는 10분 테스트와 듣기·읽기·듣기 학습법도 함께 소개합니다.",
-          "draft": false
+          "draft": false,
+          "updatedAt": "2026-12-26"
         },
         "nl": {
           "slug": "best-podcasts-to-learn-spanish",
           "title": "De beste podcasts om Spaans te leren: 10 shows per niveau",
           "excerpt": "Tien Spaanse podcasts die nog verschijnen, gesorteerd per niveau, met een test van tien minuten en een luister-lees-luisterlus die van gehoord materiaal blijvende woorden maakt.",
-          "draft": false
+          "draft": false,
+          "updatedAt": "2026-12-26"
         },
         "pt": {
           "slug": "best-podcasts-to-learn-spanish",
           "title": "Os melhores podcasts para aprender espanhol: 10 programas por nível",
           "excerpt": "Dez podcasts de espanhol ainda ativos, organizados por nível, com um teste de dez minutos e um ciclo ouvir-ler-ouvir que transforma o que você ouve em palavras que ficam.",
-          "draft": false
+          "draft": false,
+          "updatedAt": "2026-12-26"
         },
         "ru": {
           "slug": "best-podcasts-to-learn-spanish",
           "title": "Лучшие подкасты для изучения испанского: 10 шоу по уровням",
           "excerpt": "Десять подкастов на испанском, которые выходят до сих пор, по уровням: десятиминутный тест и цикл «слушай, читай, слушай», который превращает услышанное в слова, которые остаются.",
-          "draft": false
+          "draft": false,
+          "updatedAt": "2026-12-26"
         },
         "zh-HK": {
           "slug": "best-podcasts-to-learn-spanish",
           "title": "學西班牙語最好的播客：按級別選 10 檔",
           "excerpt": "10 檔仍在更新的西班牙語播客，按級別排好；再加一個十分鐘測試，判斷一集是否合你的級別，以及聽讀聽循環，把聽到的變成留下的詞。",
-          "draft": false
+          "draft": false,
+          "updatedAt": "2026-12-26"
         },
         "zh": {
           "slug": "best-podcasts-to-learn-spanish",
           "title": "学西班牙语最好的播客：按级别选 10 档",
           "excerpt": "10 档仍在更新的西班牙语播客，按级别排好；再加一个十分钟测试，判断一集是否合你的级别，以及听读听循环，把听到的变成留下的词。",
-          "draft": false
+          "draft": false,
+          "updatedAt": "2026-12-26"
         }
       }
     },
@@ -1863,73 +1971,85 @@
           "slug": "learn-a-language-by-listening",
           "title": "Eine Sprache durch Hören lernen: Methode, Test und Leiter",
           "excerpt": "Hören wirkt, wenn du fast alles verstehst. Ein Zehn-Minuten-Test findet dein Niveau, die Hör-Lese-Hör-Schleife behält die Wörter, und vier Stufen führen dich zu echten Büchern.",
-          "draft": false
+          "draft": false,
+          "updatedAt": "2026-12-26"
         },
         "en": {
           "slug": "learn-a-language-by-listening",
           "title": "Learn a Language by Listening: Method, Test, Ladder",
           "excerpt": "Listening works when you can almost follow it. A ten-minute test finds your level, a listen-read-listen loop keeps the words, and a four-stage ladder carries you to real books.",
-          "draft": false
+          "draft": false,
+          "updatedAt": "2026-12-26"
         },
         "es": {
           "slug": "learn-a-language-by-listening",
           "title": "Aprender un idioma escuchando: método, prueba y escalera",
           "excerpt": "Escuchar funciona cuando casi todo se entiende. Un test de diez minutos halla tu nivel, el ciclo escucha-lectura-escucha guarda las palabras y cuatro peldaños llevan a los libros.",
-          "draft": false
+          "draft": false,
+          "updatedAt": "2026-12-26"
         },
         "fr": {
           "slug": "learn-a-language-by-listening",
           "title": "Apprendre une langue en écoutant : méthode, test et progression",
           "excerpt": "Écouter marche quand on comprend presque tout. Un test de dix minutes trouve votre niveau, la boucle écoute-lecture-écoute garde les mots, et quatre étapes mènent aux vrais livres.",
-          "draft": false
+          "draft": false,
+          "updatedAt": "2026-12-26"
         },
         "it": {
           "slug": "learn-a-language-by-listening",
           "title": "Imparare una lingua ascoltando: metodo, test e percorso",
           "excerpt": "Ascoltare funziona quando capisci quasi tutto. Un test di dieci minuti trova il livello, il ciclo ascolto-lettura-ascolto trattiene le parole e quattro gradini portano ai libri.",
-          "draft": false
+          "draft": false,
+          "updatedAt": "2026-12-26"
         },
         "ja": {
           "slug": "learn-a-language-by-listening",
           "title": "聞いて外国語を学ぶ：テストと4つの段階",
           "excerpt": "ほぼ聞き取れる音声こそ、聞く力を伸ばす。10分のテストでレベルを測り、聞く・読む・聞くの循環で単語を定着させ、4段階の梯子で本物の本へ。",
-          "draft": false
+          "draft": false,
+          "updatedAt": "2026-12-26"
         },
         "ko": {
           "slug": "learn-a-language-by-listening",
           "title": "듣기로 배우는 외국어: 수준 테스트와 4단계",
           "excerpt": "거의 알아들을 수 있을 때 듣기가 실력이 된다. 10분 테스트로 수준을 재고, 듣기-읽기-듣기 순환으로 단어를 남기며, 4단계 사다리로 진짜 책까지 간다.",
-          "draft": false
+          "draft": false,
+          "updatedAt": "2026-12-26"
         },
         "nl": {
           "slug": "learn-a-language-by-listening",
           "title": "Een taal leren door te luisteren: methode, test en ladder",
           "excerpt": "Luisteren werkt als je bijna alles verstaat. Een test van tien minuten vindt je niveau, een luister-lees-luisterlus houdt woorden vast en vier treden brengen je bij echte boeken.",
-          "draft": false
+          "draft": false,
+          "updatedAt": "2026-12-26"
         },
         "pt": {
           "slug": "learn-a-language-by-listening",
           "title": "Aprender um idioma ouvindo: método, teste e escada",
           "excerpt": "Ouvir funciona quando quase tudo se entende. Um teste de dez minutos acha o seu nível, o ciclo ouvir-ler-ouvir guarda as palavras e quatro degraus levam aos livros de verdade.",
-          "draft": false
+          "draft": false,
+          "updatedAt": "2026-12-26"
         },
         "ru": {
           "slug": "learn-a-language-by-listening",
           "title": "Учить язык на слух: метод, тест и лестница",
           "excerpt": "Слушание работает, когда понятно почти всё. Десятиминутный тест находит ваш уровень, цикл «слушай-читай-слушай» сохраняет слова, а лестница ведёт к настоящим книгам.",
-          "draft": false
+          "draft": false,
+          "updatedAt": "2026-12-26"
         },
         "zh-HK": {
           "slug": "learn-a-language-by-listening",
           "title": "靠聽學會一門語言：方法、測試與階梯",
           "excerpt": "聽得懂七八成，聽力先至有效。一個十分鐘測試定水平，聽讀聽循環留住生詞，四級階梯帶你走向真書。",
-          "draft": false
+          "draft": false,
+          "updatedAt": "2026-12-26"
         },
         "zh": {
           "slug": "learn-a-language-by-listening",
           "title": "靠听学会一门语言：方法、测试与阶梯",
           "excerpt": "听得懂七八成，听力才有效。一个十分钟测试定水平，听读听循环留住生词，四级阶梯带你走向真书。",
-          "draft": false
+          "draft": false,
+          "updatedAt": "2026-12-26"
         }
       }
     },
@@ -1947,73 +2067,85 @@
           "slug": "english-audiobooks-for-beginners",
           "title": "Englische Hörbücher für Anfänger: Hören und lernen",
           "excerpt": "Wähle ein englisches Hörbuch auf deinem Niveau, teste es in zehn Minuten und verwandle Gehörtes mit der Hör-Lese-Hör-Schleife in Wörter, die bleiben.",
-          "draft": false
+          "draft": false,
+          "updatedAt": "2026-12-26"
         },
         "en": {
           "slug": "english-audiobooks-for-beginners",
           "title": "English Audiobooks for Beginners: How to Listen and Learn",
           "excerpt": "Pick an English audiobook at your level, test it in ten minutes, and use a listen-read-listen loop to turn what you hear into words you keep.",
-          "draft": false
+          "draft": false,
+          "updatedAt": "2026-12-26"
         },
         "es": {
           "slug": "english-audiobooks-for-beginners",
           "title": "Audiolibros en inglés para principiantes: cómo escuchar y aprender",
           "excerpt": "Elige un audiolibro en inglés a tu nivel, pruébalo en diez minutos y convierte lo que escuchas en palabras que se quedan con el ciclo escuchar-leer-escuchar.",
-          "draft": false
+          "draft": false,
+          "updatedAt": "2026-12-26"
         },
         "fr": {
           "slug": "english-audiobooks-for-beginners",
           "title": "Livres audio en anglais pour débutants : écouter et apprendre",
           "excerpt": "Choisissez un livre audio en anglais à votre niveau, testez-le en dix minutes, et transformez ce que vous entendez en mots qui restent grâce à la boucle écouter-lire-écouter.",
-          "draft": false
+          "draft": false,
+          "updatedAt": "2026-12-26"
         },
         "it": {
           "slug": "english-audiobooks-for-beginners",
           "title": "Audiolibri in inglese per principianti: ascoltare e imparare",
           "excerpt": "Scegli un audiolibro in inglese al tuo livello, provalo in dieci minuti e trasforma ciò che ascolti in parole che restano con il ciclo ascolta-leggi-ascolta.",
-          "draft": false
+          "draft": false,
+          "updatedAt": "2026-12-26"
         },
         "ja": {
           "slug": "english-audiobooks-for-beginners",
           "title": "初心者のための英語オーディオブック入門",
           "excerpt": "自分のレベルに合った英語オーディオブックを選び、10分で試して、聴く・読む・聴くの流れで聞いた単語を定着させよう。",
-          "draft": false
+          "draft": false,
+          "updatedAt": "2026-12-26"
         },
         "ko": {
           "slug": "english-audiobooks-for-beginners",
           "title": "초보자를 위한 영어 오디오북 입문",
           "excerpt": "수준에 맞는 영어 오디오북을 골라 10분 만에 테스트하고, 듣기-읽기-듣기 순환으로 들은 단어를 내 것으로 만드세요.",
-          "draft": false
+          "draft": false,
+          "updatedAt": "2026-12-26"
         },
         "nl": {
           "slug": "english-audiobooks-for-beginners",
           "title": "Engelse luisterboeken voor beginners: luisteren en leren",
           "excerpt": "Kies een Engels luisterboek op jouw niveau, test het in tien minuten en verander wat je hoort in woorden die blijven met de luister-lees-luistercyclus.",
-          "draft": false
+          "draft": false,
+          "updatedAt": "2026-12-26"
         },
         "pt": {
           "slug": "english-audiobooks-for-beginners",
           "title": "Audiolivros em inglês para iniciantes: como ouvir e aprender",
           "excerpt": "Escolha um audiolivro em inglês no seu nível, teste-o em dez minutos e transforme o que ouve em palavras que ficam com o ciclo ouvir-ler-ouvir.",
-          "draft": false
+          "draft": false,
+          "updatedAt": "2026-12-26"
         },
         "ru": {
           "slug": "english-audiobooks-for-beginners",
           "title": "Аудиокниги на английском для начинающих: как слушать и учиться",
           "excerpt": "Выберите аудиокнигу на английском по своему уровню, проверьте её за десять минут и превратите услышанное в слова, которые останутся, с помощью цикла «слушать — читать — слушать».",
-          "draft": false
+          "draft": false,
+          "updatedAt": "2026-12-26"
         },
         "zh-HK": {
           "slug": "english-audiobooks-for-beginners",
           "title": "英語有聲書入門：邊聽邊學",
           "excerpt": "選一本合你程度的英語有聲書，十分鐘測一測，再用聽讀聽循環把聽到的詞留下來。",
-          "draft": false
+          "draft": false,
+          "updatedAt": "2026-12-26"
         },
         "zh": {
           "slug": "english-audiobooks-for-beginners",
           "title": "英语有声书入门：边听边学",
           "excerpt": "选一本合你水平的英语有声书，十分钟测一测，再用听读听循环把听到的词留下来。",
-          "draft": false
+          "draft": false,
+          "updatedAt": "2026-12-26"
         }
       }
     },
@@ -2031,73 +2163,85 @@
           "slug": "best-apps-to-read-books-in-a-foreign-language",
           "title": "Die besten Apps, um Bücher in einer Fremdsprache zu lesen",
           "excerpt": "Sieben Lese-Apps, gemessen an einer Frage: Welche passt zu den Büchern, die Sie wirklich lesen? Preise und Limits geprüft am 1. Dezember 2026.",
-          "draft": false
+          "draft": false,
+          "updatedAt": "2026-12-26"
         },
         "en": {
           "slug": "best-apps-to-read-books-in-a-foreign-language",
           "title": "Best Apps to Read Books in a Foreign Language: 7 Readers for Your Own Books",
           "excerpt": "Most app lists put their own app first. Seven readers compared on the same scale instead: your own books or their library, help while you read, saved words, and what a year costs.",
-          "draft": false
+          "draft": false,
+          "updatedAt": "2026-12-26"
         },
         "es": {
           "slug": "best-apps-to-read-books-in-a-foreign-language",
           "title": "Las mejores apps para leer libros en otro idioma",
           "excerpt": "Siete apps de lectura comparadas con una sola pregunta: ¿cuál se ajusta a los libros que realmente lees? Precios y límites revisados el 1 de diciembre de 2026.",
-          "draft": false
+          "draft": false,
+          "updatedAt": "2026-12-26"
         },
         "fr": {
           "slug": "best-apps-to-read-books-in-a-foreign-language",
           "title": "Les meilleures applis pour lire dans une langue étrangère",
           "excerpt": "Sept applis de lecture comparées à une seule question : laquelle convient aux livres que vous lisez vraiment ? Prix et limites vérifiés le 1er décembre 2026.",
-          "draft": false
+          "draft": false,
+          "updatedAt": "2026-12-26"
         },
         "it": {
           "slug": "best-apps-to-read-books-in-a-foreign-language",
           "title": "Le migliori app per leggere libri in una lingua straniera",
           "excerpt": "Sette app di lettura confrontate con una sola domanda: quale si adatta ai libri che leggi davvero? Prezzi e limiti verificati il 1º dicembre 2026.",
-          "draft": false
+          "draft": false,
+          "updatedAt": "2026-12-26"
         },
         "ja": {
           "slug": "best-apps-to-read-books-in-a-foreign-language",
           "title": "外国語の本を読むアプリ7選",
           "excerpt": "自分の本が読めるか、調べやすさはどうか、単語はどう残るか、1年いくらか。7つの読書アプリを同じ物差しで比べました。価格と制限は2026年12月1日確認。",
-          "draft": false
+          "draft": false,
+          "updatedAt": "2026-12-26"
         },
         "ko": {
           "slug": "best-apps-to-read-books-in-a-foreign-language",
           "title": "외국어 책 읽기 앱 7가지 비교",
           "excerpt": "내 책을 읽을 수 있는지, 모르는 단어를 얼마나 쉽게 찾을 수 있는지, 단어를 어떻게 저장하는지, 1년에 얼마인지. 7개 읽기 앱을 비교했습니다. 가격과 제한은 2026년 12월 1일 확인.",
-          "draft": false
+          "draft": false,
+          "updatedAt": "2026-12-26"
         },
         "nl": {
           "slug": "best-apps-to-read-books-in-a-foreign-language",
           "title": "De beste apps om boeken in een vreemde taal te lezen",
           "excerpt": "Zeven leesapps vergeleken aan de hand van één vraag: welke past bij de boeken die je echt leest? Prijzen en limieten gecontroleerd op 1 december 2026.",
-          "draft": false
+          "draft": false,
+          "updatedAt": "2026-12-26"
         },
         "pt": {
           "slug": "best-apps-to-read-books-in-a-foreign-language",
           "title": "Os melhores apps para ler livros em outra língua",
           "excerpt": "Sete apps de leitura comparados com uma só pergunta: qual deles serve para os livros que você realmente lê? Preços e limites conferidos em 1 de dezembro de 2026.",
-          "draft": false
+          "draft": false,
+          "updatedAt": "2026-12-26"
         },
         "ru": {
           "slug": "best-apps-to-read-books-in-a-foreign-language",
           "title": "Лучшие приложения для чтения книг на иностранном языке",
           "excerpt": "Семь приложений для чтения сравнили по одному вопросу: какое подходит для книг, которые вы действительно читаете? Цены и лимиты проверены 1 декабря 2026 года.",
-          "draft": false
+          "draft": false,
+          "updatedAt": "2026-12-26"
         },
         "zh-HK": {
           "slug": "best-apps-to-read-books-in-a-foreign-language",
           "title": "外語閱讀 App：七款橫評",
           "excerpt": "七款外語閱讀 App 同一把尺子量：能不能讀自己的書、查詞幫多少、生詞怎麼辦、一年多少錢。價格與額度 2026 年 12 月 1 日核對。",
-          "draft": false
+          "draft": false,
+          "updatedAt": "2026-12-26"
         },
         "zh": {
           "slug": "best-apps-to-read-books-in-a-foreign-language",
           "title": "外语阅读 App：七款横评",
           "excerpt": "七款外语阅读 App 同一把尺子量：能不能读自己的书、查词帮多少、生词怎么办、一年多少钱。价格与额度 2026 年 12 月 1 日核对。",
-          "draft": false
+          "draft": false,
+          "updatedAt": "2026-12-26"
         }
       }
     },
@@ -2535,73 +2679,85 @@
           "slug": "dutch-audiobooks-for-beginners",
           "title": "Niederländische Hörbücher für Anfänger: Hören und Lernen",
           "excerpt": "Wähle ein niederländisches Hörbuch auf deinem Niveau, teste es in zehn Minuten und verwandle Gehörtes mit der Hör-Lese-Hör-Schleife in Wörter, die bleiben.",
-          "draft": false
+          "draft": false,
+          "updatedAt": "2026-12-26"
         },
         "en": {
           "slug": "dutch-audiobooks-for-beginners",
           "title": "Dutch Audiobooks for Beginners: How to Listen and Learn",
           "excerpt": "Pick a Dutch audiobook at your level, test it in ten minutes, and use a listen-read-listen loop to turn what you hear into words you keep.",
-          "draft": false
+          "draft": false,
+          "updatedAt": "2026-12-26"
         },
         "es": {
           "slug": "dutch-audiobooks-for-beginners",
           "title": "Audiolibros en neerlandés para principiantes: cómo escuchar y aprender",
           "excerpt": "Elige un audiolibro en neerlandés de tu nivel, pruébalo en diez minutos y convierte lo que oyes en palabras que se quedan con el ciclo escuchar-leer-escuchar.",
-          "draft": false
+          "draft": false,
+          "updatedAt": "2026-12-26"
         },
         "fr": {
           "slug": "dutch-audiobooks-for-beginners",
           "title": "Livres audio en néerlandais pour débutants : écouter et apprendre",
           "excerpt": "Choisis un livre audio néerlandais à ton niveau, teste-le en dix minutes, puis transforme ce que tu entends en mots qui restent grâce à la boucle écouter-lire-écouter.",
-          "draft": false
+          "draft": false,
+          "updatedAt": "2026-12-26"
         },
         "it": {
           "slug": "dutch-audiobooks-for-beginners",
           "title": "Audiolibri in olandese per principianti: ascoltare e imparare",
           "excerpt": "Scegli un audiolibro in olandese al tuo livello, provalo in dieci minuti e trasforma ciò che ascolti in parole che restano con il ciclo ascolta-leggi-ascolta.",
-          "draft": false
+          "draft": false,
+          "updatedAt": "2026-12-26"
         },
         "ja": {
           "slug": "dutch-audiobooks-for-beginners",
           "title": "オランダ語オーディオブック入門：聴いて学ぶ方法",
           "excerpt": "レベルに合ったオランダ語オーディオブックを選び、10分で試聴し、聴く・読む・聴くの循環で聴いた単語を定着させよう。",
-          "draft": false
+          "draft": false,
+          "updatedAt": "2026-12-26"
         },
         "ko": {
           "slug": "dutch-audiobooks-for-beginners",
           "title": "네덜란드어 오디오북 입문: 듣고 배우는 방법",
           "excerpt": "수준에 맞는 네덜란드어 오디오북을 고르고 10분 만에 시험한 뒤, 듣기·읽기·듣기 순환으로 들은 단어를 오래 남기자.",
-          "draft": false
+          "draft": false,
+          "updatedAt": "2026-12-26"
         },
         "nl": {
           "slug": "dutch-audiobooks-for-beginners",
           "title": "Nederlandse luisterboeken voor beginners: luisteren en leren",
           "excerpt": "Kies een Nederlands luisterboek op jouw niveau, test het in tien minuten en verander wat je hoort in woorden die blijven met de luister-lees-luistercyclus.",
-          "draft": false
+          "draft": false,
+          "updatedAt": "2026-12-26"
         },
         "pt": {
           "slug": "dutch-audiobooks-for-beginners",
           "title": "Audiolivros em neerlandês para iniciantes: como ouvir e aprender",
           "excerpt": "Escolha um audiolivro em neerlandês do seu nível, teste-o em dez minutos e use o ciclo ouvir-ler-ouvir para transformar o que ouve em palavras que ficam.",
-          "draft": false
+          "draft": false,
+          "updatedAt": "2026-12-26"
         },
         "ru": {
           "slug": "dutch-audiobooks-for-beginners",
           "title": "Аудиокниги на нидерландском для начинающих: слушать и учить",
           "excerpt": "Выберите нидерландскую аудиокнигу своего уровня, проверьте её за десять минут и превратите услышанное в слова, которые останутся, с помощью цикла «слушать — читать — слушать».",
-          "draft": false
+          "draft": false,
+          "updatedAt": "2026-12-26"
         },
         "zh-HK": {
           "slug": "dutch-audiobooks-for-beginners",
           "title": "荷蘭語有聲書入門：怎麼聽，怎麼學",
           "excerpt": "選一本合你程度的荷蘭語有聲書，十分鐘測一測，再用聽-讀-聽循環把聽到的詞留下來。",
-          "draft": false
+          "draft": false,
+          "updatedAt": "2026-12-26"
         },
         "zh": {
           "slug": "dutch-audiobooks-for-beginners",
           "title": "荷兰语有声书入门：怎么听，怎么学",
           "excerpt": "选一本合你水平的荷兰语有声书，十分钟测一测，再用听-读-听循环把听到的词留下来。",
-          "draft": false
+          "draft": false,
+          "updatedAt": "2026-12-26"
         }
       }
     },
@@ -2619,73 +2775,85 @@
           "slug": "portuguese-audiobooks-for-beginners",
           "title": "Portugiesische Hörbücher für Anfänger: Hören und Lernen",
           "excerpt": "Wähle ein portugiesisches Hörbuch auf deinem Niveau, teste es in zehn Minuten und verwandle Gehörtes mit der Hör-Lese-Hör-Schleife in Wörter, die bleiben.",
-          "draft": false
+          "draft": false,
+          "updatedAt": "2026-12-26"
         },
         "en": {
           "slug": "portuguese-audiobooks-for-beginners",
           "title": "Portuguese Audiobooks for Beginners: How to Listen and Learn",
           "excerpt": "Pick a Portuguese audiobook at your level, test it in ten minutes, and use a listen-read-listen loop to turn what you hear into words you keep.",
-          "draft": false
+          "draft": false,
+          "updatedAt": "2026-12-26"
         },
         "es": {
           "slug": "portuguese-audiobooks-for-beginners",
           "title": "Audiolibros en portugués para principiantes: cómo escuchar y aprender",
           "excerpt": "Elige un audiolibro en portugués de tu nivel, pruébalo en diez minutos y convierte lo que oyes en palabras que se quedan con el ciclo escuchar-leer-escuchar.",
-          "draft": false
+          "draft": false,
+          "updatedAt": "2026-12-26"
         },
         "fr": {
           "slug": "portuguese-audiobooks-for-beginners",
           "title": "Livres audio en portugais pour débutants : écouter et apprendre",
           "excerpt": "Choisis un livre audio portugais à ton niveau, teste-le en dix minutes, puis transforme ce que tu entends en mots qui restent grâce à la boucle écouter-lire-écouter.",
-          "draft": false
+          "draft": false,
+          "updatedAt": "2026-12-26"
         },
         "it": {
           "slug": "portuguese-audiobooks-for-beginners",
           "title": "Audiolibri in portoghese per principianti: ascoltare e imparare",
           "excerpt": "Scegli un audiolibro in portoghese al tuo livello, provalo in dieci minuti e trasforma ciò che ascolti in parole che restano con il ciclo ascolta-leggi-ascolta.",
-          "draft": false
+          "draft": false,
+          "updatedAt": "2026-12-26"
         },
         "ja": {
           "slug": "portuguese-audiobooks-for-beginners",
           "title": "ポルトガル語オーディオブック入門：聴いて学ぶ方法",
           "excerpt": "レベルに合ったポルトガル語オーディオブックを選び、10分で試聴し、聴く・読む・聴くの循環で聴いた単語を定着させよう。",
-          "draft": false
+          "draft": false,
+          "updatedAt": "2026-12-26"
         },
         "ko": {
           "slug": "portuguese-audiobooks-for-beginners",
           "title": "포르투갈어 오디오북 입문: 듣고 배우는 방법",
           "excerpt": "수준에 맞는 포르투갈어 오디오북을 고르고 10분 만에 시험한 뒤, 듣기·읽기·듣기 순환으로 들은 단어를 오래 남기자.",
-          "draft": false
+          "draft": false,
+          "updatedAt": "2026-12-26"
         },
         "nl": {
           "slug": "portuguese-audiobooks-for-beginners",
           "title": "Portugese luisterboeken voor beginners: luisteren en leren",
           "excerpt": "Kies een Portugees luisterboek op jouw niveau, test het in tien minuten en verander wat je hoort in woorden die blijven met de luister-lees-luistercyclus.",
-          "draft": false
+          "draft": false,
+          "updatedAt": "2026-12-26"
         },
         "pt": {
           "slug": "portuguese-audiobooks-for-beginners",
           "title": "Audiolivros em português para iniciantes: como ouvir e aprender",
           "excerpt": "Escolha um audiolivro em português do seu nível, teste-o em dez minutos e use o ciclo ouvir-ler-ouvir para transformar o que ouve em palavras que ficam.",
-          "draft": false
+          "draft": false,
+          "updatedAt": "2026-12-26"
         },
         "ru": {
           "slug": "portuguese-audiobooks-for-beginners",
           "title": "Аудиокниги на португальском для начинающих: слушать и учить",
           "excerpt": "Выберите португальскую аудиокнигу своего уровня, проверьте её за десять минут и превратите услышанное в слова, которые останутся, с циклом «слушать — читать — слушать».",
-          "draft": false
+          "draft": false,
+          "updatedAt": "2026-12-26"
         },
         "zh-HK": {
           "slug": "portuguese-audiobooks-for-beginners",
           "title": "葡萄牙語有聲書入門：怎麼聽，怎麼學",
           "excerpt": "選一本合你程度的葡語有聲書，十分鐘測一測，再用聽-讀-聽循環把聽到的詞留下來。",
-          "draft": false
+          "draft": false,
+          "updatedAt": "2026-12-26"
         },
         "zh": {
           "slug": "portuguese-audiobooks-for-beginners",
           "title": "葡萄牙语有声书入门：怎么听，怎么学",
           "excerpt": "选一本合你水平的葡语有声书，十分钟测一测，再用听-读-听循环把听到的词留下来。",
-          "draft": false
+          "draft": false,
+          "updatedAt": "2026-12-26"
         }
       }
     },
@@ -2703,73 +2871,85 @@
           "slug": "german-audiobooks-for-beginners",
           "title": "Deutsche Hörbücher für Anfänger: Hören und lernen",
           "excerpt": "Finde in zehn Minuten heraus, ob ein Hörbuch zu deinem Niveau passt, und verwandle Gehörtes mit der Hör-Lese-Hör-Schleife in Wörter, die bleiben.",
-          "draft": false
+          "draft": false,
+          "updatedAt": "2026-12-26"
         },
         "en": {
           "slug": "german-audiobooks-for-beginners",
           "title": "German Audiobooks for Beginners: How to Listen and Learn",
           "excerpt": "Pick a German audiobook at your level, test it in ten minutes, and use a listen-read-listen loop to turn what you hear into words you keep.",
-          "draft": false
+          "draft": false,
+          "updatedAt": "2026-12-26"
         },
         "es": {
           "slug": "german-audiobooks-for-beginners",
           "title": "Audiolibros en alemán para principiantes: escucha y aprende",
           "excerpt": "Elige un audiolibro alemán a tu nivel, pruébalo en diez minutos y convierte lo que escuchas en palabras que se quedan con el ciclo escuchar-leer-escuchar.",
-          "draft": false
+          "draft": false,
+          "updatedAt": "2026-12-26"
         },
         "fr": {
           "slug": "german-audiobooks-for-beginners",
           "title": "Livres audio allemands pour débutants : écouter pour apprendre",
           "excerpt": "Choisissez un livre audio allemand à votre niveau, testez-le en dix minutes, et transformez ce que vous entendez en mots retenus grâce à la boucle écouter-lire-écouter.",
-          "draft": false
+          "draft": false,
+          "updatedAt": "2026-12-26"
         },
         "it": {
           "slug": "german-audiobooks-for-beginners",
           "title": "Audiolibri in tedesco per principianti: ascoltare per imparare",
           "excerpt": "Scegli un audiolibro in tedesco al tuo livello, provalo in dieci minuti e trasforma ciò che ascolti in parole che restano con il ciclo ascolta-leggi-riascolta.",
-          "draft": false
+          "draft": false,
+          "updatedAt": "2026-12-26"
         },
         "ja": {
           "slug": "german-audiobooks-for-beginners",
           "title": "ドイツ語オーディオブック入門：聴いて学ぶ",
           "excerpt": "10分の試聴で自分のレベルに合う本を見分け、聴く・読む・聴くの3ステップで、聴いた単語を自分のものにする方法。",
-          "draft": false
+          "draft": false,
+          "updatedAt": "2026-12-26"
         },
         "ko": {
           "slug": "german-audiobooks-for-beginners",
           "title": "독일어 오디오북 입문: 들으며 배우기",
           "excerpt": "10분 청취 테스트로 내 수준에 맞는 오디오북을 고르고, 듣기-읽기-듣기 3단계로 들은 단어를 내 것으로 만드는 방법.",
-          "draft": false
+          "draft": false,
+          "updatedAt": "2026-12-26"
         },
         "nl": {
           "slug": "german-audiobooks-for-beginners",
           "title": "Duitse luisterboeken voor beginners: luisteren en leren",
           "excerpt": "Kies een Duits luisterboek op jouw niveau, test het in tien minuten en verander wat je hoort in woorden die blijven met de luister-lees-luistercyclus.",
-          "draft": false
+          "draft": false,
+          "updatedAt": "2026-12-26"
         },
         "pt": {
           "slug": "german-audiobooks-for-beginners",
           "title": "Audiolivros em alemão para iniciantes: ouvir e aprender",
           "excerpt": "Escolha um audiolivro em alemão no seu nível, teste-o em dez minutos e transforme o que ouve em palavras que ficam com o ciclo ouvir-ler-ouvir.",
-          "draft": false
+          "draft": false,
+          "updatedAt": "2026-12-26"
         },
         "ru": {
           "slug": "german-audiobooks-for-beginners",
           "title": "Немецкие аудиокниги для начинающих: слушай и учись",
           "excerpt": "Выберите немецкую аудиокнигу под свой уровень, проверьте её за десять минут и превратите услышанное в слова, которые останутся, с помощью цикла «слушай — читай — слушай».",
-          "draft": false
+          "draft": false,
+          "updatedAt": "2026-12-26"
         },
         "zh-HK": {
           "slug": "german-audiobooks-for-beginners",
           "title": "德語有聲書入門：邊聽邊學",
           "excerpt": "先花十分鐘試聽，判斷一本有聲書合不合你的水平，再用聽—讀—聽三遍法，把聽到的詞留下來。",
-          "draft": false
+          "draft": false,
+          "updatedAt": "2026-12-26"
         },
         "zh": {
           "slug": "german-audiobooks-for-beginners",
           "title": "德语有声书入门：边听边学",
           "excerpt": "先花十分钟试听，判断一本有声书合不合你的水平，再用听—读—听三遍法，把听到的词留下来。",
-          "draft": false
+          "draft": false,
+          "updatedAt": "2026-12-26"
         }
       }
     },
@@ -2787,73 +2967,85 @@
           "slug": "french-audiobooks-for-beginners",
           "title": "Französische Hörbücher für Anfänger: Hören und dabei lernen",
           "excerpt": "Wähle ein französisches Hörbuch auf deinem Niveau, teste es in zehn Minuten und nutze eine Hör-Lese-Hör-Schleife, damit Gehörtes zu Wörtern wird, die bleiben.",
-          "draft": false
+          "draft": false,
+          "updatedAt": "2026-12-26"
         },
         "en": {
           "slug": "french-audiobooks-for-beginners",
           "title": "French Audiobooks for Beginners: How to Listen and Learn",
           "excerpt": "Pick a French audiobook at your level, test it in ten minutes, and use a listen-read-listen loop to turn what you hear into words you keep.",
-          "draft": false
+          "draft": false,
+          "updatedAt": "2026-12-26"
         },
         "es": {
           "slug": "french-audiobooks-for-beginners",
           "title": "Audiolibros en francés para principiantes: escucha y aprende",
           "excerpt": "Elige un audiolibro en francés de tu nivel, pruébalo en diez minutos y usa un ciclo de escuchar, leer y volver a escuchar para convertir lo que oyes en palabras que se quedan.",
-          "draft": false
+          "draft": false,
+          "updatedAt": "2026-12-26"
         },
         "fr": {
           "slug": "french-audiobooks-for-beginners",
           "title": "Livres audio en français pour débutants : écouter pour apprendre",
           "excerpt": "Choisissez un livre audio en français à votre niveau, testez-le en dix minutes, utilisez une boucle écouter-lire-écouter pour transformer ce que vous entendez en mots qui restent.",
-          "draft": false
+          "draft": false,
+          "updatedAt": "2026-12-26"
         },
         "it": {
           "slug": "french-audiobooks-for-beginners",
           "title": "Audiolibri in francese per principianti: ascoltare e imparare",
           "excerpt": "Scegli un audiolibro in francese al tuo livello, provalo in dieci minuti e usa il ciclo ascolta-leggi-riascolta per ricordare ciò che ascolti.",
-          "draft": false
+          "draft": false,
+          "updatedAt": "2026-12-26"
         },
         "ja": {
           "slug": "french-audiobooks-for-beginners",
           "title": "フランス語オーディオブック入門：聴いて学ぶ",
           "excerpt": "自分のレベルに合ったフランス語のオーディオブックを選び、10分で試して、聴く・読む・聴くの流れで、聞いた言葉を自分のものにする。",
-          "draft": false
+          "draft": false,
+          "updatedAt": "2026-12-26"
         },
         "ko": {
           "slug": "french-audiobooks-for-beginners",
           "title": "프랑스어 오디오북 입문: 들으며 배우기",
           "excerpt": "수준에 맞는 프랑스어 오디오북을 고르고 10분간 테스트한 뒤, 듣고 읽고 다시 듣는 방법으로 들은 단어를 내 것으로 만든다.",
-          "draft": false
+          "draft": false,
+          "updatedAt": "2026-12-26"
         },
         "nl": {
           "slug": "french-audiobooks-for-beginners",
           "title": "Franse luisterboeken voor beginners: luisteren en leren",
           "excerpt": "Kies een Frans luisterboek op jouw niveau, test het in tien minuten en gebruik de luister-lees-luistercyclus om wat je hoort te onthouden.",
-          "draft": false
+          "draft": false,
+          "updatedAt": "2026-12-26"
         },
         "pt": {
           "slug": "french-audiobooks-for-beginners",
           "title": "Audiolivros em francês para iniciantes: ouvir e aprender",
           "excerpt": "Escolha um audiolivro em francês no seu nível, teste-o em dez minutos e use um ciclo de ouvir, ler e ouvir de novo para transformar o que você ouve em palavras que ficam.",
-          "draft": false
+          "draft": false,
+          "updatedAt": "2026-12-26"
         },
         "ru": {
           "slug": "french-audiobooks-for-beginners",
           "title": "Аудиокниги на французском для начинающих: слушаем и учимся",
           "excerpt": "Выберите французскую аудиокнигу своего уровня, проверьте её за десять минут и используйте цикл «слушай, читай, слушай снова», чтобы запомнить услышанное.",
-          "draft": false
+          "draft": false,
+          "updatedAt": "2026-12-26"
         },
         "zh-HK": {
           "slug": "french-audiobooks-for-beginners",
           "title": "法語有聲書入門：邊聽邊學",
           "excerpt": "先挑一本適合你程度的法語有聲書，用十分鐘測一測，再用聽讀再聽的方法，把聽到的詞留下來。",
-          "draft": false
+          "draft": false,
+          "updatedAt": "2026-12-26"
         },
         "zh": {
           "slug": "french-audiobooks-for-beginners",
           "title": "法语有声书入门：边听边学",
           "excerpt": "先挑一本适合你水平的有声书，用十分钟测一测，再用听读再听的方法，把听到的词留下来。",
-          "draft": false
+          "draft": false,
+          "updatedAt": "2026-12-26"
         }
       }
     },
@@ -2871,73 +3063,85 @@
           "slug": "spanish-audiobooks-for-beginners",
           "title": "Spanische Hörbücher für Anfänger: hören, lesen, behalten",
           "excerpt": "Wähle ein spanisches Hörbuch auf deinem Niveau, teste es in zehn Minuten und verwandle Gehörtes mit einer Hör-Lese-Hör-Runde in Wörter, die bleiben.",
-          "draft": false
+          "draft": false,
+          "updatedAt": "2026-12-26"
         },
         "en": {
           "slug": "spanish-audiobooks-for-beginners",
           "title": "Spanish Audiobooks for Beginners: How to Listen and Learn",
           "excerpt": "Pick a Spanish audiobook at your level, test it in ten minutes, and use a listen-read-listen loop to turn what you hear into words you keep.",
-          "draft": false
+          "draft": false,
+          "updatedAt": "2026-12-26"
         },
         "es": {
           "slug": "spanish-audiobooks-for-beginners",
           "title": "Audiolibros en español para principiantes: escucha, lee y quédate las palabras",
           "excerpt": "Elige un audiolibro en español a tu nivel, pruébalo en diez minutos y convierte lo que escuchas en palabras que se quedan con el método escucha-lee-escucha.",
-          "draft": false
+          "draft": false,
+          "updatedAt": "2026-12-26"
         },
         "fr": {
           "slug": "spanish-audiobooks-for-beginners",
           "title": "Livres audio espagnols pour débutants : écouter, lire, retenir",
           "excerpt": "Choisis un livre audio espagnol à ton niveau, teste-le en dix minutes, puis transforme ce que tu entends en mots retenus grâce à une boucle écoute-lecture-écoute.",
-          "draft": false
+          "draft": false,
+          "updatedAt": "2026-12-26"
         },
         "it": {
           "slug": "spanish-audiobooks-for-beginners",
           "title": "Audiolibri in spagnolo per principianti: ascolta, leggi, ricorda",
           "excerpt": "Scegli un audiolibro in spagnolo al tuo livello, provalo in dieci minuti e trasforma ciò che senti in parole che restano con il ciclo ascolta-leggi-ascolta.",
-          "draft": false
+          "draft": false,
+          "updatedAt": "2026-12-26"
         },
         "ja": {
           "slug": "spanish-audiobooks-for-beginners",
           "title": "初心者のためのスペイン語オーディオブック活用法",
           "excerpt": "レベルに合ったスペイン語オーディオブックを選び、10分の試聴テストで確かめ、聴く・読む・聴くの3回法で聴いた単語を自分のものにする。",
-          "draft": false
+          "draft": false,
+          "updatedAt": "2026-12-26"
         },
         "ko": {
           "slug": "spanish-audiobooks-for-beginners",
           "title": "스페인어 오디오북 입문: 듣고, 읽고, 남기자",
           "excerpt": "수준에 맞는 스페인어 오디오북을 고르고, 10분 청취 테스트로 확인한 뒤 듣기·읽기·듣기 3단계로 들은 단어를 내 것으로 만든다.",
-          "draft": false
+          "draft": false,
+          "updatedAt": "2026-12-26"
         },
         "nl": {
           "slug": "spanish-audiobooks-for-beginners",
           "title": "Spaanse luisterboeken voor beginners: luister, lees en onthoud",
           "excerpt": "Kies een Spaans luisterboek op jouw niveau, test het in tien minuten en maak van wat je hoort woorden die blijven met een luister-lees-luisterronde.",
-          "draft": false
+          "draft": false,
+          "updatedAt": "2026-12-26"
         },
         "pt": {
           "slug": "spanish-audiobooks-for-beginners",
           "title": "Audiolivros em espanhol para iniciantes: ouvir, ler e guardar",
           "excerpt": "Escolhe um audiolivro em espanhol ao teu nível, testa-o em dez minutos e transforma o que ouves em palavras que ficam com o ciclo ouvir-ler-ouvir.",
-          "draft": false
+          "draft": false,
+          "updatedAt": "2026-12-26"
         },
         "ru": {
           "slug": "spanish-audiobooks-for-beginners",
           "title": "Аудиокниги на испанском для начинающих: слушай, читай, запоминай",
           "excerpt": "Выбери аудиокнигу на испанском по своему уровню, проверь её за десять минут и преврати услышанное в слова, которые останутся, с циклом «слушай — читай — слушай».",
-          "draft": false
+          "draft": false,
+          "updatedAt": "2026-12-26"
         },
         "zh-HK": {
           "slug": "spanish-audiobooks-for-beginners",
           "title": "西班牙文有聲書入門：先聽，再讀，留住生詞",
           "excerpt": "按級別揀一本西班牙文有聲書，十分鐘試聽定級，再用聽-讀-聽三遍法把聽到嘅詞留低。",
-          "draft": false
+          "draft": false,
+          "updatedAt": "2026-12-26"
         },
         "zh": {
           "slug": "spanish-audiobooks-for-beginners",
           "title": "西班牙语有声书入门：先听，再读，留住生词",
           "excerpt": "按级别挑一本西班牙语有声书，十分钟试听定级，再用听-读-听三遍法把听到的词留下来。",
-          "draft": false
+          "draft": false,
+          "updatedAt": "2026-12-26"
         }
       }
     },
@@ -2955,73 +3159,85 @@
           "slug": "learn-korean-by-reading",
           "title": "Koreanisch lernen durch Lesen: vier Fallen, ein Test, eine Routine",
           "excerpt": "Eine Lesemethode, die zum Koreanischen selbst passt: vier Fallen auf der Seite, ein Zehn-Minuten-Test und eine Routine, die Lesen mit Hören verbindet.",
-          "draft": false
+          "draft": false,
+          "updatedAt": "2026-12-26"
         },
         "en": {
           "slug": "learn-korean-by-reading",
           "title": "How to Learn Korean by Reading",
           "excerpt": "A reading method built for Korean itself, with four page traps, a ten-minute sample test, and a routine that pairs the page with sound.",
-          "draft": false
+          "draft": false,
+          "updatedAt": "2026-12-26"
         },
         "es": {
           "slug": "learn-korean-by-reading",
           "title": "Aprender coreano leyendo: cuatro trampas, una prueba y una rutina",
           "excerpt": "Un método de lectura adaptado al coreano mismo: cuatro trampas de la página, una prueba de diez minutos y una rutina que une lectura y escucha.",
-          "draft": false
+          "draft": false,
+          "updatedAt": "2026-12-26"
         },
         "fr": {
           "slug": "learn-korean-by-reading",
           "title": "Apprendre le coréen par la lecture: quatre pièges, un test, une routine",
           "excerpt": "Une méthode de lecture adaptée au coréen lui-même : quatre pièges de la page, un test de dix minutes et une routine qui associe lecture et écoute.",
-          "draft": false
+          "draft": false,
+          "updatedAt": "2026-12-26"
         },
         "it": {
           "slug": "learn-korean-by-reading",
           "title": "Imparare il coreano leggendo: quattro trappole, un test, una routine",
           "excerpt": "Un metodo di lettura adatto al coreano stesso: quattro trappole della pagina, un test di dieci minuti e una routine che unisce lettura e ascolto.",
-          "draft": false
+          "draft": false,
+          "updatedAt": "2026-12-26"
         },
         "ja": {
           "slug": "learn-korean-by-reading",
           "title": "読書で韓国語を学ぶ：四つの壁と10分テスト",
           "excerpt": "韓国語そのものに合わせた読書法。四つのつまずき、10分間のサンプルテスト、音と組み合わせる毎日の習慣。",
-          "draft": false
+          "draft": false,
+          "updatedAt": "2026-12-26"
         },
         "ko": {
           "slug": "learn-korean-by-reading",
           "title": "읽기로 한국어 배우기: 네 가지 함정과 10분 테스트",
           "excerpt": "한국어 자체에 맞춘 읽기 방법. 네 가지 함정, 10분 샘플 테스트, 듣기와 짝짓는 매일의 습관.",
-          "draft": false
+          "draft": false,
+          "updatedAt": "2026-12-26"
         },
         "nl": {
           "slug": "learn-korean-by-reading",
           "title": "Koreaans leren door te lezen: vier valkuilen, een test, een routine",
           "excerpt": "Een leesmethode die past bij het Koreaans zelf: vier valkuilen op de pagina, een test van tien minuten en een routine die lezen met luisteren verbindt.",
-          "draft": false
+          "draft": false,
+          "updatedAt": "2026-12-26"
         },
         "pt": {
           "slug": "learn-korean-by-reading",
           "title": "Aprender coreano lendo: quatro armadilhas, um teste e uma rotina",
           "excerpt": "Um método de leitura adaptado ao próprio coreano: quatro armadilhas da página, um teste de dez minutos e uma rotina que une leitura e escuta.",
-          "draft": false
+          "draft": false,
+          "updatedAt": "2026-12-26"
         },
         "ru": {
           "slug": "learn-korean-by-reading",
           "title": "Учить корейский чтением: четыре ловушки, тест и распорядок",
           "excerpt": "Метод чтения, подстроенный под сам корейский: четыре ловушки страницы, десятиминутный тест и распорядок, связывающий чтение со слушанием.",
-          "draft": false
+          "draft": false,
+          "updatedAt": "2026-12-26"
         },
         "zh-HK": {
           "slug": "learn-korean-by-reading",
           "title": "靠閱讀學韓語：四道坎與十分鐘抽查法",
           "excerpt": "一套為韓語本身寫的閱讀方法：四道書頁難關、十分鐘抽查法，以及把閱讀和聽力配對的日常做法。",
-          "draft": false
+          "draft": false,
+          "updatedAt": "2026-12-26"
         },
         "zh": {
           "slug": "learn-korean-by-reading",
           "title": "靠阅读学韩语：四道坎与十分钟抽查法",
           "excerpt": "一套为韩语本身写的阅读方法：四道书页难关、十分钟抽查法，以及把阅读和听力配对的日常做法。",
-          "draft": false
+          "draft": false,
+          "updatedAt": "2026-12-26"
         }
       }
     },
@@ -3039,73 +3255,85 @@
           "slug": "learn-italian-by-reading",
           "title": "Italienisch lernen durch Lesen: vier Fallen, ein Test, eine Routine",
           "excerpt": "Eine Lesemethode, die zur italienischen Sprache passt: vier Fallen auf der Seite, ein Zehn-Minuten-Test für die Buchwahl und eine Routine, die Seite und Ton verbindet.",
-          "draft": false
+          "draft": false,
+          "updatedAt": "2026-12-26"
         },
         "en": {
           "slug": "learn-italian-by-reading",
           "title": "How to Learn Italian by Reading",
           "excerpt": "A reading method built for Italian itself: four page traps, a ten-minute sample test, and a routine that pairs the page with sound.",
-          "draft": false
+          "draft": false,
+          "updatedAt": "2026-12-26"
         },
         "es": {
           "slug": "learn-italian-by-reading",
           "title": "Aprender italiano leyendo: cuatro trampas, una prueba y una rutina",
           "excerpt": "Un método de lectura hecho para el italiano: cuatro trampas de la página, una prueba de diez minutos para elegir libro y una rutina que une la página con el sonido.",
-          "draft": false
+          "draft": false,
+          "updatedAt": "2026-12-26"
         },
         "fr": {
           "slug": "learn-italian-by-reading",
           "title": "Apprendre l'italien en lisant : quatre pièges, un test, une routine",
           "excerpt": "Une méthode de lecture faite pour l'italien lui-même : quatre pièges de la page, un test de dix minutes pour choisir un livre, et une routine qui marie la page au son.",
-          "draft": false
+          "draft": false,
+          "updatedAt": "2026-12-26"
         },
         "it": {
           "slug": "learn-italian-by-reading",
           "title": "Imparare l'italiano leggendo",
           "excerpt": "Un metodo di lettura costruito sull'italiano stesso: quattro trappole della pagina, una prova di dieci minuti e una routine che unisce pagina e suono.",
-          "draft": false
+          "draft": false,
+          "updatedAt": "2026-12-26"
         },
         "ja": {
           "slug": "learn-italian-by-reading",
           "title": "読書でイタリア語を学ぶ方法",
           "excerpt": "イタリア語そのものに合わせた読書法。四つのページの罠、10分の試し読み、文字と音を重ねる毎日の習慣。",
-          "draft": false
+          "draft": false,
+          "updatedAt": "2026-12-26"
         },
         "ko": {
           "slug": "learn-italian-by-reading",
           "title": "읽기로 이탈리아어 배우는 법",
           "excerpt": "이탈리아어 자체에 맞춘 읽기 방법. 페이지에 숨어 있는 네 가지 함정, 10분 샘플 테스트, 그리고 글과 소리를 함께 쓰는 일상을 소개합니다.",
-          "draft": false
+          "draft": false,
+          "updatedAt": "2026-12-26"
         },
         "nl": {
           "slug": "learn-italian-by-reading",
           "title": "Italiaans leren door te lezen",
           "excerpt": "Een leesmethode op maat van het Italiaans zelf: vier valkuilen op de bladzijde, een test van tien minuten en een routine die lezen koppelt aan luisteren.",
-          "draft": false
+          "draft": false,
+          "updatedAt": "2026-12-26"
         },
         "pt": {
           "slug": "learn-italian-by-reading",
           "title": "Aprender italiano a ler: quatro armadilhas, um teste e uma rotina",
           "excerpt": "Um método de leitura feito para o italiano: quatro armadilhas da página, um teste de dez minutos para escolher o livro e uma rotina que une a página ao som.",
-          "draft": false
+          "draft": false,
+          "updatedAt": "2026-12-26"
         },
         "ru": {
           "slug": "learn-italian-by-reading",
           "title": "Как учить итальянский чтением",
           "excerpt": "Метод чтения, построенный на самом итальянском: четыре ловушки страницы, десятиминутная проба и распорядок, который соединяет страницу со звуком.",
-          "draft": false
+          "draft": false,
+          "updatedAt": "2026-12-26"
         },
         "zh-HK": {
           "slug": "learn-italian-by-reading",
           "title": "如何靠閱讀學義大利文",
           "excerpt": "一套為義大利文本身而寫的方法：四個頁面陷阱、十分鐘試讀，以及把書頁與聲音配對的日常做法。",
-          "draft": false
+          "draft": false,
+          "updatedAt": "2026-12-26"
         },
         "zh": {
           "slug": "learn-italian-by-reading",
           "title": "如何靠阅读学意大利语",
           "excerpt": "一套为意大利语本身写的方法：四个页面陷阱、十分钟试读，和把书页与声音配对的日常做法。",
-          "draft": false
+          "draft": false,
+          "updatedAt": "2026-12-26"
         }
       }
     },
