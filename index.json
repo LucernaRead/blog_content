@@ -2,6 +2,90 @@
   "generatedBy": "lint.mjs",
   "posts": [
     {
+      "dir": "best-movies-to-learn-spanish",
+      "publishedAt": "2026-12-27",
+      "cover": "cover.jpg",
+      "coverCredit": "Joaquín Sorolla, The Return from Fishing, 1894 · Musée d'Orsay",
+      "coverLicense": "public-domain",
+      "coverSource": "https://commons.wikimedia.org/wiki/File:Joaqu%C3%ADn_Sorolla_y_Bastida_-_La_vuelta_de_la_pesca.jpg",
+      "coverFocus": "center 40%",
+      "category": "lists",
+      "locales": {
+        "de": {
+          "slug": "best-movies-to-learn-spanish",
+          "title": "Spanisch lernen mit Filmen: 10 Filme nach Niveau",
+          "excerpt": "Zehn spanische Filme nach Niveau und Akzent, geprüft im Dezember 2026, mit einer Untertitelmethode, die aus einem Film Lernstoff macht.",
+          "draft": false
+        },
+        "en": {
+          "slug": "best-movies-to-learn-spanish",
+          "title": "Best Movies to Learn Spanish: 10 Films by Level",
+          "excerpt": "Ten Spanish films by level and accent, checked in December 2026, with a subtitle method that turns one film into study.",
+          "draft": false
+        },
+        "es": {
+          "slug": "best-movies-to-learn-spanish",
+          "title": "Películas para aprender español: 10 filmes por nivel",
+          "excerpt": "Diez películas en español por nivel y acento, revisadas en diciembre de 2026, con un método de subtítulos para estudiar un solo filme.",
+          "draft": false
+        },
+        "fr": {
+          "slug": "best-movies-to-learn-spanish",
+          "title": "Apprendre l'espagnol avec des films : 10 films par niveau",
+          "excerpt": "Dix films en espagnol par niveau et accent, vérifiés en décembre 2026, avec une méthode de sous-titres pour étudier un seul film.",
+          "draft": false
+        },
+        "it": {
+          "slug": "best-movies-to-learn-spanish",
+          "title": "Film per imparare lo spagnolo: 10 titoli per livello",
+          "excerpt": "Dieci film in spagnolo per livello e accento, verificati a dicembre 2026, con un metodo sui sottotitoli che trasforma un film in studio.",
+          "draft": false
+        },
+        "ja": {
+          "slug": "best-movies-to-learn-spanish",
+          "title": "スペイン語が学べる映画10本：レベル別",
+          "excerpt": "レベルと地域で選んだスペイン語映画10本。字幕の使い方も含め、1本を3回観て学ぶ方法を紹介します。",
+          "draft": false
+        },
+        "ko": {
+          "slug": "best-movies-to-learn-spanish",
+          "title": "스페인어 공부 영화 10편: 수준별 추천",
+          "excerpt": "수준과 억양별로 고른 스페인어 영화 10편과 자막 활용법. 한 편을 세 번 보며 공부하는 방법을 소개합니다.",
+          "draft": false
+        },
+        "nl": {
+          "slug": "best-movies-to-learn-spanish",
+          "title": "Spaans leren met films: 10 titels per niveau",
+          "excerpt": "Tien Spaanstalige films per niveau en accent, gecontroleerd in december 2026, met een ondertitelmethode die van één film studie maakt.",
+          "draft": false
+        },
+        "pt": {
+          "slug": "best-movies-to-learn-spanish",
+          "title": "Filmes para aprender espanhol: 10 títulos por nível",
+          "excerpt": "Dez filmes em espanhol por nível e sotaque, conferidos em dezembro de 2026, com um método de legendas que transforma um filme em estudo.",
+          "draft": false
+        },
+        "ru": {
+          "slug": "best-movies-to-learn-spanish",
+          "title": "Фильмы для изучения испанского: 10 картин по уровням",
+          "excerpt": "Десять фильмов на испанском по уровню и акценту, проверено в декабре 2026 года, и метод с субтитрами, который превращает фильм в учёбу.",
+          "draft": false
+        },
+        "zh-HK": {
+          "slug": "best-movies-to-learn-spanish",
+          "title": "學西班牙語看哪部電影：10部按程度選",
+          "excerpt": "十部西班牙語電影，按程度和口音分好。附字幕用法，一部片看三遍，學得更扎實。",
+          "draft": false
+        },
+        "zh": {
+          "slug": "best-movies-to-learn-spanish",
+          "title": "学西班牙语看哪部电影：10部按等级选",
+          "excerpt": "十部西班牙语电影，按等级和口音分好。附字幕用法，一部片子看三遍，学得更扎实。",
+          "draft": false
+        }
+      }
+    },
+    {
       "dir": "best-youtube-channels-to-learn-english",
       "publishedAt": "2026-12-26",
       "cover": "cover.jpg",
