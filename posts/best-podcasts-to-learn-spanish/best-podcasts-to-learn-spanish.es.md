@@ -2,6 +2,7 @@
 title: "Los mejores pódcasts para aprender español: 10 programas por nivel"
 excerpt: "Diez pódcasts en español que siguen publicando, ordenados por nivel, con una prueba de diez minutos y un ciclo escuchar-leer-escuchar que convierte lo oído en palabras que quedan."
 publishedAt: "2026-12-05"
+updatedAt: "2026-12-26"
 draft: false
 cover: cover.jpg
 coverCredit: "Joaquín Sorolla, Sewing the Sail, 1896 · Galleria Internazionale d'Arte Moderna, Venice"
@@ -134,7 +135,7 @@ Escuchar solo no te enseñará a hablar. Acompaña cualquier programa de esta li
 
 Un programa no se evalúa a sí mismo. Nunca te dice si su próximo episodio es más difícil que el anterior. Solo la prueba puede decirlo.
 
-Dos límites pertenecen a Lucerna y hay que decirlos con claridad. Todavía no hay una aplicación móvil nativa, así que en el teléfono se lee en el navegador móvil. Y no hay exportación a Anki, así que las palabras guardadas viven en el propio sistema de repaso de Lucerna y no se pueden llevar a otra parte. Importar tu propio audio de pódcast con alineación automática a la transcripción tampoco es una función que Lucerna anuncie. Trata la transcripción como un texto para leer, no como un audio que sigue tu posición.
+Un límite pertenece a Lucerna y hay que decirlo con claridad. No hay exportación a Anki, así que las palabras guardadas viven en el propio sistema de repaso de Lucerna y no se pueden llevar a otra parte. En el teléfono, consíguela en la App Store en iPhone y iPad, o descarga directamente el APK de Android. Importar tu propio audio de pódcast con alineación automática a la transcripción tampoco es una función que Lucerna anuncie. Trata la transcripción como un texto para leer, no como un audio que sigue tu posición.
 
 No pagues por lo que es gratis. Los diez programas de esta lista se escuchan gratis, y las transcripciones de Radio Ambulante también son gratis. Prueba los programas gratuitos de arriba durante un mes y mira lo que dice la prueba de diez minutos antes de pagar por un curso de pódcast o una suscripción a transcripciones.
 

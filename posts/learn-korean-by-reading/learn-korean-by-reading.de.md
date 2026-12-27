@@ -2,6 +2,7 @@
 title: "Koreanisch lernen durch Lesen: vier Fallen, ein Test, eine Routine"
 excerpt: "Eine Lesemethode, die zum Koreanischen selbst passt: vier Fallen auf der Seite, ein Zehn-Minuten-Test und eine Routine, die Lesen mit Hören verbindet."
 publishedAt: "2026-11-20"
+updatedAt: "2026-12-26"
 draft: false
 cover: cover.jpg
 coverCredit: "Yi Taek-gyun, Books and Scholars' Accoutrements, late 1800s · Cleveland Museum of Art"
@@ -113,7 +114,7 @@ Man führt sein eigenes Wörterbuch. Eine Karte pro Wortfamilie, mit einem eigen
 
 Man liest ein wenig, an den meisten Tagen. Koreanische Partikel und Verbendungen werden durch Wiederholung in kurzen Abständen vertraut, und fünfzehn Seiten am Abend schlagen einen Sonntagsmarathon, der einen am Montag zu müde lässt, das Buch zu öffnen. Fünfzehn bis zwanzig Minuten am Tag genügen. Zu Ende lesen ist wichtig. Ein graded reader, den man beendet, gibt einem den ganzen Bogen einer koreanischen Geschichte einmal, Enden eingeschlossen, und Enden sind der Ort, an dem die Verbformen und die Höflichkeitsstufen aufhören, eine Tabelle zu sein, und zur Gewohnheit werden.
 
-Es gibt noch keine native mobile App, also liest man in freien Minuten im mobilen Browser. Ein Kapitel im Zug zählt genauso wie ein Kapitel am Schreibtisch. Wenn ein beendetes Buch sich bequem angefühlt hat, probiert man die nächste Stufe aus, bevor man etwas kauft. Die Leiter muss man nur Stufe für Stufe erklimmen.
+Auf dem Handy lädt man sie auf iPhone und iPad aus dem App Store oder lädt die Android APK direkt herunter und liest in freien Minuten. Ein Kapitel im Zug zählt genauso wie ein Kapitel am Schreibtisch. Wenn ein beendetes Buch sich bequem angefühlt hat, probiert man die nächste Stufe aus, bevor man etwas kauft. Die Leiter muss man nur Stufe für Stufe erklimmen.
 
 Man kauft nicht drei Bücher auf einmal. Man kauft eines, probiert es aus, beendet es und lässt den Test das nächste wählen. Ein Regal ungelesener koreanischer Bücher lehrt nichts; ein beendetes Buch lehrt die Form des nächsten.
 

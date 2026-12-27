@@ -2,6 +2,7 @@
 title: "Audiolibri in inglese per principianti: ascoltare e imparare"
 excerpt: "Scegli un audiolibro in inglese al tuo livello, provalo in dieci minuti e trasforma ciò che ascolti in parole che restano con il ciclo ascolta-leggi-ascolta."
 publishedAt: "2026-12-02"
+updatedAt: "2026-12-26"
 draft: false
 cover: cover.jpg
 coverCredit: "Lawrence Alma-Tadema, A Reading from Homer, 1885 · Philadelphia Museum of Art"
@@ -112,7 +113,7 @@ Sentire una parola non è lo stesso che trattenerla. I verbi inglesi cambiano fo
 
 Salva le espressioni fisse come unità intere. *By the way* significa a proposito. *On the other hand* significa d'altra parte. *As a matter of fact* significa in realtà. Se salvi *way*, *hand* e *matter* separatamente, impari tre parole e perdi del tutto le espressioni.
 
-Tieni la tua lista, un libro alla volta, con la frase da cui viene ogni parola. In Lucerna, il quaderno di vocaboli conserva ogni parola con la sua frase, e le tre modalità di ripasso ti interrogano su di essa più tardi. L'inglese è una delle tre lingue coperte dall'analisi di frasi IA di Lucerna, insieme al tedesco e al francese, quindi puoi chiedere all'IA di spiegare una frase nel contesto con la tua chiave API. Nell'app desktop, la riproduzione dell'audiolibro evidenzia ogni parola mentre suona, per seguire il testo mentre ascolti. Non c'è ancora un'app mobile nativa, quindi per ora usa il browser mobile quando ascolti sul telefono.
+Tieni la tua lista, un libro alla volta, con la frase da cui viene ogni parola. In Lucerna, il quaderno di vocaboli conserva ogni parola con la sua frase, e le tre modalità di ripasso ti interrogano su di essa più tardi. L'inglese è una delle tre lingue coperte dall'analisi di frasi IA di Lucerna, insieme al tedesco e al francese, quindi puoi chiedere all'IA di spiegare una frase nel contesto con la tua chiave API. Nell'app desktop, la riproduzione dell'audiolibro evidenzia ogni parola mentre suona, per seguire il testo mentre ascolti. Per ascoltare sul telefono, prendila dall'App Store su iPhone e iPad, oppure scarica direttamente l'APK Android.
 
 ---
 

@@ -2,6 +2,7 @@
 title: "日本語学習ポッドキャスト10選：レベル別ガイド"
 excerpt: "今も更新中の日本語ポッドキャスト10番組を、JLPTレベル別に紹介。10分テストと「聴く・読む・聴く」ループで、1回分を定着する単語に変える。"
 publishedAt: "2026-12-10"
+updatedAt: "2026-12-26"
 draft: false
 cover: cover.jpg
 coverCredit: "Katsushika Hokusai, Woman Reading a Letter, Edo period · Cincinnati Art Museum"
@@ -159,7 +160,7 @@ category: "lists"
 
 ポッドキャストは、自分には難しすぎるとは決して言わない。10分テストが難しさの目安だ。使うこと。
 
-そして、この記事のツールの正直な限界が2つある。Lucernaにはまだネイティブのモバイルアプリがなく、Ankiへの書き出しもない。保存した単語をAnkiに入れたいなら、今は手で書き出すしかない。ページをめくるときに単語を既知として印をつけることも、まだ手作業だ。無料のものにお金を払わないこと。上の10番組は聴くのはすべて無料だ。お金がかかるのはテキストのほうだ。Slow Japanese、Miku Real Japanese、Easy Japaneseは全文テキストやノートをメンバーシップの後ろに置いている。Noriko、Tomo、YouTubeのYUYUは無料で出している。
+そして、この記事のツールの正直な限界が1つある。LucernaにはAnkiへの書き出しがない。保存した単語をAnkiに入れたいなら、今は手で書き出すしかない。スマートフォンでは、iPhoneとiPadはApp Storeから入手でき、AndroidはAPKを直接ダウンロードできる。ページをめくるときに単語を既知として印をつけることも、まだ手作業だ。無料のものにお金を払わないこと。上の10番組は聴くのはすべて無料だ。お金がかかるのはテキストのほうだ。Slow Japanese、Miku Real Japanese、Easy Japaneseは全文テキストやノートをメンバーシップの後ろに置いている。Noriko、Tomo、YouTubeのYUYUは無料で出している。
 
 読むほうの習慣もつけたいなら、[best Japanese audiobooks for beginners](https://lucernaread.com/landing/blog/japanese-audiobooks-for-beginners) と [learn Japanese by reading](https://lucernaread.com/landing/blog/learn-japanese-by-reading) から始める。番組の背景にある本は、[Japanese books for beginners](https://lucernaread.com/landing/blog/japanese-books-for-beginners) と [short stories in Japanese for beginners](https://lucernaread.com/landing/blog/short-stories-in-japanese-for-beginners) を見る。この記事の聴き方は [learn a language by listening](https://lucernaread.com/landing/blog/learn-a-language-by-listening) に沿っている。
 

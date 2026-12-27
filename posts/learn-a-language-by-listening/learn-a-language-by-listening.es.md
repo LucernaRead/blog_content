@@ -2,6 +2,7 @@
 title: "Aprender un idioma escuchando: método, prueba y escalera"
 excerpt: "Escuchar funciona cuando casi todo se entiende. Un test de diez minutos halla tu nivel, el ciclo escucha-lectura-escucha guarda las palabras y cuatro peldaños llevan a los libros."
 publishedAt: "2026-12-03"
+updatedAt: "2026-12-26"
 draft: false
 cover: cover.jpg
 coverCredit: "Nainsukh, Music in the Night: Balwant Singh Listening to Music, 1748"
@@ -68,7 +69,7 @@ Oír una palabra no es lo mismo que quedársela. Tu oído se encuentra con la fo
 
 Guarda las expresiones fijas como unidades completas. *Fare fuori* significa deshacerse de alguien. *Prendere in giro* significa burlarse. Si guardas *fare*, *fuori*, *prendere* y *giro* por separado, aprendes cuatro palabras y te pierdes las expresiones mismas. En todos los idiomas pasa igual: la expresión es la unidad, no la palabra dentro de ella.
 
-Lleva tu propia lista, un libro a la vez, cada palabra con la frase de donde salió. En Lucerna, el cuaderno de vocabulario guarda cada palabra con su frase, y los tres modos de repaso te la preguntan después. El inglés, el alemán y el francés son los tres idiomas que cubre el análisis de frases con IA de Lucerna, así que en esos idiomas puedes pedirle a la IA que explique una frase en contexto con tu propia clave API. En los otros nueve idiomas, sigues teniendo la búsqueda en el diccionario y el guardado con la frase. En la aplicación de escritorio, la reproducción de audiolibros resalta cada palabra mientras suena, para que puedas seguir el texto mientras escuchas. Todavía no hay aplicación móvil nativa, así que por ahora usa el navegador del móvil cuando escuches en el teléfono.
+Lleva tu propia lista, un libro a la vez, cada palabra con la frase de donde salió. En Lucerna, el cuaderno de vocabulario guarda cada palabra con su frase, y los tres modos de repaso te la preguntan después. El inglés, el alemán y el francés son los tres idiomas que cubre el análisis de frases con IA de Lucerna, así que en esos idiomas puedes pedirle a la IA que explique una frase en contexto con tu propia clave API. En los otros nueve idiomas, sigues teniendo la búsqueda en el diccionario y el guardado con la frase. En la aplicación de escritorio, la reproducción de audiolibros resalta cada palabra mientras suena, para que puedas seguir el texto mientras escuchas. Para escuchar en el teléfono, consíguela en la App Store en iPhone y iPad, o descarga directamente el APK de Android.
 
 ---
 

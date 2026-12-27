@@ -2,6 +2,7 @@
 title: "이탈리아어 학습에 좋은 팟캐스트 10선"
 excerpt: "지금도 업데이트되는 이탈리아어 팟캐스트 10개를 수준별로 정리했다. 10분 테스트와 듣기·읽기·듣기 루프도 함께."
 publishedAt: "2026-12-08"
+updatedAt: "2026-12-26"
 draft: false
 cover: cover.jpg
 coverCredit: "Antonello da Messina, St Jerome in His Study, c. 1474 · National Gallery, London"
@@ -152,7 +153,7 @@ category: "lists"
 
 팟캐스트는 자기가 너무 어렵다고 절대 말해주지 않는다. 10분 테스트가 난이도 신호다. 쓰자.
 
-그리고 이 글의 도구에 대한 솔직한 제한 두 가지. Lucerna에는 아직 네이티브 모바일 앱이 없고 Anki 내보내기도 없다. 저장한 단어를 Anki에 넣고 싶으면 지금은 손으로 내보내야 한다. 무료인 것에 돈을 내지 말자. 위 10개 중 8개는 듣기가 무료이고, 돈을 받는 두 개가 돈을 받는 건 최고의 자료, 즉 대본과 노트이지 오디오가 아니다.
+그리고 이 글의 도구에 대한 솔직한 제한 한 가지. Lucerna에는 Anki 내보내기가 없다. 저장한 단어를 Anki에 넣고 싶으면 지금은 손으로 내보내야 한다. 휴대폰에서는 iPhone과 iPad는 App Store에서 받고, Android는 APK를 직접 내려받으면 된다. 무료인 것에 돈을 내지 말자. 위 10개 중 8개는 듣기가 무료이고, 돈을 받는 두 개가 돈을 받는 건 최고의 자료, 즉 대본과 노트이지 오디오가 아니다.
 
 읽기 쪽의 같은 습관을 보고 싶다면 [이탈리아어 초급 오디오북](https://lucernaread.com/landing/blog/italian-audiobooks-for-beginners)과 [읽기로 이탈리아어 배우기](https://lucernaread.com/landing/blog/learn-italian-by-reading)부터 보자. 팟캐스트 뒤에 있는 책은 [이탈리아어 초급 책](https://lucernaread.com/landing/blog/italian-books-for-beginners)과 [이탈리아어 초급 단편](https://lucernaread.com/landing/blog/short-stories-in-italian-for-beginners)에 있다. 이 글의 듣기 방법은 [듣기로 언어 배우기](https://lucernaread.com/landing/blog/learn-a-language-by-listening)를 따른다.
 

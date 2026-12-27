@@ -2,6 +2,7 @@
 title: "I 10 migliori podcast per imparare il francese, per livello"
 excerpt: "Dieci podcast francesi in pubblicazione, ordinati per livello, con un test di dieci minuti e un ciclo ascolta-leggi-riascolta che trasforma un episodio in parole che restano."
 publishedAt: "2026-12-06"
+updatedAt: "2026-12-26"
 draft: false
 cover: cover.jpg
 coverCredit: "Pierre-Auguste Renoir, Dance at Le Moulin de la Galette, 1876 · Musée d'Orsay"
@@ -152,7 +153,7 @@ Ascoltare soltanto non ti insegnerà a parlare. Abbina qualsiasi programma di qu
 
 Un programma non ti dirà mai se il suo prossimo episodio è più difficile del precedente. Solo il test può dirtelo.
 
-Due limiti appartengono a Lucerna, detti con franchezza. Non c'è ancora un'app mobile nativa, quindi sul telefono leggi per ora nel browser mobile. E non c'è esportazione in Anki, quindi le parole salvate restano nel sistema di ripasso di Lucerna e non possono essere portate altrove. Importare i tuoi audio di podcast e allinearli automaticamente alla trascrizione non è nemmeno una funzione che Lucerna dichiara, quindi tratta la trascrizione come un testo da leggere.
+Un limite appartiene a Lucerna, detto con franchezza. Non c'è esportazione in Anki, quindi le parole salvate restano nel sistema di ripasso di Lucerna e non possono essere portate altrove. Sul telefono, scaricala dall'App Store per iPhone e iPad, oppure scarica direttamente l'APK Android. Importare i tuoi audio di podcast e allinearli automaticamente alla trascrizione non è nemmeno una funzione che Lucerna dichiara, quindi tratta la trascrizione come un testo da leggere.
 
 Non pagare per ciò che è gratis. I dieci programmi di questa lista sono gratuiti da ascoltare, e quattro di loro pubblicano anche trascrizioni gratuite. Prova i programmi gratuiti qui sopra per un mese e guarda cosa dice il test di dieci minuti prima di pagare per un corso di podcast o un abbonamento alle trascrizioni.
 

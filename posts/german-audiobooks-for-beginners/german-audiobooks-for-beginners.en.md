@@ -2,6 +2,7 @@
 title: "German Audiobooks for Beginners: How to Listen and Learn"
 excerpt: "Pick a German audiobook at your level, test it in ten minutes, and use a listen-read-listen loop to turn what you hear into words you keep."
 publishedAt: "2026-11-23"
+updatedAt: "2026-12-26"
 draft: false
 cover: cover.jpg
 coverCredit: "Adolph Menzel, Flute Concert of Frederick the Great at Sanssouci, 1850–1852 · Alte Nationalgalerie, Berlin"
@@ -114,7 +115,7 @@ Save a noun with its gender and plural, such as *der Bahnhof* and *die Bahnhöfe
 
 ==One verb, one entry, whatever shape your ear meets.==
 
-Keep your own list, one book at a time, with the sentence each word came from. In Lucerna, the vocabulary book stores each word with its sentence, and the three review modes quiz you on it later. German is one of the languages with full AI sentence analysis in Lucerna, so you can ask why a verb sits at the end of a sentence and get an answer grounded in that sentence. On the desktop app, audiobook playback highlights each word as it sounds, so you can follow the text while you listen. There is no native mobile app yet, so for now use the mobile browser when you listen on your phone.
+Keep your own list, one book at a time, with the sentence each word came from. In Lucerna, the vocabulary book stores each word with its sentence, and the three review modes quiz you on it later. German is one of the languages with full AI sentence analysis in Lucerna, so you can ask why a verb sits at the end of a sentence and get an answer grounded in that sentence. On the desktop app, audiobook playback highlights each word as it sounds, so you can follow the text while you listen. When you listen on your phone, get it from the App Store on iPhone and iPad, or download the Android APK directly.
 
 ---
 

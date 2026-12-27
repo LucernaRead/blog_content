@@ -2,6 +2,7 @@
 title: "Aprender portugués con pódcasts: 10 programas por nivel"
 excerpt: "Diez pódcasts en portugués que siguen publicando, por nivel, con una prueba de diez minutos y un bucle escuchar-leer-escuchar que convierte un episodio en palabras que se quedan."
 publishedAt: "2026-12-09"
+updatedAt: "2026-12-26"
 draft: false
 cover: cover.jpg
 coverCredit: "Columbano Bordalo Pinheiro, O Grupo do Leão, 1885"
@@ -152,7 +153,7 @@ Escuchar solo no te enseñará a hablar. Entender *não vejo a hora de te ver* n
 
 Un pódcast nunca te dice que es demasiado difícil para ti. La prueba de diez minutos es tu señal de dificultad. Úsala.
 
-Y dos límites honestos de la herramienta en este artículo. Lucerna aún no tiene una aplicación móvil nativa, ni exportación a Anki. Si quieres tus palabras guardadas en Anki, por ahora las exportarás a mano. Tampoco marcará las palabras conocidas por ti al pasar de página; ese paso sigue siendo manual. Y no pagues por lo que es gratis. Los diez programas de arriba no cuestan nada escucharlos. El dinero está en las transcripciones: Practice Portuguese, Carioca Connection, Speaking Brazilian y Slow Portuguese mantienen sus transcripciones completas o sus notas detrás de una membresía, mientras que Leo, Portuguese Lab y Portuguesepedia las dan gratis.
+Y un límite honesto de la herramienta en este artículo. Lucerna no tiene exportación a Anki. Si quieres tus palabras guardadas en Anki, por ahora las exportarás a mano. En el teléfono, consíguela en la App Store para iPhone y iPad, o descarga directamente el APK de Android. Tampoco marcará las palabras conocidas por ti al pasar de página; ese paso sigue siendo manual. Y no pagues por lo que es gratis. Los diez programas de arriba no cuestan nada escucharlos. El dinero está en las transcripciones: Practice Portuguese, Carioca Connection, Speaking Brazilian y Slow Portuguese mantienen sus transcripciones completas o sus notas detrás de una membresía, mientras que Leo, Portuguese Lab y Portuguesepedia las dan gratis.
 
 Si quieres el lado de la lectura del mismo hábito, empieza con [los mejores audiolibros en portugués para principiantes](https://lucernaread.com/landing/blog/portuguese-audiobooks-for-beginners) y [aprender portugués leyendo](https://lucernaread.com/landing/blog/learn-portuguese-by-reading). Para los libros detrás de los pódcasts, consulta [los libros en portugués para principiantes](https://lucernaread.com/landing/blog/portuguese-books-for-beginners) y [los cuentos en portugués para principiantes](https://lucernaread.com/landing/blog/short-stories-in-portuguese-for-beginners). El método de escucha de este artículo sigue [aprender un idioma escuchando](https://lucernaread.com/landing/blog/learn-a-language-by-listening).
 

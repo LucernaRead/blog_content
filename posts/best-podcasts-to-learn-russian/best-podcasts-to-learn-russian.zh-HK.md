@@ -2,6 +2,7 @@
 title: "學俄語播客：按程度選10個節目"
 excerpt: "十個俄語播客按CEFR等級排好，附十分鐘自測、停更提醒，與聽讀聽循環，幫生詞記牢。"
 publishedAt: "2026-12-12"
+updatedAt: "2026-12-26"
 draft: false
 cover: cover.jpg
 coverCredit: "Wassily Kandinsky, Impression III (Concert), 1911 · Städtische Galerie im Lenbachhaus"
@@ -125,7 +126,7 @@ category: "lists"
 
 然後再聽一遍。原來是噪音的地方，現在該變成詞了。還是噪音，這一集就高過你的程度。降一級，下個月再測。
 
-節目沒有逐字稿時，循環需要別處的文本。這時閱讀來扛。把你自己的書以EPUB、PDF或TXT匯入[Lucerna](https://lucernaread.com/landing/blog/learn-russian-by-reading)。用你自己的AI金鑰做翻譯和句子分析，把遇到的詞存下來。Lucerna不提供書，也不提供金鑰。兩樣都由你帶來。免費帳號能存5本書和200個生詞。俄語是71種可讀語言裡功能更全的12種之一。兩個實在的限制要寫明。目前沒有一鍵匯出Anki，也沒有原生行動應用程式。網頁版在瀏覽器裡打開。桌面版涵蓋macOS、Windows和Linux。
+節目沒有逐字稿時，循環需要別處的文本。這時閱讀來扛。把你自己的書以EPUB、PDF或TXT匯入[Lucerna](https://lucernaread.com/landing/blog/learn-russian-by-reading)。用你自己的AI金鑰做翻譯和句子分析，把遇到的詞存下來。Lucerna不提供書，也不提供金鑰。兩樣都由你帶來。免費帳號能存5本書和200個生詞。俄語是71種可讀語言裡功能更全的12種之一。一個實在的限制寫在這裡。目前沒有一鍵匯出Anki。網頁版在瀏覽器裡打開，桌面版支援macOS、Windows和Linux，手機上可在App Store下載iPhone和iPad版，或直接下載Android APK。
 
 ---
 

@@ -2,6 +2,7 @@
 title: "Portugiesisch lernen mit Podcasts: 10 Sendungen nach Niveau"
 excerpt: "Zehn portugiesische Podcasts, die noch erscheinen, nach Niveau sortiert, mit Zehn-Minuten-Test und Hör-Lese-Hör-Schleife, die eine Folge in Wörter verwandelt, die bleiben."
 publishedAt: "2026-12-09"
+updatedAt: "2026-12-26"
 draft: false
 cover: cover.jpg
 coverCredit: "Columbano Bordalo Pinheiro, O Grupo do Leão, 1885"
@@ -152,7 +153,7 @@ Alleiniges Hören lehrt dich nicht sprechen. *Não vejo a hora de te ver* zu ver
 
 Ein Podcast sagt dir nie, dass er zu schwer für dich ist. Der Zehn-Minuten-Test ist dein Schwierigkeitssignal. Benutze ihn.
 
-Und zwei ehrliche Grenzen des Werkzeugs in diesem Artikel. Lucerna hat noch keine native mobile App und keinen Anki-Export. Wenn du deine gespeicherten Wörter in Anki haben willst, exportierst du sie vorerst von Hand. Es markiert dir auch keine bekannten Wörter beim Umblättern; dieser Schritt ist noch manuell. Und bezahle nicht für das, was kostenlos ist. Alle zehn Sendungen oben kosten nichts zum Hören. Das Geld sitzt in den Transkripten: Practice Portuguese, Carioca Connection, Speaking Brazilian und Slow Portuguese halten ihre vollständigen Transkripte oder Notizen hinter einer Mitgliedschaft, während Leo, Portuguese Lab und Portuguesepedia sie kostenlos geben.
+Und eine ehrliche Grenze des Werkzeugs in diesem Artikel. Lucerna hat keinen Anki-Export. Wenn du deine gespeicherten Wörter in Anki haben willst, exportierst du sie vorerst von Hand. Auf dem Telefon bekommst du sie im App Store für iPhone und iPad, oder du lädst die Android-APK direkt herunter. Es markiert dir auch keine bekannten Wörter beim Umblättern; dieser Schritt ist noch manuell. Und bezahle nicht für das, was kostenlos ist. Alle zehn Sendungen oben kosten nichts zum Hören. Das Geld sitzt in den Transkripten: Practice Portuguese, Carioca Connection, Speaking Brazilian und Slow Portuguese halten ihre vollständigen Transkripte oder Notizen hinter einer Mitgliedschaft, während Leo, Portuguese Lab und Portuguesepedia sie kostenlos geben.
 
 Wenn du die Leseseite derselben Gewohnheit sehen willst, fang mit [besten portugiesischen Hörbüchern für Anfänger](https://lucernaread.com/landing/blog/portuguese-audiobooks-for-beginners) und [Portugiesisch lernen durch Lesen](https://lucernaread.com/landing/blog/learn-portuguese-by-reading) an. Für die Bücher hinter den Podcasts siehe [portugiesische Bücher für Anfänger](https://lucernaread.com/landing/blog/portuguese-books-for-beginners) und [Kurzgeschichten auf Portugiesisch für Anfänger](https://lucernaread.com/landing/blog/short-stories-in-portuguese-for-beginners). Die Hörmethode in diesem Artikel folgt [eine Sprache durch Hören lernen](https://lucernaread.com/landing/blog/learn-a-language-by-listening).
 

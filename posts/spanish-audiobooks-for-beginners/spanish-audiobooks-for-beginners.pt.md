@@ -2,6 +2,7 @@
 title: "Audiolivros em espanhol para iniciantes: ouvir, ler e guardar"
 excerpt: "Escolhe um audiolivro em espanhol ao teu nível, testa-o em dez minutos e transforma o que ouves em palavras que ficam com o ciclo ouvir-ler-ouvir."
 publishedAt: "2026-11-21"
+updatedAt: "2026-12-26"
 draft: false
 cover: cover.jpg
 coverCredit: "Ferdinand Keller, Scheherazade und Sultan Schariar, 1880"
@@ -98,7 +99,7 @@ Ouvir uma palavra não é o mesmo que guardá-la. Os verbos em espanhol mudam de
 
 Guarda as expressões fixas como blocos inteiros, não como palavras separadas. *Darse cuenta de* significa dar por algo. *Echar de menos* significa ter saudades de alguém. Se guardares *cuenta* e *menos* em separado, aprendes duas palavras e perdes a expressão inteira.
 
-Faz a tua própria lista, um livro de cada vez, cada palavra com a frase de onde saiu. No Lucerna, o caderno de vocabulário guarda cada palavra com a sua frase, e os três modos de revisão voltam a perguntá-la depois. Na aplicação de secretária, a reprodução de um audiolivro destaca cada palavra enquanto soa, por isso podes seguir o texto enquanto ouves. Ainda não há aplicação móvel nativa, por isso usa o navegador do telemóvel por agora.
+Faz a tua própria lista, um livro de cada vez, cada palavra com a frase de onde saiu. No Lucerna, o caderno de vocabulário guarda cada palavra com a sua frase, e os três modos de revisão voltam a perguntá-la depois. Na aplicação de secretária, a reprodução de um audiolivro destaca cada palavra enquanto soa, por isso podes seguir o texto enquanto ouves. Quando ouvires no telemóvel, descarrega-a na App Store no iPhone e no iPad, ou descarrega diretamente o Android APK.
 
 ---
 

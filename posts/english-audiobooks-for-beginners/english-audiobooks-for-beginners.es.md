@@ -2,6 +2,7 @@
 title: "Audiolibros en inglés para principiantes: cómo escuchar y aprender"
 excerpt: "Elige un audiolibro en inglés a tu nivel, pruébalo en diez minutos y convierte lo que escuchas en palabras que se quedan con el ciclo escuchar-leer-escuchar."
 publishedAt: "2026-12-02"
+updatedAt: "2026-12-26"
 draft: false
 cover: cover.jpg
 coverCredit: "Lawrence Alma-Tadema, A Reading from Homer, 1885 · Philadelphia Museum of Art"
@@ -112,7 +113,7 @@ Oír una palabra no es lo mismo que conservarla. Los verbos ingleses cambian de 
 
 Guarda las expresiones fijas como unidades enteras. *By the way* significa por cierto. *On the other hand* significa por otro lado. *As a matter of fact* significa de hecho. Si guardas *way*, *hand* y *matter* por separado, aprendes tres palabras y te pierdes las expresiones por completo.
 
-Lleva tu propia lista, un libro a la vez, con la frase de la que salió cada palabra. En Lucerna, el cuaderno de vocabulario guarda cada palabra con su frase, y los tres modos de repaso te preguntan por ella más adelante. El inglés es uno de los tres idiomas que cubre el análisis de frases con IA de Lucerna, junto con el alemán y el francés, así que puedes pedir a la IA que explique una frase en contexto con tu propia clave API. En la app de escritorio, la reproducción del audiolibro resalta cada palabra mientras suena, para seguir el texto mientras escuchas. Todavía no hay app móvil nativa, así que de momento usa el navegador móvil cuando escuches en el teléfono.
+Lleva tu propia lista, un libro a la vez, con la frase de la que salió cada palabra. En Lucerna, el cuaderno de vocabulario guarda cada palabra con su frase, y los tres modos de repaso te preguntan por ella más adelante. El inglés es uno de los tres idiomas que cubre el análisis de frases con IA de Lucerna, junto con el alemán y el francés, así que puedes pedir a la IA que explique una frase en contexto con tu propia clave API. En la app de escritorio, la reproducción del audiolibro resalta cada palabra mientras suena, para seguir el texto mientras escuchas. Para escuchar en el teléfono, consíguela en la App Store en iPhone y iPad, o descarga directamente el APK de Android.
 
 ---
 

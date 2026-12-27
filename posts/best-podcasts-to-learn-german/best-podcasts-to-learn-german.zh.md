@@ -2,6 +2,7 @@
 title: "学德语最好的播客：按级别选 10 档"
 excerpt: "十档仍在更新的德语播客，按级别排好，附十分钟水平测试和听读听循环，听一集就能留下生词。"
 publishedAt: "2026-12-07"
+updatedAt: "2026-12-26"
 draft: false
 cover: cover.jpg
 coverCredit: "Wilhelm Leibl, The Village Politicians, 1877 · Wallraf–Richartz Museum, Cologne"
@@ -152,7 +153,7 @@ category: "lists"
 
 一档节目永远不会告诉你，下一集是不是比上一集难。只有测试能告诉你。
 
-两条限制属于 Lucerna，照实说。还没有原生移动应用，手机上先用移动浏览器读。没有 Anki 导出，存下的词住在 Lucerna 自己的复习系统里，带不走。把自己的播客音频导进来、自动对齐文字稿，也不是 Lucerna 宣称的功能，所以把文字稿当文本读。
+一条限制属于 Lucerna，照实说。没有 Anki 导出，存下的词住在 Lucerna 自己的复习系统里，带不走。手机上用，iPhone 和 iPad 从 App Store 下载，Android 直接下载 APK。把自己的播客音频导进来、自动对齐文字稿，也不是 Lucerna 宣称的功能，所以把文字稿当文本读。
 
 免费的东西别花钱买。十档节目听全是免费的，其中四档还免费发文字稿。先免费听一个月，看十分钟测试怎么说，再决定要不要为播客课程或文字稿订阅花钱。
 

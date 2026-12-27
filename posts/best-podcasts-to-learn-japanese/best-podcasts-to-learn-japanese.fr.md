@@ -2,6 +2,7 @@
 title: "Apprendre le japonais en podcast : 10 émissions par niveau"
 excerpt: "Dix podcasts japonais encore en activité, classés par niveau JLPT, avec un test de dix minutes et une boucle écouter-lire-écouter qui transforme un épisode en mots qui restent."
 publishedAt: "2026-12-10"
+updatedAt: "2026-12-26"
 draft: false
 cover: cover.jpg
 coverCredit: "Katsushika Hokusai, Woman Reading a Letter, Edo period · Cincinnati Art Museum"
@@ -159,7 +160,7 @@ Un podcast ne sait pas quels mots vous connaissez déjà et lesquels vous manque
 
 Un podcast ne vous dit jamais qu'il est trop difficile pour vous. Le test de dix minutes est votre signal de difficulté. Utilisez-le.
 
-Et deux limites honnêtes de l'outil dans cet article. Lucerna n'a pas encore d'application mobile native, et il n'a pas d'export Anki. Si vous voulez vos mots enregistrés dans Anki, vous les exporterez à la main pour l'instant. Il ne marquera pas non plus les mots comme connus pendant que vous tournez la page ; cette étape reste manuelle. Et ne payez pas pour ce qui est gratuit. Les dix émissions ci-dessus ne coûtent rien à écouter. L'argent est dans les transcriptions : Slow Japanese, Miku Real Japanese et Easy Japanese gardent leurs transcriptions complètes ou leurs notes derrière un abonnement, tandis que Noriko, Tomo et YUYU sur YouTube les donnent gratuitement.
+Et une limite honnête de l'outil dans cet article. Lucerna n'a pas d'export Anki. Si vous voulez vos mots enregistrés dans Anki, vous les exporterez à la main pour l'instant. Sur un téléphone, téléchargez-la sur l'App Store pour iPhone et iPad, ou téléchargez directement l'APK Android. Il ne marquera pas non plus les mots comme connus pendant que vous tournez la page ; cette étape reste manuelle. Et ne payez pas pour ce qui est gratuit. Les dix émissions ci-dessus ne coûtent rien à écouter. L'argent est dans les transcriptions : Slow Japanese, Miku Real Japanese et Easy Japanese gardent leurs transcriptions complètes ou leurs notes derrière un abonnement, tandis que Noriko, Tomo et YUYU sur YouTube les donnent gratuitement.
 
 Si vous voulez le côté lecture de la même habitude, commencez par [best Japanese audiobooks for beginners](https://lucernaread.com/landing/blog/japanese-audiobooks-for-beginners) et [learn Japanese by reading](https://lucernaread.com/landing/blog/learn-japanese-by-reading). Pour les livres derrière les podcasts, voir [Japanese books for beginners](https://lucernaread.com/landing/blog/japanese-books-for-beginners) et [short stories in Japanese for beginners](https://lucernaread.com/landing/blog/short-stories-in-japanese-for-beginners). La méthode d'écoute de cet article suit [learn a language by listening](https://lucernaread.com/landing/blog/learn-a-language-by-listening).
 

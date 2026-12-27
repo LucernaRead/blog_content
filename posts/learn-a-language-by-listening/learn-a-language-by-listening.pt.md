@@ -2,6 +2,7 @@
 title: "Aprender um idioma ouvindo: método, teste e escada"
 excerpt: "Ouvir funciona quando quase tudo se entende. Um teste de dez minutos acha o seu nível, o ciclo ouvir-ler-ouvir guarda as palavras e quatro degraus levam aos livros de verdade."
 publishedAt: "2026-12-03"
+updatedAt: "2026-12-26"
 draft: false
 cover: cover.jpg
 coverCredit: "Nainsukh, Music in the Night: Balwant Singh Listening to Music, 1748"
@@ -68,7 +69,7 @@ Ouvir uma palavra não é o mesmo que guardá-la. Seu ouvido encontra a forma mu
 
 Guarde as expressões fixas como unidades inteiras. *Fare fuori* significa se livrar de alguém. *Prendere in giro* significa zombar. Se você guardar *fare*, *fuori*, *prendere* e *giro* separadamente, aprende quatro palavras e perde as expressões em si. Em todas as línguas é igual: a expressão é a unidade, não a palavra dentro dela.
 
-Mantenha sua própria lista, um livro de cada vez, cada palavra com a frase de onde saiu. No Lucerna, o caderno de vocabulário guarda cada palavra com sua frase, e os três modos de revisão perguntam sobre ela depois. Inglês, alemão e francês são os três idiomas cobertos pela análise de frases por IA do Lucerna, então nesses idiomas você pode pedir à IA que explique uma frase em contexto com a sua própria chave de API. Nos outros nove idiomas, você continua com a busca no dicionário e o salvamento com a frase. No aplicativo de desktop, a reprodução de audiolivros destaca cada palavra enquanto ela soa, para que você acompanhe o texto enquanto ouve. Ainda não há aplicativo móvel nativo, então por enquanto use o navegador do celular quando ouvir no telefone.
+Mantenha sua própria lista, um livro de cada vez, cada palavra com a frase de onde saiu. No Lucerna, o caderno de vocabulário guarda cada palavra com sua frase, e os três modos de revisão perguntam sobre ela depois. Inglês, alemão e francês são os três idiomas cobertos pela análise de frases por IA do Lucerna, então nesses idiomas você pode pedir à IA que explique uma frase em contexto com a sua própria chave de API. Nos outros nove idiomas, você continua com a busca no dicionário e o salvamento com a frase. No aplicativo de desktop, a reprodução de audiolivros destaca cada palavra enquanto ela soa, para que você acompanhe o texto enquanto ouve. Para ouvir no telefone, obtenha-a na App Store no iPhone e no iPad, ou baixe diretamente o APK do Android.
 
 ---
 

@@ -2,6 +2,7 @@
 title: "Aprender português com podcasts: 10 programas por nível"
 excerpt: "Dez podcasts em português que ainda publicam, ordenados por nível, com um teste de dez minutos e um ciclo ouvir-ler-ouvir que transforma um episódio em palavras que ficam."
 publishedAt: "2026-12-09"
+updatedAt: "2026-12-26"
 draft: false
 cover: cover.jpg
 coverCredit: "Columbano Bordalo Pinheiro, O Grupo do Leão, 1885"
@@ -152,7 +153,7 @@ Ouvir sozinho não te ensina a falar. Compreender *não vejo a hora de te ver* n
 
 Um podcast nunca te diz que é demasiado difícil para ti. O teste de dez minutos é o teu sinal de dificuldade. Usa-o.
 
-E dois limites honestos da ferramenta neste artigo. O Lucerna ainda não tem uma aplicação móvel nativa, nem exportação para o Anki. Se queres as tuas palavras guardadas no Anki, por agora exporta-as à mão. Também não marca as palavras conhecidas por ti ao virar de página; esse passo continua manual. E não pagues pelo que é gratuito. Os dez programas acima não custam nada a ouvir. O dinheiro está nas transcrições: o Practice Portuguese, o Carioca Connection, o Speaking Brazilian e o Slow Portuguese mantêm as suas transcrições completas ou as suas notas atrás de uma subscrição, enquanto o Leo, o Portuguese Lab e o Portuguesepedia as dão gratuitamente.
+E um limite honesto da ferramenta neste artigo. O Lucerna não tem exportação para o Anki. Se queres as tuas palavras guardadas no Anki, por agora exporta-as à mão. No telefone, obtém-na na App Store para iPhone e iPad, ou descarrega diretamente o APK do Android. Também não marca as palavras conhecidas por ti ao virar de página; esse passo continua manual. E não pagues pelo que é gratuito. Os dez programas acima não custam nada a ouvir. O dinheiro está nas transcrições: o Practice Portuguese, o Carioca Connection, o Speaking Brazilian e o Slow Portuguese mantêm as suas transcrições completas ou as suas notas atrás de uma subscrição, enquanto o Leo, o Portuguese Lab e o Portuguesepedia as dão gratuitamente.
 
 Se queres o lado da leitura do mesmo hábito, começa por [os melhores audiolivros em português para principiantes](https://lucernaread.com/landing/blog/portuguese-audiobooks-for-beginners) e [aprender português a ler](https://lucernaread.com/landing/blog/learn-portuguese-by-reading). Para os livros por trás dos podcasts, vê [os livros em português para principiantes](https://lucernaread.com/landing/blog/portuguese-books-for-beginners) e [os contos em português para principiantes](https://lucernaread.com/landing/blog/short-stories-in-portuguese-for-beginners). O método de escuta deste artigo segue [aprender uma língua a ouvir](https://lucernaread.com/landing/blog/learn-a-language-by-listening).
 

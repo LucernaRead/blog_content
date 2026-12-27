@@ -2,6 +2,7 @@
 title: "Eine Sprache durch Hören lernen: Methode, Test und Leiter"
 excerpt: "Hören wirkt, wenn du fast alles verstehst. Ein Zehn-Minuten-Test findet dein Niveau, die Hör-Lese-Hör-Schleife behält die Wörter, und vier Stufen führen dich zu echten Büchern."
 publishedAt: "2026-12-03"
+updatedAt: "2026-12-26"
 draft: false
 cover: cover.jpg
 coverCredit: "Nainsukh, Music in the Night: Balwant Singh Listening to Music, 1748"
@@ -68,7 +69,7 @@ Ein Wort zu hören ist nicht dasselbe, wie es zu behalten. Dein Ohr trifft die v
 
 Speichere feste Wendungen als ganze Einheiten. *Fare fuori* heißt, jemanden loszuwerden. *Prendere in giro* heißt, jemanden aufzuziehen. Wenn du *fare*, *fuori*, *prendere* und *giro* einzeln speicherst, lernst du vier Wörter und verpasst die Wendungen ganz. In jeder Sprache gilt dasselbe: Die Wendung ist die Einheit, nicht das Wort darin.
 
-Führe für jedes Buch deine eigene Liste, jedes Wort mit dem Satz, aus dem es stammt. In Lucerna speichert das Vokabelbuch jedes Wort mit seinem Satz, und die drei Wiederholungsmodi fragen es später ab. Englisch, Deutsch und Französisch sind die drei Sprachen, die Lucernas KI-Satzanalyse abdeckt. In diesen Sprachen kannst du die KI mit deinem eigenen API-Schlüssel bitten, dir einen Satz im Zusammenhang zu erklären. In den anderen neun Sprachen bekommst du weiterhin Wörterbuchsuche und Speichern mit Satz. In der Desktop-App hebt die Hörbuchwiedergabe jedes Wort hervor, während es erklingt, sodass du dem Text beim Hören folgen kannst. Eine native mobile App gibt es noch nicht, also nutze vorerst den mobilen Browser, wenn du auf dem Handy hörst.
+Führe für jedes Buch deine eigene Liste, jedes Wort mit dem Satz, aus dem es stammt. In Lucerna speichert das Vokabelbuch jedes Wort mit seinem Satz, und die drei Wiederholungsmodi fragen es später ab. Englisch, Deutsch und Französisch sind die drei Sprachen, die Lucernas KI-Satzanalyse abdeckt. In diesen Sprachen kannst du die KI mit deinem eigenen API-Schlüssel bitten, dir einen Satz im Zusammenhang zu erklären. In den anderen neun Sprachen bekommst du weiterhin Wörterbuchsuche und Speichern mit Satz. In der Desktop-App hebt die Hörbuchwiedergabe jedes Wort hervor, während es erklingt, sodass du dem Text beim Hören folgen kannst. Wenn du auf dem Handy hören willst, hol sie dir auf iPhone und iPad aus dem App Store oder lade für Android die APK direkt herunter.
 
 ---
 

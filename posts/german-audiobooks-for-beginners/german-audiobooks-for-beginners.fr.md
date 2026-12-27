@@ -2,6 +2,7 @@
 title: "Livres audio allemands pour débutants : écouter pour apprendre"
 excerpt: "Choisissez un livre audio allemand à votre niveau, testez-le en dix minutes, et transformez ce que vous entendez en mots retenus grâce à la boucle écouter-lire-écouter."
 publishedAt: "2026-11-23"
+updatedAt: "2026-12-26"
 draft: false
 cover: cover.jpg
 coverCredit: "Adolph Menzel, Flute Concert of Frederick the Great at Sanssouci, 1850–1852 · Alte Nationalgalerie, Berlin"
@@ -114,7 +115,7 @@ Gardez un nom avec son genre et son pluriel, comme *der Bahnhof* et *die Bahnhö
 
 ==Un verbe, une entrée, quelle que soit la forme rencontrée par votre oreille.==
 
-Tenez votre propre liste, un livre à la fois, avec la phrase d'origine de chaque mot. Dans Lucerna, le carnet de vocabulaire conserve chaque mot avec sa phrase, et les trois modes de révision vous l'interrogent plus tard. L'allemand fait partie des langues avec une analyse de phrase complète par IA dans Lucerna, donc vous pouvez demander pourquoi un verbe est en fin de phrase et obtenir une réponse fondée sur cette phrase. Dans l'application de bureau, la lecture du livre audio surligne chaque mot au moment où il sonne, donc vous pouvez suivre le texte en écoutant. Il n'y a pas encore d'application mobile native, donc utilisez pour l'instant le navigateur mobile quand vous écoutez sur votre téléphone.
+Tenez votre propre liste, un livre à la fois, avec la phrase d'origine de chaque mot. Dans Lucerna, le carnet de vocabulaire conserve chaque mot avec sa phrase, et les trois modes de révision vous l'interrogent plus tard. L'allemand fait partie des langues avec une analyse de phrase complète par IA dans Lucerna, donc vous pouvez demander pourquoi un verbe est en fin de phrase et obtenir une réponse fondée sur cette phrase. Dans l'application de bureau, la lecture du livre audio surligne chaque mot au moment où il sonne, donc vous pouvez suivre le texte en écoutant. Quand vous écoutez sur votre téléphone, téléchargez-la depuis l'App Store sur iPhone et iPad, ou téléchargez directement l'Android APK.
 
 ---
 

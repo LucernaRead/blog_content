@@ -2,6 +2,7 @@
 title: "Les meilleurs podcasts pour apprendre l'italien : 10 émissions par niveau"
 excerpt: "Dix podcasts d'italien toujours publiés, classés par niveau, avec un test de dix minutes et une boucle écouter-lire-écouter qui transforme un épisode en mots qui restent."
 publishedAt: "2026-12-08"
+updatedAt: "2026-12-26"
 draft: false
 cover: cover.jpg
 coverCredit: "Antonello da Messina, St Jerome in His Study, c. 1474 · National Gallery, London"
@@ -152,7 +153,7 @@ Ils ne suivent pas les mots que vous rencontrez. Aucune application de podcast n
 
 Un podcast ne vous dit jamais qu'il est trop difficile pour vous. Le test de dix minutes est votre signal de difficulté. Utilisez-le.
 
-Et deux limites honnêtes de l'outil dans cet article : Lucerna n'a pas encore d'application mobile native, et il n'y a pas d'export Anki. Si vous voulez vos mots sauvegardés dans Anki, vous les exporterez à la main pour l'instant. Et ne payez pas pour ce qui est gratuit : huit des dix émissions ci-dessus ne coûtent rien à écouter, et les deux qui font payer le font pour leur meilleur matériel, transcriptions et notes, pas pour l'audio.
+Et une limite honnête de l'outil dans cet article : Lucerna n'a pas d'export Anki. Si vous voulez vos mots sauvegardés dans Anki, vous les exporterez à la main pour l'instant. Sur un téléphone, téléchargez-la sur l'App Store pour iPhone et iPad, ou téléchargez directement l'APK Android. Et ne payez pas pour ce qui est gratuit : huit des dix émissions ci-dessus ne coûtent rien à écouter, et les deux qui font payer le font pour leur meilleur matériel, transcriptions et notes, pas pour l'audio.
 
 Si vous voulez le côté lecture de la même habitude, commencez par [les meilleurs livres audio italiens pour débutants](https://lucernaread.com/landing/blog/italian-audiobooks-for-beginners) et [apprendre l'italien par la lecture](https://lucernaread.com/landing/blog/learn-italian-by-reading). Pour les livres derrière les podcasts, voyez [les livres italiens pour débutants](https://lucernaread.com/landing/blog/italian-books-for-beginners) et [les nouvelles en italien pour débutants](https://lucernaread.com/landing/blog/short-stories-in-italian-for-beginners). La méthode d'écoute de cet article suit [apprendre une langue en écoutant](https://lucernaread.com/landing/blog/learn-a-language-by-listening).
 

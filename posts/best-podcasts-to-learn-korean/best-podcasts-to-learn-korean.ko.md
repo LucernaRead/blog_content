@@ -2,6 +2,7 @@
 title: "한국어 학습 팟캐스트 10선: 수준별 추천"
 excerpt: "TOPIK 수준별로 정리한 한국어 팟캐스트 10개. 10분 테스트로 내 수준을 확인하고, 업데이트가 멈춘 방송을 가려내고, 듣기-읽기-듣기 루프로 단어를 남기는 법."
 publishedAt: "2026-12-11"
+updatedAt: "2026-12-26"
 draft: false
 cover: cover.jpg
 coverCredit: "Shin Yun-bok, Throwing Arrows into a Pot under the Trees (Imhatuho)"
@@ -127,7 +128,7 @@ category: "lists"
 
 다음으로 다시 듣자. 소음이던 자리가 이제 단어가 돼야 한다. 여전히 소음이면, 그 편은 내 수준 위에 있다. 한 단계 내리고 다음 달에 테스트를 반복하자.
 
-방송에 대본이 없으면, 루프에는 다른 곳의 텍스트가 필요하다. 여기서 읽기가 짐을 진다. 내가 가진 책을 EPUB, PDF, TXT로 [Lucerna](https://lucernaread.com/landing/blog/learn-korean-by-reading)에 가져오고, 거기서 만난 단어를 내 AI 키로 번역과 문장 분석을 하며 저장하자. Lucerna는 책을 제공하지 않고, 키도 제공하지 않는다. 둘 다 내가 가져온다. 무료 계정은 책 5권과 저장 단어 200개를 담는다. 솔직한 한계 두 가지가 여기 속한다. 아직 원클릭 Anki 내보내기는 없고, 네이티브 모바일 앱도 없다. 웹 버전은 브라우저에서 열리고, 데스크톱 버전은 macOS, Windows, Linux를 덮는다.
+방송에 대본이 없으면, 루프에는 다른 곳의 텍스트가 필요하다. 여기서 읽기가 짐을 진다. 내가 가진 책을 EPUB, PDF, TXT로 [Lucerna](https://lucernaread.com/landing/blog/learn-korean-by-reading)에 가져오고, 거기서 만난 단어를 내 AI 키로 번역과 문장 분석을 하며 저장하자. Lucerna는 책을 제공하지 않고, 키도 제공하지 않는다. 둘 다 내가 가져온다. 무료 계정은 책 5권과 저장 단어 200개를 담는다. 솔직한 한계 한 가지가 여기 속한다. 아직 원클릭 Anki 내보내기는 없다. 웹 버전은 브라우저에서 열리고, 데스크톱 버전은 macOS, Windows, Linux를 지원하며, 휴대폰에서는 App Store에서 iPhone과 iPad용 앱을 받거나 Android APK를 직접 내려받을 수 있다.
 
 ---
 

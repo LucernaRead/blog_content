@@ -2,6 +2,7 @@
 title: "Livres audio en anglais pour débutants : écouter et apprendre"
 excerpt: "Choisissez un livre audio en anglais à votre niveau, testez-le en dix minutes, et transformez ce que vous entendez en mots qui restent grâce à la boucle écouter-lire-écouter."
 publishedAt: "2026-12-02"
+updatedAt: "2026-12-26"
 draft: false
 cover: cover.jpg
 coverCredit: "Lawrence Alma-Tadema, A Reading from Homer, 1885 · Philadelphia Museum of Art"
@@ -112,7 +113,7 @@ Entendre un mot n'est pas la même chose que le garder. Les verbes anglais chang
 
 Sauvez les expressions figées comme des unités entières. *By the way* veut dire au fait. *On the other hand* veut dire d'un autre côté. *As a matter of fact* veut dire en fait. Si vous sauvez *way*, *hand* et *matter* séparément, vous apprenez trois mots et vous manquez entièrement les expressions.
 
-Tenez votre propre liste, un livre à la fois, avec la phrase d'où vient chaque mot. Dans Lucerna, le carnet de vocabulaire conserve chaque mot avec sa phrase, et les trois modes de révision vous interrogent dessus plus tard. L'anglais est l'une des trois langues couvertes par l'analyse de phrases IA de Lucerna, avec l'allemand et le français, donc vous pouvez demander à l'IA d'expliquer une phrase en contexte avec votre propre clé API. Sur l'application de bureau, la lecture du livre audio surligne chaque mot au moment où il sonne, pour suivre le texte en écoutant. Il n'y a pas encore d'application mobile native, alors utilisez pour l'instant le navigateur mobile quand vous écoutez sur votre téléphone.
+Tenez votre propre liste, un livre à la fois, avec la phrase d'où vient chaque mot. Dans Lucerna, le carnet de vocabulaire conserve chaque mot avec sa phrase, et les trois modes de révision vous interrogent dessus plus tard. L'anglais est l'une des trois langues couvertes par l'analyse de phrases IA de Lucerna, avec l'allemand et le français, donc vous pouvez demander à l'IA d'expliquer une phrase en contexte avec votre propre clé API. Sur l'application de bureau, la lecture du livre audio surligne chaque mot au moment où il sonne, pour suivre le texte en écoutant. Pour écouter sur votre téléphone, récupérez-la sur l'App Store sur iPhone et iPad, ou téléchargez directement l'APK Android.
 
 ---
 

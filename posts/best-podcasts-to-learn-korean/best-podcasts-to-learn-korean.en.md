@@ -2,6 +2,7 @@
 title: "Best Podcasts to Learn Korean: 10 Shows by Level"
 excerpt: "Ten Korean podcasts by TOPIK level, with a ten-minute test, an honest note on stopped shows, and a listen-read-listen loop that makes words stick."
 publishedAt: "2026-12-11"
+updatedAt: "2026-12-26"
 draft: false
 cover: cover.jpg
 coverCredit: "Shin Yun-bok, Throwing Arrows into a Pot under the Trees (Imhatuho)"
@@ -127,7 +128,7 @@ Then read the transcript. Save the words you missed in their dictionary form, no
 
 Then listen again. The places that were noise should now be words. If they are still noise, the episode is above your level. Drop one level and repeat the test next month.
 
-Where a show has no transcript, the loop needs a text from somewhere else. That is where reading carries the load. Import a book you own, in EPUB, PDF, or TXT, into [Lucerna](https://lucernaread.com/landing/blog/learn-korean-by-reading), and save the words you meet there with your own AI key for translation and sentence analysis. Lucerna does not supply books, and it does not supply the key. You bring both. The free account holds 5 books and 200 saved words. Two honest limits belong here. There is no one-click Anki export yet, and no native mobile app. The web version opens in a browser, and desktop versions cover macOS, Windows, and Linux.
+Where a show has no transcript, the loop needs a text from somewhere else. That is where reading carries the load. Import a book you own, in EPUB, PDF, or TXT, into [Lucerna](https://lucernaread.com/landing/blog/learn-korean-by-reading), and save the words you meet there with your own AI key for translation and sentence analysis. Lucerna does not supply books, and it does not supply the key. You bring both. The free account holds 5 books and 200 saved words. One honest limit belongs here. There is no one-click Anki export yet. The web version opens in a browser, desktop versions cover macOS, Windows, and Linux, and on a phone you can get it from the App Store for iPhone and iPad or download the Android APK directly.
 
 ---
 

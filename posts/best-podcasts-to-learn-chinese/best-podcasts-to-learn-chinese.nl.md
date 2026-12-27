@@ -2,6 +2,7 @@
 title: "Beste podcasts om Chinees te leren: 10 shows per niveau"
 excerpt: "Tien Mandarijn-podcasts per HSK-niveau, met een test van tien minuten, een eerlijke noot over gestopte shows en een luister-lees-luisterlus."
 publishedAt: "2026-12-13"
+updatedAt: "2026-12-26"
 draft: false
 cover: cover.jpg
 coverCredit: "Liu Songnian, Listening to the Qin (Zither), 1150–after 1225 · Cleveland Museum of Art"
@@ -131,7 +132,7 @@ Lees dan het transcript. Bewaar de woorden die je miste als karakters met pinyin
 
 Luister dan opnieuw. De plekken die ruis waren, moeten nu woorden zijn. Zijn ze nog steeds ruis, dan zit de aflevering boven je niveau. Zak één niveau en herhaal de test volgende maand.
 
-Waar een show geen transcript heeft, heeft de lus een tekst van ergens anders nodig. Daar draagt lezen de last. Importeer een boek dat je bezit, als EPUB, PDF of TXT, in [Lucerna](https://lucernaread.com/landing/blog/learn-chinese-by-reading), en bewaar de woorden die je daar tegenkomt met je eigen AI-sleutel voor vertaling en zinsanalyse. Lucerna levert geen boeken, en het levert ook de sleutel niet. Beide breng je zelf mee. Het gratis account bevat 5 boeken en 200 bewaarde woorden, en vereenvoudigd en traditioneel Chinees horen bij de 12 talen met diepere ondersteuning onder 71 leesbare talen. Twee eerlijke grenzen horen hierbij. Er is nog geen Anki-export met één klik, en geen native mobiele app. De webversie opent in een browser, en desktopversies dekken macOS, Windows en Linux.
+Waar een show geen transcript heeft, heeft de lus een tekst van ergens anders nodig. Daar draagt lezen de last. Importeer een boek dat je bezit, als EPUB, PDF of TXT, in [Lucerna](https://lucernaread.com/landing/blog/learn-chinese-by-reading), en bewaar de woorden die je daar tegenkomt met je eigen AI-sleutel voor vertaling en zinsanalyse. Lucerna levert geen boeken, en het levert ook de sleutel niet. Beide breng je zelf mee. Het gratis account bevat 5 boeken en 200 bewaarde woorden, en vereenvoudigd en traditioneel Chinees horen bij de 12 talen met diepere ondersteuning onder 71 leesbare talen. Eén eerlijke beperking hoort hierbij. Er is nog geen Anki-export met één klik. De webversie opent in een browser, desktopversies dekken macOS, Windows en Linux, en op de telefoon vind je de app in de App Store voor iPhone en iPad of als Android-APK om direct te downloaden.
 
 ---
 

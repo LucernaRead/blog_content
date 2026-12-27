@@ -2,6 +2,7 @@
 title: "Koreanisch lernen mit Podcasts: 10 Sendungen nach Niveau"
 excerpt: "Zehn koreanische Podcasts nach TOPIK-Niveau, mit einem Zehn-Minuten-Test, einem ehrlichen Blick auf beendete Sendungen und einer Hör-Lese-Hör-Schleife für neue Wörter."
 publishedAt: "2026-12-11"
+updatedAt: "2026-12-26"
 draft: false
 cover: cover.jpg
 coverCredit: "Shin Yun-bok, Throwing Arrows into a Pot under the Trees (Imhatuho)"
@@ -127,7 +128,7 @@ Lesen Sie dann das Transkript. Speichern Sie die verpassten Wörter in ihrer Gru
 
 Hören Sie dann erneut. Die Stellen, die Lärm waren, sollten jetzt Wörter sein. Sind sie noch Lärm, liegt die Folge über Ihrem Niveau. Gehen Sie eine Stufe hinunter und wiederholen Sie den Test nächsten Monat.
 
-Wo eine Sendung kein Transkript hat, braucht die Schleife einen Text von anderswo. Dort trägt das Lesen die Last. Importieren Sie ein eigenes Buch als EPUB, PDF oder TXT in [Lucerna](https://lucernaread.com/landing/blog/learn-korean-by-reading) und speichern Sie die Wörter, die Sie dort treffen, mit Ihrem eigenen AI-Schlüssel für Übersetzung und Satzanalyse. Lucerna liefert keine Bücher und liefert den Schlüssel nicht. Beides bringen Sie mit. Das kostenlose Konto hält 5 Bücher und 200 gespeicherte Wörter. Zwei ehrliche Grenzen gehören hierher. Es gibt noch keinen Anki-Export mit einem Klick und keine native mobile App. Die Webversion öffnet sich im Browser, und Desktopversionen decken macOS, Windows und Linux ab.
+Wo eine Sendung kein Transkript hat, braucht die Schleife einen Text von anderswo. Dort trägt das Lesen die Last. Importieren Sie ein eigenes Buch als EPUB, PDF oder TXT in [Lucerna](https://lucernaread.com/landing/blog/learn-korean-by-reading) und speichern Sie die Wörter, die Sie dort treffen, mit Ihrem eigenen AI-Schlüssel für Übersetzung und Satzanalyse. Lucerna liefert keine Bücher und liefert den Schlüssel nicht. Beides bringen Sie mit. Das kostenlose Konto hält 5 Bücher und 200 gespeicherte Wörter. Eine ehrliche Grenze gehört hierher. Es gibt noch keinen Anki-Export mit einem Klick. Die Webversion öffnet sich im Browser, Desktopversionen decken macOS, Windows und Linux ab, und auf dem Handy gibt es die App im App Store für iPhone und iPad oder als Android-APK zum direkten Download.
 
 ---
 

@@ -2,6 +2,7 @@
 title: "Best Apps to Read Books in a Foreign Language: 7 Readers for Your Own Books"
 excerpt: "Most app lists put their own app first. Seven readers compared on the same scale instead: your own books or their library, help while you read, saved words, and what a year costs."
 publishedAt: "2026-12-01"
+updatedAt: "2026-12-26"
 draft: false
 cover: cover.jpg
 coverCredit: "James Jebusa Shannon, Woman Reading a Book on a Beach, c. 1891–96 · Metropolitan Museum of Art"
@@ -35,7 +36,7 @@ Two habits make the test pay off. Save phrases whole: *give up* is one thing to 
 
 | App | Your own books | Help while reading | Audio | Words saved | Platforms | Price |
 | --- | --- | --- | --- | --- | --- | --- |
-| **Lucerna** | EPUB, PDF, TXT | Tap-to-translate; AI sentence analysis in English, German, French | No built-in audio | Saved with the sentence you found them in; no export yet | Web, macOS, Windows, Linux | Free: 1 book, 5 words without signing up; 5 books, 200 words with a free account |
+| **Lucerna** | EPUB, PDF, TXT, HTML; OCR for scanned PDFs | Tap-to-translate; AI sentence analysis in English, German, French | Page read-aloud (cloud voice with Lucerna Cloud); desktop local voices and audiobooks with word-by-word highlight | Saved with the sentence you found them in; no export yet | Web, macOS, Windows, Linux, iPhone, iPad, Android (APK) | Free: 1 book, 5 words without signing up; 5 books, 200 words with a free account; Lucerna Cloud $3 a month or $30 a year |
 | **LingQ** | EPUB, PDF, web, video | Tap-to-translate; word status colours | TTS and audio | Saved with phrase; spaced repetition built in | Web, iOS, Android | Free: 20 words, 5 imports; Premium $14.99 a month or $119.99 a year |
 | **Readlang** | EPUB, TXT, web | Click-to-translate; AI explanations | TTS | Flashcards; Anki export | Web, browser extension | Free: 10 phrases a day; Premium $6 a month or $48 a year |
 | **Beelinguapp** | No, curated stories only | Side-by-side translation | Narrated audio, karaoke highlight | Glossary and flashcards | iOS, Android | Free with ads; Premium $7.99 a month or $49.90 a year |
@@ -51,7 +52,7 @@ Two habits make the test pay off. Save phrases whole: *give up* is one thing to 
 
 Lucerna is the reader for people who already have books. You bring your own EPUB, PDF or TXT, in any of 71 readable languages, and read it on the web or on the desktop. Translation and sentence analysis run on your own LLM key, from OpenAI, Anthropic, DeepSeek, Kimi, Groq, SiliconFlow or a compatible interface, or on a local model such as Ollama, LM Studio or llama.cpp, offline and free. The free account holds 5 books and 200 words, and syncs across devices.
 
-AI sentence analysis covers English, German and French. In other languages you get dictionary lookup and words saved with their sentence. There is no built-in library and no phone app. **Best for:** readers with their own books who want to use their own AI key.
+AI sentence analysis covers English, German and French. In other languages you get dictionary lookup and words saved with their sentence. There is a built-in Project Gutenberg library, though bringing your own books is still the main line, and on a phone you can get Lucerna from the App Store for iPhone and iPad or download the Android APK directly. **Best for:** readers with their own books who want to use their own AI key.
 
 ### LingQ
 
@@ -115,7 +116,7 @@ The gap between the cheapest and the dearest paid reader here is about $80 a yea
 
 Lucerna does not do everything on this list, and the gaps are specific.
 
-It has no native phone app; on a phone you read in the mobile browser. It has no Anki or CSV export yet, so words you save stay in Lucerna. AI sentence analysis covers English, German and French only; in other languages you get dictionary lookup and saved words with their sentence. It does not colour words by how well you know them across books, and it has no built-in library, because the books are yours to bring.
+On a phone, you can get it from the App Store for iPhone and iPad or download the Android APK directly. It has no Anki or CSV export yet, so words you save stay in Lucerna. AI sentence analysis covers English, German and French only; in other languages you get dictionary lookup and saved words with their sentence. It does not colour words by how well you know them across books, and while it has a built-in Project Gutenberg library, bringing your own books is still the main line.
 
 If any of those is the thing you need most, pick the app that has it. LingQ tracks word status across books. Readlang exports to Anki. Beelinguapp is built for phones.
 
@@ -133,7 +134,7 @@ EPUB manga imports into any reader here that takes EPUB files, but image-heavy p
 
 ### Which app is best if I only read on my phone?
 
-Beelinguapp is built for phones, and LingQ has proper phone apps with offline study on Premium. Lucerna works in a mobile browser but has no native app, and Lute is a self-hosted reader for a computer.
+Beelinguapp is built for phones, and LingQ has proper phone apps with offline study on Premium. Lucerna is on iPhone and iPad via the App Store, with an Android APK for direct download, and Lute is a self-hosted reader for a computer.
 
 ### What if my language is not English, German or French?
 

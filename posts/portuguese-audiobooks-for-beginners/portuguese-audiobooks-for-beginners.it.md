@@ -2,6 +2,7 @@
 title: "Audiolibri in portoghese per principianti: ascoltare e imparare"
 excerpt: "Scegli un audiolibro in portoghese al tuo livello, provalo in dieci minuti e trasforma ciò che ascolti in parole che restano con il ciclo ascolta-leggi-ascolta."
 publishedAt: "2026-11-24"
+updatedAt: "2026-12-26"
 draft: false
 cover: cover.jpg
 coverCredit: "José Ferraz de Almeida Júnior, The Guitar Player (O Violeiro), 1899 · Pinacoteca de São Paulo"
@@ -116,7 +117,7 @@ Salva un sostantivo con il suo genere, come *a casa* e *o livro*. Una parola sen
 
 ==Un verbo, una voce, qualunque sia la forma che incontra il tuo orecchio.==
 
-Tieni la tua lista, un libro alla volta, con la frase da cui viene ogni parola. Dividila in cinque pile man mano che vai avanti: parole che non hai mai visto, parole che hai visto una volta, parole che stai imparando, parole che riconosci e parole che conosci. Le pile sono la misura. Quando la pila del «so» cresce e quella del «mai visto» si restringe da un libro all'altro, stai migliorando. In Lucerna, il quaderno del vocabolario conserva ogni parola con la sua frase, e le tre modalità di ripasso te le chiederanno dopo. Un limite onesto: l'analisi delle frasi con IA di Lucerna oggi copre inglese, tedesco e francese, quindi per il portoghese lavori con ricerche nel dizionario e il quaderno del vocabolario, non con spiegazioni grammaticali dell'IA. Nell'app desktop, la riproduzione degli audiolibri evidenzia ogni parola mentre suona, così puoi seguire il testo mentre ascolti. Non c'è ancora un'app mobile nativa, quindi per ora usa il browser del telefono quando ascolti dal telefono.
+Tieni la tua lista, un libro alla volta, con la frase da cui viene ogni parola. Dividila in cinque pile man mano che vai avanti: parole che non hai mai visto, parole che hai visto una volta, parole che stai imparando, parole che riconosci e parole che conosci. Le pile sono la misura. Quando la pila del «so» cresce e quella del «mai visto» si restringe da un libro all'altro, stai migliorando. In Lucerna, il quaderno del vocabolario conserva ogni parola con la sua frase, e le tre modalità di ripasso te le chiederanno dopo. Un limite onesto: l'analisi delle frasi con IA di Lucerna oggi copre inglese, tedesco e francese, quindi per il portoghese lavori con ricerche nel dizionario e il quaderno del vocabolario, non con spiegazioni grammaticali dell'IA. Nell'app desktop, la riproduzione degli audiolibri evidenzia ogni parola mentre suona, così puoi seguire il testo mentre ascolti. Per ascoltare sul telefono, prendila dall'App Store su iPhone e iPad, oppure scarica direttamente l'APK Android.
 
 ---
 

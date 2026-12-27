@@ -2,6 +2,7 @@
 title: "De beste apps om boeken in een vreemde taal te lezen"
 excerpt: "Zeven leesapps vergeleken aan de hand van één vraag: welke past bij de boeken die je echt leest? Prijzen en limieten gecontroleerd op 1 december 2026."
 publishedAt: "2026-12-01"
+updatedAt: "2026-12-26"
 draft: false
 cover: cover.jpg
 coverCredit: "James Jebusa Shannon, Woman Reading a Book on a Beach, c. 1891–96 · Metropolitan Museum of Art"
@@ -35,7 +36,7 @@ Twee gewoontes maken de test pas echt waardevol. Sla uitdrukkingen als geheel op
 
 | App | Je eigen boeken | Hulp tijdens het lezen | Audio | Opgeslagen woorden | Platformen | Prijs |
 | --- | --- | --- | --- | --- | --- | --- |
-| **Lucerna** | EPUB, PDF, TXT | Tik aan om te vertalen; AI-zinsanalyse in Engels, Duits, Frans | Geen ingebouwde audio | Opgeslagen met de zin waarin ze voorkwamen; nog geen export | Web, macOS, Windows, Linux | Gratis: 1 boek, 5 woorden zonder aanmelding; 5 boeken, 200 woorden met een gratis account |
+| **Lucerna** | EPUB, PDF, TXT, HTML; OCR voor gescande pdf's | Tik aan om te vertalen; AI-zinsanalyse in Engels, Duits, Frans | Pagina laten voorlezen (cloudstem met Lucerna Cloud); op de desktop lokale stemmen en luisterboeken met markering per woord | Opgeslagen met de zin waarin ze voorkwamen; nog geen export | Web, macOS, Windows, Linux, iPhone, iPad, Android (APK) | Gratis: 1 boek, 5 woorden zonder aanmelding; 5 boeken, 200 woorden met een gratis account; Lucerna Cloud $3 per maand of $30 per jaar |
 | **LingQ** | EPUB, PDF, web, video | Tik aan om te vertalen; woordstatus in kleur | TTS en audio | Opgeslagen met de uitdrukking; gespreide herhaling ingebouwd | Web, iOS, Android | Gratis: 20 woorden, 5 imports; Premium $14,99 per maand of $119,99 per jaar |
 | **Readlang** | EPUB, TXT, web | Klik om te vertalen; AI-uitleg | TTS | Flashcards; export naar Anki | Web, browserextensie | Gratis: 10 uitdrukkingen per dag; Premium $6 per maand of $48 per jaar |
 | **Beelinguapp** | Nee, alleen samengestelde verhalen | Tweetalig naast elkaar | Ingesproken audio, karaoke-markering | Woordenlijst en flashcards | iOS, Android | Gratis met advertenties; Premium $7,99 per maand of $49,90 per jaar |
@@ -51,7 +52,7 @@ Twee gewoontes maken de test pas echt waardevol. Sla uitdrukkingen als geheel op
 
 Lucerna is de reader voor mensen die al boeken hebben. Je brengt je eigen EPUB, PDF of TXT mee, in een van de 71 leesbare talen, en leest het op het web of op de desktop. Vertaling en zinsanalyse draaien op je eigen LLM-sleutel, van OpenAI, Anthropic, DeepSeek, Kimi, Groq, SiliconFlow of een compatibele interface, of op een lokaal model zoals Ollama, LM Studio of llama.cpp, offline en gratis. Het gratis account bevat 5 boeken en 200 woorden en synchroniseert tussen apparaten.
 
-De AI-zinsanalyse dekt Engels, Duits en Frans. In andere talen heb je woordenboekzoeken en woorden die met hun zin worden opgeslagen. Er is geen ingebouwde bibliotheek en geen mobiele app. **Het beste voor:** lezers met eigen boeken die hun eigen AI-sleutel willen gebruiken.
+De AI-zinsanalyse dekt Engels, Duits en Frans. In andere talen heb je woordenboekzoeken en woorden die met hun zin worden opgeslagen. Er is een ingebouwde Project Gutenberg-bibliotheek, maar je eigen boeken meebrengen blijft de hoofdlijn, en op de telefoon vind je Lucerna in de App Store voor iPhone en iPad of als Android-APK om direct te downloaden. **Het beste voor:** lezers met eigen boeken die hun eigen AI-sleutel willen gebruiken.
 
 ### LingQ
 
@@ -115,7 +116,7 @@ Tussen de goedkoopste en de duurste betaalde reader hier zit ongeveer $80 per ja
 
 Lucerna kan niet alles op deze lijst, en de hiaten zijn concreet.
 
-Hij heeft geen native mobiele app; op de telefoon lees je in de mobiele browser. Hij heeft nog geen export naar Anki of CSV, dus woorden die je opslaat blijven in Lucerna. De AI-zinsanalyse dekt alleen Engels, Duits en Frans; in andere talen heb je woordenboekzoeken en woorden die met hun zin worden opgeslagen. Hij kleurt woorden niet naar hoe goed je ze kent van boek tot boek, en hij heeft geen ingebouwde bibliotheek, omdat de boeken van jou komen.
+Op de telefoon vind je Lucerna in de App Store voor iPhone en iPad of als Android-APK om direct te downloaden. Hij heeft nog geen export naar Anki of CSV, dus woorden die je opslaat blijven in Lucerna. De AI-zinsanalyse dekt alleen Engels, Duits en Frans; in andere talen heb je woordenboekzoeken en woorden die met hun zin worden opgeslagen. Hij kleurt woorden niet naar hoe goed je ze kent van boek tot boek, en hij heeft wel een ingebouwde Project Gutenberg-bibliotheek, maar je eigen boeken meebrengen blijft de hoofdlijn.
 
 Als een van die punten voor jou het belangrijkst is, neem dan de app die het heeft. LingQ volgt de woordstatus van boek tot boek. Readlang exporteert naar Anki. Beelinguapp is gebouwd voor de telefoon. Een reader die bij je gewoonte past, verslaat een reader met de langste functielijst.
 
@@ -133,7 +134,7 @@ Elke reader hier die EPUB accepteert, importeert ook manga als EPUB, maar op pag
 
 ### Welke app is het beste als ik alleen op de telefoon lees?
 
-Beelinguapp is gebouwd voor de telefoon, en LingQ heeft echte mobiele apps met offline leren bij Premium. Lucerna draait in een mobiele browser maar heeft geen native app, en Lute is een zelf gehoste reader voor de computer.
+Beelinguapp is gebouwd voor de telefoon, en LingQ heeft echte mobiele apps met offline leren bij Premium. Lucerna staat op iPhone en iPad via de App Store, met een Android-APK om direct te downloaden, en Lute is een zelf gehoste reader voor de computer.
 
 ### Wat als mijn taal geen Engels, Duits of Frans is?
 

@@ -2,6 +2,7 @@
 title: "Les meilleurs podcasts pour apprendre l'allemand : 10 émissions par niveau"
 excerpt: "Dix podcasts d'allemand toujours publiés, classés par niveau, avec un test de dix minutes et une boucle écouter-lire-écouter."
 publishedAt: "2026-12-07"
+updatedAt: "2026-12-26"
 draft: false
 cover: cover.jpg
 coverCredit: "Wilhelm Leibl, The Village Politicians, 1877 · Wallraf–Richartz Museum, Cologne"
@@ -152,7 +153,7 @@ Ils ne suivent pas les mots que vous rencontrez. Aucune application de podcast n
 
 Une émission ne vous dit jamais si son prochain épisode est plus difficile que le précédent. Seul le test peut le dire.
 
-Deux limites appartiennent à Lucerna, dites franchement. Il n'y a pas encore d'application mobile native, donc sur un téléphone, on lit dans le navigateur mobile. Et il n'y a pas d'export Anki, donc les mots enregistrés vivent dans le système de révision propre à Lucerna et ne peuvent pas être emportés ailleurs. Importer ses propres fichiers audio de podcast et les aligner automatiquement avec la transcription n'est pas non plus une fonction que Lucerna annonce, alors traitez la transcription comme un texte à lire.
+Une limite appartient à Lucerna, dites franchement. Il n'y a pas d'export Anki, donc les mots enregistrés vivent dans le système de révision propre à Lucerna et ne peuvent pas être emportés ailleurs. Sur un téléphone, téléchargez-la sur l'App Store pour iPhone et iPad, ou téléchargez directement l'APK Android. Importer ses propres fichiers audio de podcast et les aligner automatiquement avec la transcription n'est pas non plus une fonction que Lucerna annonce, alors traitez la transcription comme un texte à lire.
 
 Ne payez pas pour ce qui est gratuit. Les dix émissions de cette liste sont gratuites à écouter, et quatre d'entre elles publient aussi des transcriptions gratuites. Avant de payer pour un cours de podcast ou un abonnement aux transcriptions, essayez les émissions gratuites ci-dessus pendant un mois et voyez ce que dit le test de dix minutes.
 

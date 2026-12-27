@@ -2,6 +2,7 @@
 title: "Les 10 meilleurs podcasts pour apprendre le français, par niveau"
 excerpt: "Dix podcasts de français qui paraissent encore, classés par niveau, avec un test de dix minutes et une boucle écouter-lire-écouter qui transforme un épisode en mots retenus."
 publishedAt: "2026-12-06"
+updatedAt: "2026-12-26"
 draft: false
 cover: cover.jpg
 coverCredit: "Pierre-Auguste Renoir, Dance at Le Moulin de la Galette, 1876 · Musée d'Orsay"
@@ -152,7 +153,7 @@ Ils ne suivent pas les mots que vous rencontrez. Aucune application de podcast n
 
 Une émission ne vous dira jamais si son prochain épisode est plus difficile que le précédent. Seul le test peut vous le dire.
 
-Deux limites appartiennent à Lucerna, soyons honnêtes. Il n'y a pas encore d'application mobile native, donc sur un téléphone vous lisez pour l'instant dans le navigateur mobile. Et il n'y a pas d'export Anki, donc les mots enregistrés restent dans le système de révision propre à Lucerna et ne peuvent pas être emportés ailleurs. Importer vos propres fichiers audio de podcast et les aligner automatiquement sur la transcription n'est pas non plus une fonction annoncée par Lucerna : traitez donc la transcription comme un texte à lire.
+Une limite appartient à Lucerna, soyons honnêtes. Il n'y a pas d'export Anki, donc les mots enregistrés restent dans le système de révision propre à Lucerna et ne peuvent pas être emportés ailleurs. Sur un téléphone, téléchargez-la sur l'App Store pour iPhone et iPad, ou téléchargez directement l'APK Android. Importer vos propres fichiers audio de podcast et les aligner automatiquement sur la transcription n'est pas non plus une fonction annoncée par Lucerna : traitez donc la transcription comme un texte à lire.
 
 Ne payez pas ce qui est gratuit. Les dix émissions de cette liste sont gratuites à écouter, et quatre d'entre elles publient aussi des transcriptions gratuites. Essayez les émissions gratuites ci-dessus pendant un mois et voyez ce que dit le test de dix minutes avant de payer pour un cours de podcast ou un abonnement aux transcriptions.
 

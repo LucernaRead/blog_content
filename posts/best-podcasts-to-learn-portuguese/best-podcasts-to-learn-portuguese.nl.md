@@ -2,6 +2,7 @@
 title: "Portugees leren met podcasts: 10 shows per niveau"
 excerpt: "Tien Portugese podcasts die nog verschijnen, per niveau, met een test van tien minuten en een luister-lees-luisterlus die van één aflevering woorden maakt die blijven hangen."
 publishedAt: "2026-12-09"
+updatedAt: "2026-12-26"
 draft: false
 cover: cover.jpg
 coverCredit: "Columbano Bordalo Pinheiro, O Grupo do Leão, 1885"
@@ -152,7 +153,7 @@ Alleen luisteren leert je niet spreken. *Não vejo a hora de te ver* begrijpen i
 
 Een podcast vertelt je nooit dat hij te moeilijk voor je is. De test van tien minuten is je moeilijkheidssignaal. Gebruik hem.
 
-En twee eerlijke grenzen van het instrument in dit artikel. Lucerna heeft nog geen native mobiele app en geen Anki-export. Als je je bewaarde woorden in Anki wilt, exporteer je ze voorlopig met de hand. Hij markeert ook geen bekende woorden voor je als je de pagina omslaat; die stap is nog handmatig. En betaal niet voor wat gratis is. Alle tien shows hierboven kosten niets om te beluisteren. Het geld zit in de transcripties: Practice Portuguese, Carioca Connection, Speaking Brazilian en Slow Portuguese houden hun volledige transcripties of notities achter een lidmaatschap, terwijl Leo, Portuguese Lab en Portuguesepedia ze gratis geven.
+En één eerlijke grens van het instrument in dit artikel. Lucerna heeft geen Anki-export. Als je je bewaarde woorden in Anki wilt, exporteer je ze voorlopig met de hand. Op een telefoon vind je de app in de App Store voor iPhone en iPad, of download je de Android-APK direct. Hij markeert ook geen bekende woorden voor je als je de pagina omslaat; die stap is nog handmatig. En betaal niet voor wat gratis is. Alle tien shows hierboven kosten niets om te beluisteren. Het geld zit in de transcripties: Practice Portuguese, Carioca Connection, Speaking Brazilian en Slow Portuguese houden hun volledige transcripties of notities achter een lidmaatschap, terwijl Leo, Portuguese Lab en Portuguesepedia ze gratis geven.
 
 Als je de leeskant van dezelfde gewoonte wilt zien, begin dan met [de beste Portugese luisterboeken voor beginners](https://lucernaread.com/landing/blog/portuguese-audiobooks-for-beginners) en [Portugees leren door te lezen](https://lucernaread.com/landing/blog/learn-portuguese-by-reading). Voor de boeken achter de podcasts, zie [Portugese boeken voor beginners](https://lucernaread.com/landing/blog/portuguese-books-for-beginners) en [korte verhalen in het Portugees voor beginners](https://lucernaread.com/landing/blog/short-stories-in-portuguese-for-beginners). De luistermethode in dit artikel volgt [een taal leren door te luisteren](https://lucernaread.com/landing/blog/learn-a-language-by-listening).
 

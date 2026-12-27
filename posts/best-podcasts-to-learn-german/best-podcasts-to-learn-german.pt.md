@@ -2,6 +2,7 @@
 title: "Os melhores podcasts para aprender alemão: 10 programas por nível"
 excerpt: "Dez podcasts de alemão que continuam a ser publicados, ordenados por nível, com um teste de dez minutos e um ciclo ouvir-ler-ouvir."
 publishedAt: "2026-12-07"
+updatedAt: "2026-12-26"
 draft: false
 cover: cover.jpg
 coverCredit: "Wilhelm Leibl, The Village Politicians, 1877 · Wallraf–Richartz Museum, Cologne"
@@ -152,7 +153,7 @@ Ouvir sozinho não te ensinará a falar. Combina qualquer programa desta lista c
 
 Um programa nunca te diz se o próximo episódio é mais difícil do que o anterior. Só o teste pode dizê-lo.
 
-Dois limites pertencem ao Lucerna, ditos com franqueza. Ainda não há aplicação móvel nativa, por isso no telefone lê-se por enquanto no navegador móvel. E não há exportação para o Anki, por isso as palavras guardadas vivem no próprio sistema de revisão do Lucerna e não podem ser levadas para outro lado. Importar os teus próprios áudios de podcast e alinhá-los automaticamente com a transcrição também não é uma função que o Lucerna anuncie, por isso trata a transcrição como um texto para ler.
+Um limite pertence ao Lucerna, ditos com franqueza. Não há exportação para o Anki, por isso as palavras guardadas vivem no próprio sistema de revisão do Lucerna e não podem ser levadas para outro lado. No telefone, obtém-na na App Store para iPhone e iPad, ou descarrega diretamente o APK do Android. Importar os teus próprios áudios de podcast e alinhá-los automaticamente com a transcrição também não é uma função que o Lucerna anuncie, por isso trata a transcrição como um texto para ler.
 
 Não pagues pelo que é gratuito. Os dez programas desta lista são gratuitos de ouvir, e quatro deles publicam também transcrições gratuitas. Antes de pagar por um curso de podcast ou uma subscrição de transcrições, experimenta os programas gratuitos acima durante um mês e vê o que diz o teste de dez minutos.
 

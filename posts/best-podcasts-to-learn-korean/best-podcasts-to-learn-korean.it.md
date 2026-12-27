@@ -2,6 +2,7 @@
 title: "Podcast per imparare il coreano: 10 programmi per livello"
 excerpt: "Dieci podcast in coreano divisi per livello TOPIK, un test di dieci minuti per capire da dove partire e un metodo ascolta-leggi-ascolta per fissare le parole."
 publishedAt: "2026-12-11"
+updatedAt: "2026-12-26"
 draft: false
 cover: cover.jpg
 coverCredit: "Shin Yun-bok, Throwing Arrows into a Pot under the Trees (Imhatuho)"
@@ -127,7 +128,7 @@ Poi leggete la trascrizione. Salvate le parole che avete perso nella loro forma 
 
 Poi ascoltate di nuovo. I punti che erano rumore ora dovrebbero essere parole. Se sono ancora rumore, la puntata è sopra il vostro livello. Scendete di un livello e ripetete il test il mese prossimo.
 
-Quando un programma non ha trascrizione, il ciclo ha bisogno di un testo da un'altra parte. È qui che la lettura porta il carico. Importate un libro vostro, in EPUB, PDF o TXT, in [Lucerna](https://lucernaread.com/landing/blog/learn-korean-by-reading) e salvate le parole che incontrate lì, con la vostra chiave AI per traduzione e analisi delle frasi. Lucerna non fornisce libri e non fornisce la chiave. Portate voi entrambe le cose. L'account gratuito contiene 5 libri e 200 parole salvate. Qui stanno due limiti onesti. Non c'è ancora un'esportazione in Anki con un clic e non c'è un'app mobile nativa. La versione web si apre in un browser e le versioni desktop coprono macOS, Windows e Linux.
+Quando un programma non ha trascrizione, il ciclo ha bisogno di un testo da un'altra parte. È qui che la lettura porta il carico. Importate un libro vostro, in EPUB, PDF o TXT, in [Lucerna](https://lucernaread.com/landing/blog/learn-korean-by-reading) e salvate le parole che incontrate lì, con la vostra chiave AI per traduzione e analisi delle frasi. Lucerna non fornisce libri e non fornisce la chiave. Portate voi entrambe le cose. L'account gratuito contiene 5 libri e 200 parole salvate. Qui sta un limite onesto. Non c'è ancora un'esportazione in Anki con un clic. La versione web si apre in un browser, le versioni desktop coprono macOS, Windows e Linux, e sul telefono puoi prenderla dall'App Store per iPhone e iPad o scaricare direttamente l'APK per Android.
 
 ---
 

@@ -2,6 +2,7 @@
 title: "Audiolibros en portugués para principiantes: cómo escuchar y aprender"
 excerpt: "Elige un audiolibro en portugués de tu nivel, pruébalo en diez minutos y convierte lo que oyes en palabras que se quedan con el ciclo escuchar-leer-escuchar."
 publishedAt: "2026-11-24"
+updatedAt: "2026-12-26"
 draft: false
 cover: cover.jpg
 coverCredit: "José Ferraz de Almeida Júnior, The Guitar Player (O Violeiro), 1899 · Pinacoteca de São Paulo"
@@ -116,7 +117,7 @@ Guarda un sustantivo con su género, como *a casa* y *o livro*. Una palabra sin 
 
 ==Un verbo, una entrada, sea cual sea la forma que encuentre tu oído.==
 
-Lleva tu propia lista, un libro a la vez, con la frase de donde salió cada palabra. Sepárala en cinco montones mientras avanzas: palabras que nunca has visto, palabras que has visto una vez, palabras que estás aprendiendo, palabras que reconoces y palabras que sabes. Los montones son la medida. Cuando el montón de «sé» crece y el de «nunca visto» se encoge de un libro a otro, estás mejorando. En Lucerna, el cuaderno de vocabulario guarda cada palabra con su frase, y los tres modos de repaso te las preguntarán después. Un límite honesto: el análisis de frases con IA de Lucerna hoy cubre inglés, alemán y francés, así que para el portugués trabajas con consultas al diccionario y el cuaderno de vocabulario, no con explicaciones de gramática por IA. En la aplicación de escritorio, la reproducción de audiolibros resalta cada palabra mientras suena, así que puedes seguir el texto mientras escuchas. Todavía no hay aplicación móvil nativa, así que por ahora usa el navegador del móvil cuando escuches en el teléfono.
+Lleva tu propia lista, un libro a la vez, con la frase de donde salió cada palabra. Sepárala en cinco montones mientras avanzas: palabras que nunca has visto, palabras que has visto una vez, palabras que estás aprendiendo, palabras que reconoces y palabras que sabes. Los montones son la medida. Cuando el montón de «sé» crece y el de «nunca visto» se encoge de un libro a otro, estás mejorando. En Lucerna, el cuaderno de vocabulario guarda cada palabra con su frase, y los tres modos de repaso te las preguntarán después. Un límite honesto: el análisis de frases con IA de Lucerna hoy cubre inglés, alemán y francés, así que para el portugués trabajas con consultas al diccionario y el cuaderno de vocabulario, no con explicaciones de gramática por IA. En la aplicación de escritorio, la reproducción de audiolibros resalta cada palabra mientras suena, así que puedes seguir el texto mientras escuchas. Para escuchar en el teléfono, consíguela en la App Store en iPhone y iPad, o descarga directamente el APK de Android.
 
 ---
 

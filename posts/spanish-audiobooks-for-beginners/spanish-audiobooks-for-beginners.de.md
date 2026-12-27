@@ -2,6 +2,7 @@
 title: "Spanische Hörbücher für Anfänger: hören, lesen, behalten"
 excerpt: "Wähle ein spanisches Hörbuch auf deinem Niveau, teste es in zehn Minuten und verwandle Gehörtes mit einer Hör-Lese-Hör-Runde in Wörter, die bleiben."
 publishedAt: "2026-11-21"
+updatedAt: "2026-12-26"
 draft: false
 cover: cover.jpg
 coverCredit: "Ferdinand Keller, Scheherazade und Sultan Schariar, 1880"
@@ -98,7 +99,7 @@ Ein Wort zu hören ist nicht dasselbe, wie es zu behalten. Spanische Verben änd
 
 Merk dir feste Wendungen als ganze Einheiten, nicht als einzelne Wörter. *Darse cuenta de* heißt, etwas bemerken. *Echar de menos* heißt, jemanden vermissen. Wenn du *cuenta* und *menos* einzeln merkst, lernst du zwei Wörter und verpasst die Wendung ganz.
 
-Führ deine eigene Liste, ein Buch, eine Seite, jedes Wort mit dem Satz, aus dem es stammt. In Lucerna speichert das Vokabelheft jedes Wort mit seinem Satz, und die drei Wiederholungsmodi fragen es später wieder ab. In der Desktop-App hebt die Hörbuchwiedergabe jedes Wort hervor, während es klingt, sodass du dem Text beim Hören folgen kannst. Eine native mobile App gibt es noch nicht, also lies auf dem Handy vorerst im Browser.
+Führ deine eigene Liste, ein Buch, eine Seite, jedes Wort mit dem Satz, aus dem es stammt. In Lucerna speichert das Vokabelheft jedes Wort mit seinem Satz, und die drei Wiederholungsmodi fragen es später wieder ab. In der Desktop-App hebt die Hörbuchwiedergabe jedes Wort hervor, während es klingt, sodass du dem Text beim Hören folgen kannst. Wenn du auf dem Handy hörst, lade sie auf iPhone und iPad aus dem App Store oder lade die Android APK direkt herunter.
 
 ---
 

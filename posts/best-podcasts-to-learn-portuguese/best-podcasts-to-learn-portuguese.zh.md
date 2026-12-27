@@ -2,6 +2,7 @@
 title: "学葡语的10个播客：按水平选"
 excerpt: "十档仍在更新的葡语播客，按水平分级，附十分钟测水平法与听读听循环，把一集变成记得住的词。"
 publishedAt: "2026-12-09"
+updatedAt: "2026-12-26"
 draft: false
 cover: cover.jpg
 coverCredit: "Columbano Bordalo Pinheiro, O Grupo do Leão, 1885"
@@ -152,7 +153,7 @@ category: "lists"
 
 播客从不告诉你它对你太难。十分钟测试就是你的难度信号。用它。
 
-还有这篇文章里工具的两个实在限制。Lucerna 还没有原生手机应用，也没有 Anki 导出。想把存下的词放进 Anki，现在要手动导出。它也不会在你翻页时替你标已知词，这一步还是手动的。不要为免费的东西付钱。上面十档听着都不要钱。钱在文本上：Practice Portuguese、Carioca Connection、Speaking Brazilian 和 Slow Portuguese 把完整文本或笔记放在会员墙后，Leo、Portuguese Lab 和 Portuguesepedia 免费给。
+还有这篇文章里工具的一个实在限制。Lucerna 没有 Anki 导出。想把存下的词放进 Anki，现在要手动导出。手机上用，iPhone 和 iPad 从 App Store 下载，Android 直接下载 APK。它也不会在你翻页时替你标已知词，这一步还是手动的。不要为免费的东西付钱。上面十档听着都不要钱。钱在文本上：Practice Portuguese、Carioca Connection、Speaking Brazilian 和 Slow Portuguese 把完整文本或笔记放在会员墙后，Leo、Portuguese Lab 和 Portuguesepedia 免费给。
 
 想看同一习惯的阅读一边，先看 [葡萄牙语初级有声书](https://lucernaread.com/landing/blog/portuguese-audiobooks-for-beginners) 和 [靠阅读学葡语](https://lucernaread.com/landing/blog/learn-portuguese-by-reading)。播客背后的书，见 [葡语初级书单](https://lucernaread.com/landing/blog/portuguese-books-for-beginners) 和 [葡语初级短篇故事](https://lucernaread.com/landing/blog/short-stories-in-portuguese-for-beginners)。这篇文章的听力方法，沿用 [靠听学语言](https://lucernaread.com/landing/blog/learn-a-language-by-listening)。
 

@@ -2,6 +2,7 @@
 title: "Les meilleures applis pour lire dans une langue étrangère"
 excerpt: "Sept applis de lecture comparées à une seule question : laquelle convient aux livres que vous lisez vraiment ? Prix et limites vérifiés le 1er décembre 2026."
 publishedAt: "2026-12-01"
+updatedAt: "2026-12-26"
 draft: false
 cover: cover.jpg
 coverCredit: "James Jebusa Shannon, Woman Reading a Book on a Beach, c. 1891–96 · Metropolitan Museum of Art"
@@ -35,7 +36,7 @@ Deux habitudes rendent le test vraiment utile. Enregistrez les expressions enti�
 
 | Appli | Vos propres livres | Aide pendant la lecture | Audio | Mots enregistrés | Plateformes | Prix |
 | --- | --- | --- | --- | --- | --- | --- |
-| **Lucerna** | EPUB, PDF, TXT | Toucher pour traduire ; analyse de phrase par IA en anglais, allemand, français | Pas d'audio intégré | Enregistrés avec la phrase où ils apparaissent ; pas encore d'export | Web, macOS, Windows, Linux | Gratuit : 1 livre, 5 mots sans inscription ; 5 livres, 200 mots avec un compte gratuit |
+| **Lucerna** | EPUB, PDF, TXT, HTML ; OCR pour les PDF scannés | Toucher pour traduire ; analyse de phrase par IA en anglais, allemand, français | Lecture de la page à voix haute (voix cloud avec Lucerna Cloud) ; sur ordinateur, voix locales et livres audio avec surlignage mot à mot | Enregistrés avec la phrase où ils apparaissent ; pas encore d'export | Web, macOS, Windows, Linux, iPhone, iPad, Android (APK) | Gratuit : 1 livre, 5 mots sans inscription ; 5 livres, 200 mots avec un compte gratuit ; Lucerna Cloud $3 par mois ou $30 par an |
 | **LingQ** | EPUB, PDF, web, vidéo | Toucher pour traduire ; statut des mots en couleur | TTS et audio | Enregistrés avec l'expression ; répétition espacée intégrée | Web, iOS, Android | Gratuit : 20 mots, 5 importations ; Premium 14,99 $ par mois ou 119,99 $ par an |
 | **Readlang** | EPUB, TXT, web | Cliquer pour traduire ; explications par IA | TTS | Cartes mémoire ; export Anki | Web, extension de navigateur | Gratuit : 10 expressions par jour ; Premium 6 $ par mois ou 48 $ par an |
 | **Beelinguapp** | Non, histoires choisies seulement | Traduction en vis-à-vis | Audio narré, surlignage karaoké | Glossaire et cartes mémoire | iOS, Android | Gratuit avec publicité ; Premium 7,99 $ par mois ou 49,90 $ par an |
@@ -51,7 +52,7 @@ Deux habitudes rendent le test vraiment utile. Enregistrez les expressions enti�
 
 Lucerna est le lecteur pour les gens qui ont déjà des livres. Vous apportez votre propre EPUB, PDF ou TXT, dans l'une des 71 langues lisibles, et vous le lisez sur le web ou sur ordinateur. La traduction et l'analyse de phrase passent par votre propre clé LLM, d'OpenAI, Anthropic, DeepSeek, Kimi, Groq, SiliconFlow ou une interface compatible, ou par un modèle local comme Ollama, LM Studio ou llama.cpp, hors ligne et gratuitement. Le compte gratuit contient 5 livres et 200 mots, et se synchronise entre appareils.
 
-L'analyse de phrase par IA couvre l'anglais, l'allemand et le français. Dans les autres langues, vous avez la recherche dans le dictionnaire et des mots enregistrés avec leur phrase. Il n'y a pas de bibliothèque intégrée ni d'appli mobile. **Idéal pour :** les lecteurs qui ont leurs propres livres et veulent utiliser leur propre clé IA.
+L'analyse de phrase par IA couvre l'anglais, l'allemand et le français. Dans les autres langues, vous avez la recherche dans le dictionnaire et des mots enregistrés avec leur phrase. Il y a une bibliothèque Project Gutenberg intégrée, mais apporter vos propres livres reste la voie principale, et sur téléphone, Lucerna est disponible sur l'App Store pour iPhone et iPad ou en téléchargement direct au format APK pour Android. **Idéal pour :** les lecteurs qui ont leurs propres livres et veulent utiliser leur propre clé IA.
 
 ### LingQ
 
@@ -115,7 +116,7 @@ Entre le lecteur payant le moins cher et le plus cher ici, l'écart est d'enviro
 
 Lucerna ne fait pas tout ce qui figure sur cette liste, et les lacunes sont précises.
 
-Elle n'a pas d'appli mobile native ; sur téléphone, vous lisez dans le navigateur mobile. Elle n'a pas encore d'export Anki ou CSV, donc les mots que vous enregistrez restent dans Lucerna. L'analyse de phrase par IA ne couvre que l'anglais, l'allemand et le français ; dans les autres langues, vous avez la recherche dans le dictionnaire et des mots enregistrés avec leur phrase. Elle ne colore pas les mots selon ce que vous en savez d'un livre à l'autre, et elle n'a pas de bibliothèque intégrée, parce que les livres, c'est vous qui les apportez.
+Sur téléphone, Lucerna est disponible sur l'App Store pour iPhone et iPad ou en téléchargement direct au format APK pour Android. Elle n'a pas encore d'export Anki ou CSV, donc les mots que vous enregistrez restent dans Lucerna. L'analyse de phrase par IA ne couvre que l'anglais, l'allemand et le français ; dans les autres langues, vous avez la recherche dans le dictionnaire et des mots enregistrés avec leur phrase. Elle ne colore pas les mots selon ce que vous en savez d'un livre à l'autre, et elle a bien une bibliothèque Project Gutenberg intégrée, mais apporter vos propres livres reste la voie principale.
 
 Si l'un de ces points est ce dont vous avez le plus besoin, prenez l'appli qui l'a. LingQ suit le statut des mots d'un livre à l'autre. Readlang exporte vers Anki. Beelinguapp est conçue pour le téléphone. Un lecteur qui convient à votre habitude vaut mieux qu'un lecteur avec la plus longue liste de fonctions.
 
@@ -133,7 +134,7 @@ Tout lecteur ici qui accepte l'EPUB importe aussi des mangas en EPUB, mais les p
 
 ### Quelle appli est la meilleure si je ne lis que sur téléphone ?
 
-Beelinguapp est conçue pour le téléphone, et LingQ a de vraies applis mobiles avec étude hors ligne en Premium. Lucerna fonctionne dans un navigateur mobile mais n'a pas d'appli native, et Lute est un lecteur auto-hébergé pour ordinateur.
+Beelinguapp est conçue pour le téléphone, et LingQ a de vraies applis mobiles avec étude hors ligne en Premium. Lucerna est disponible sur iPhone et iPad via l'App Store, avec un APK Android en téléchargement direct, et Lute est un lecteur auto-hébergé pour ordinateur.
 
 ### Et si ma langue n'est ni l'anglais, ni l'allemand, ni le français ?
 

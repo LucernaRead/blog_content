@@ -2,6 +2,7 @@
 title: "ロシア語ポッドキャスト10選、レベル別ガイド"
 excerpt: "CEFRレベル別にロシア語ポッドキャスト10番組を紹介。10分テスト、終了した番組の正直な注記、聞く・読む・聞く循環まで。"
 publishedAt: "2026-12-12"
+updatedAt: "2026-12-26"
 draft: false
 cover: cover.jpg
 coverCredit: "Wassily Kandinsky, Impression III (Concert), 1911 · Städtische Galerie im Lenbachhaus"
@@ -125,7 +126,7 @@ category: "lists"
 
 そしてもう一度聞きます。雑音だった場所が単語になっているはずです。まだ雑音なら、その回は自分のレベルより上です。1段下げて、来月またテストしてください。
 
-文字起こしがない番組では、循環に必要なテキストを別のところから持ってくる必要があります。そこで読書が荷を担います。自分が持っている本をEPUB、PDF、TXTで[Lucerna](https://lucernaread.com/landing/blog/learn-russian-by-reading)に取り込み、そこで出会った単語を、自分のAIキーで翻訳と文の分析をしながら保存してください。Lucernaは本もキーも提供しません。どちらも自分で用意します。無料アカウントでは5冊と生詞200語まで保存でき、ロシア語は読める71言語のうち、機能がより充実した12言語の1つです。正直な制限が2つあります。Ankiへのワンクリック書き出しはまだなく、ネイティブのモバイルアプリもありません。ウェブ版はブラウザで開け、デスクトップ版はmacOS、Windows、Linuxに対応しています。
+文字起こしがない番組では、循環に必要なテキストを別のところから持ってくる必要があります。そこで読書が荷を担います。自分が持っている本をEPUB、PDF、TXTで[Lucerna](https://lucernaread.com/landing/blog/learn-russian-by-reading)に取り込み、そこで出会った単語を、自分のAIキーで翻訳と文の分析をしながら保存してください。Lucernaは本もキーも提供しません。どちらも自分で用意します。無料アカウントでは5冊と生詞200語まで保存でき、ロシア語は読める71言語のうち、機能がより充実した12言語の1つです。正直な限界を一つ書いておく。Ankiへのワンクリック書き出しはまだない。ウェブ版はブラウザで開き、デスクトップ版はmacOS、Windows、Linuxに対応し、スマホではApp StoreからiPhoneとiPad向けのアプリを入手するか、Android APKを直接ダウンロードできる。
 
 ---
 

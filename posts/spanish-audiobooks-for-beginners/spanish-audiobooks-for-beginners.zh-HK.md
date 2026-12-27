@@ -2,6 +2,7 @@
 title: "西班牙文有聲書入門：先聽，再讀，留住生詞"
 excerpt: "按級別揀一本西班牙文有聲書，十分鐘試聽定級，再用聽-讀-聽三遍法把聽到嘅詞留低。"
 publishedAt: "2026-11-21"
+updatedAt: "2026-12-26"
 draft: false
 cover: cover.jpg
 coverCredit: "Ferdinand Keller, Scheherazade und Sultan Schariar, 1880"
@@ -98,7 +99,7 @@ category: "lists"
 
 固定搭配要成條存，唔好拆成單個詞。*Darse cuenta de* 係意識到。*Echar de menos* 係掛住某人。淨係存 *cuenta* 同 *menos*，你學識兩個詞，卻錯過成個搭配。
 
-自己留一張表，一本書一張，詞後面跟佢出自嗰句話。Lucerna 嘅生詞本就係咁存嘅：詞帶住原句，三種複習模式之後再考你。桌面版播有聲書嗰陣會逐詞高亮，邊聽邊跟文本好方便。暫時仲未有原生手機應用，手機上面先用瀏覽器讀。
+自己留一張表，一本書一張，詞後面跟佢出自嗰句話。Lucerna 嘅生詞本就係咁存嘅：詞帶住原句，三種複習模式之後再考你。桌面版播有聲書嗰陣會逐詞高亮，邊聽邊跟文本好方便。喺手機上面聽，iPhone 同 iPad 去 App Store 下載，或者直接下載 Android APK。
 
 ---
 

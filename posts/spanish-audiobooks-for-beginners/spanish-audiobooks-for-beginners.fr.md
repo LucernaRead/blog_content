@@ -2,6 +2,7 @@
 title: "Livres audio espagnols pour débutants : écouter, lire, retenir"
 excerpt: "Choisis un livre audio espagnol à ton niveau, teste-le en dix minutes, puis transforme ce que tu entends en mots retenus grâce à une boucle écoute-lecture-écoute."
 publishedAt: "2026-11-21"
+updatedAt: "2026-12-26"
 draft: false
 cover: cover.jpg
 coverCredit: "Ferdinand Keller, Scheherazade und Sultan Schariar, 1880"
@@ -98,7 +99,7 @@ Entendre un mot n'est pas la même chose que le garder. Les verbes espagnols cha
 
 Retiens les expressions figées comme des blocs entiers, pas comme des mots séparés. *Darse cuenta de* veut dire se rendre compte. *Echar de menos* veut dire regretter quelqu'un. Si tu retiens *cuenta* et *menos* séparément, tu apprends deux mots et tu rates l'expression entière.
 
-Garde ta propre liste, un livre à la fois, chaque mot avec la phrase d'où il vient. Dans Lucerna, le carnet de vocabulaire garde chaque mot avec sa phrase, et les trois modes de révision te le redemandent plus tard. Sur l'application de bureau, la lecture d'un livre audio surligne chaque mot au moment où il sonne, donc tu peux suivre le texte en écoutant. Il n'y a pas encore d'application mobile native, alors utilise le navigateur du téléphone pour l'instant.
+Garde ta propre liste, un livre à la fois, chaque mot avec la phrase d'où il vient. Dans Lucerna, le carnet de vocabulaire garde chaque mot avec sa phrase, et les trois modes de révision te le redemandent plus tard. Sur l'application de bureau, la lecture d'un livre audio surligne chaque mot au moment où il sonne, donc tu peux suivre le texte en écoutant. Quand tu écoutes sur ton téléphone, télécharge-la depuis l'App Store sur iPhone et iPad, ou télécharge directement l'Android APK.
 
 ---
 

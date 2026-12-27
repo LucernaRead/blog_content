@@ -2,6 +2,7 @@
 title: "Best Podcasts to Learn Portuguese: 10 Shows by Level"
 excerpt: "Ten Portuguese podcasts that still publish, sorted by level, with a ten-minute test for your level and a listen-read-listen loop that turns one episode into words that stick."
 publishedAt: "2026-12-09"
+updatedAt: "2026-12-26"
 draft: false
 cover: cover.jpg
 coverCredit: "Columbano Bordalo Pinheiro, O Grupo do Leão, 1885"
@@ -152,7 +153,7 @@ Listening alone will not teach you to speak. Understanding *não vejo a hora de 
 
 A podcast never tells you it is too hard for you. The ten-minute test is your difficulty signal. Use it.
 
-And two honest limits of the tool in this article. Lucerna has no native mobile app yet, and it has no Anki export. If you want your saved words in Anki, you will export them by hand for now. It will not mark words known for you as you turn the page either; that step is still manual. And do not pay for what is free. All ten shows above cost nothing to listen to. The money sits in the transcripts: Practice Portuguese, Carioca Connection, Speaking Brazilian and Slow Portuguese keep their full transcripts or notes behind a membership, while Leo, Portuguese Lab and Portuguesepedia give them free.
+And one honest limit of the tool in this article. Lucerna has no Anki export. If you want your saved words in Anki, you will export them by hand for now. On a phone, get it from the App Store on iPhone and iPad, or download the Android APK directly. It will not mark words known for you as you turn the page either; that step is still manual. And do not pay for what is free. All ten shows above cost nothing to listen to. The money sits in the transcripts: Practice Portuguese, Carioca Connection, Speaking Brazilian and Slow Portuguese keep their full transcripts or notes behind a membership, while Leo, Portuguese Lab and Portuguesepedia give them free.
 
 If you want the reading side of the same habit, start with [best Portuguese audiobooks for beginners](https://lucernaread.com/landing/blog/portuguese-audiobooks-for-beginners) and [learn Portuguese by reading](https://lucernaread.com/landing/blog/learn-portuguese-by-reading). For the books behind the podcasts, see [Portuguese books for beginners](https://lucernaread.com/landing/blog/portuguese-books-for-beginners) and [short stories in Portuguese for beginners](https://lucernaread.com/landing/blog/short-stories-in-portuguese-for-beginners). The listening method in this article follows [learn a language by listening](https://lucernaread.com/landing/blog/learn-a-language-by-listening).
 

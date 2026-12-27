@@ -2,6 +2,7 @@
 title: "Apprendre le coréen par la lecture: quatre pièges, un test, une routine"
 excerpt: "Une méthode de lecture adaptée au coréen lui-même : quatre pièges de la page, un test de dix minutes et une routine qui associe lecture et écoute."
 publishedAt: "2026-11-20"
+updatedAt: "2026-12-26"
 draft: false
 cover: cover.jpg
 coverCredit: "Yi Taek-gyun, Books and Scholars' Accoutrements, late 1800s · Cleveland Museum of Art"
@@ -113,7 +114,7 @@ On tient son propre dictionnaire. Une fiche par famille de mots, avec sa propre 
 
 On lit un peu, la plupart des jours. Les particules et les terminaisons verbales coréennes deviennent familières par répétition à courts intervalles, et quinze pages un soir valent mieux qu'un marathon du dimanche qui rend trop fatigué pour ouvrir le livre le lundi. Quinze à vingt minutes par jour suffisent. Terminer compte. Un lecteur gradué terminé donne l'arc complet d'une histoire coréenne en une fois, fins comprises, et les fins sont l'endroit où les formes verbales et les niveaux de politesse cessent d'être un tableau et deviennent une habitude.
 
-Il n'y a pas encore d'application mobile native, donc on lit dans le navigateur mobile pendant les minutes libres. Un chapitre dans le train vaut autant qu'un chapitre à son bureau. Quand un livre terminé s'est senti confortable, on teste le niveau suivant avant d'acheter. Il suffit de monter l'échelle marche par marche.
+Sur téléphone, on la télécharge depuis l'App Store sur iPhone et iPad, ou on télécharge directement l'Android APK, et on lit pendant les minutes libres. Un chapitre dans le train vaut autant qu'un chapitre à son bureau. Quand un livre terminé s'est senti confortable, on teste le niveau suivant avant d'acheter. Il suffit de monter l'échelle marche par marche.
 
 On n'achète pas trois livres d'un coup. On en achète un, on le teste, on le termine, et le test choisit le suivant. Une étagère de livres coréens non lus n'enseigne rien ; un livre terminé enseigne la forme du suivant.
 

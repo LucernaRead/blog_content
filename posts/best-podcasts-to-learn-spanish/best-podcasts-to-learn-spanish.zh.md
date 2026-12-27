@@ -2,6 +2,7 @@
 title: "学西班牙语最好的播客：按级别选 10 档"
 excerpt: "10 档仍在更新的西班牙语播客，按级别排好；再加一个十分钟测试，判断一集是否合你的级别，以及听读听循环，把听到的变成留下的词。"
 publishedAt: "2026-12-05"
+updatedAt: "2026-12-26"
 draft: false
 cover: cover.jpg
 coverCredit: "Joaquín Sorolla, Sewing the Sail, 1896 · Galleria Internazionale d'Arte Moderna, Venice"
@@ -134,7 +135,7 @@ category: "lists"
 
 播客也不给自己分级。一档节目永远不会告诉你，下一集是不是比上一集难。这件事只能交给测试。
 
-还有两处要说清楚的 Lucerna 的短板。手机上还没有原生应用，所以在手机上用移动浏览器读。另外没有 Anki 导出，存下的词只能留在 Lucerna 自己的复习系统里，带不出去。把自己的播客音频导进来、自动对齐文字稿也不是 Lucerna 宣称的功能，所以把文字稿当文本读，不要指望音频跟着你的位置走。
+还有一处要说清楚的 Lucerna 的短板。没有 Anki 导出，存下的词只能留在 Lucerna 自己的复习系统里，带不出去。手机上用，iPhone 和 iPad 从 App Store 下载，Android 直接下载 APK。把自己的播客音频导进来、自动对齐文字稿也不是 Lucerna 宣称的功能，所以把文字稿当文本读，不要指望音频跟着你的位置走。
 
 不要为免费的东西花钱。这份清单里的 10 档节目收听全免费，Radio Ambulante 的文字稿也免费。先按上面的方法免费听一个月，看看十分钟测试怎么说，再决定要不要为播客课程或文字稿订阅花钱。
 

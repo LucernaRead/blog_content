@@ -2,6 +2,7 @@
 title: "Los mejores pódcasts para aprender chino por nivel"
 excerpt: "Diez pódcasts de mandarín por nivel HSK, con una prueba de diez minutos y un ciclo de escuchar, leer y volver a escuchar."
 publishedAt: "2026-12-13"
+updatedAt: "2026-12-26"
 draft: false
 cover: cover.jpg
 coverCredit: "Liu Songnian, Listening to the Qin (Zither), 1150–after 1225 · Cleveland Museum of Art"
@@ -131,7 +132,7 @@ Luego lee la transcripción. Guarda las palabras que perdiste como caracteres co
 
 Luego escucha otra vez. Los lugares que eran ruido ahora deberían ser palabras. Si siguen siendo ruido, el episodio está por encima de tu nivel. Baja un nivel y repite la prueba el mes que viene.
 
-Donde un programa no tiene transcripción, el ciclo necesita un texto de otro lugar. Ahí es donde la lectura lleva la carga. Importa un libro tuyo, en EPUB, PDF o TXT, a [Lucerna](https://lucernaread.com/landing/blog/learn-chinese-by-reading), y guarda las palabras que encuentres ahí con tu propia clave de IA para la traducción y el análisis de frases. Lucerna no suministra libros, y no suministra la clave. Tú traes ambas cosas. La cuenta gratuita guarda 5 libros y 200 palabras guardadas, y el chino simplificado y el tradicional están entre las 12 lenguas con apoyo más profundo entre 71 lenguas legibles. Dos límites honestos van aquí. Todavía no hay exportación a Anki con un clic, y no hay app móvil nativa. La versión web se abre en un navegador, y las versiones de escritorio cubren macOS, Windows y Linux.
+Donde un programa no tiene transcripción, el ciclo necesita un texto de otro lugar. Ahí es donde la lectura lleva la carga. Importa un libro tuyo, en EPUB, PDF o TXT, a [Lucerna](https://lucernaread.com/landing/blog/learn-chinese-by-reading), y guarda las palabras que encuentres ahí con tu propia clave de IA para la traducción y el análisis de frases. Lucerna no suministra libros, y no suministra la clave. Tú traes ambas cosas. La cuenta gratuita guarda 5 libros y 200 palabras guardadas, y el chino simplificado y el tradicional están entre las 12 lenguas con apoyo más profundo entre 71 lenguas legibles. Un límite honesto va aquí. Todavía no hay exportación a Anki con un clic. La versión web se abre en un navegador, las versiones de escritorio cubren macOS, Windows y Linux, y en el móvil puedes obtenerla en la App Store para iPhone y iPad o descargar directamente el APK de Android.
 
 ---
 

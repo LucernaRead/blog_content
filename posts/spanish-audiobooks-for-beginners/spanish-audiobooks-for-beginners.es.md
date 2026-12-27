@@ -2,6 +2,7 @@
 title: "Audiolibros en español para principiantes: escucha, lee y quédate las palabras"
 excerpt: "Elige un audiolibro en español a tu nivel, pruébalo en diez minutos y convierte lo que escuchas en palabras que se quedan con el método escucha-lee-escucha."
 publishedAt: "2026-11-21"
+updatedAt: "2026-12-26"
 draft: false
 cover: cover.jpg
 coverCredit: "Ferdinand Keller, Scheherazade und Sultan Schariar, 1880"
@@ -98,7 +99,7 @@ Oír una palabra no es lo mismo que quedársela. Los verbos en español cambian 
 
 Guarda las expresiones fijas como bloques enteros, no como palabras separadas. *Darse cuenta de* significa notar algo. *Echar de menos* significa extrañar a alguien. Si guardas *cuenta* y *menos* por separado, aprendes dos palabras y pierdes la expresión entera.
 
-Lleva tu propia lista, un libro a la vez, cada palabra con la frase de la que salió. En Lucerna, el cuaderno de vocabulario guarda cada palabra con su frase, y los tres modos de repaso te la vuelven a preguntar después. En la aplicación de escritorio, la reproducción de un audiolibro resalta cada palabra mientras suena, así que puedes seguir el texto mientras escuchas. Todavía no hay aplicación móvil nativa, así que por ahora usa el navegador del teléfono.
+Lleva tu propia lista, un libro a la vez, cada palabra con la frase de la que salió. En Lucerna, el cuaderno de vocabulario guarda cada palabra con su frase, y los tres modos de repaso te la vuelven a preguntar después. En la aplicación de escritorio, la reproducción de un audiolibro resalta cada palabra mientras suena, así que puedes seguir el texto mientras escuchas. Cuando escuches en tu teléfono, descárgala desde la App Store en iPhone y iPad, o descarga directamente el Android APK.
 
 ---
 

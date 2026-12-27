@@ -2,6 +2,7 @@
 title: "De beste podcasts om Koreaans te leren, per niveau"
 excerpt: "Tien Koreaanse podcasts gesorteerd op TOPIK-niveau, met een test van tien minuten, welke shows zijn gestopt en een luister-lees-luisterlus die woorden laat beklijven."
 publishedAt: "2026-12-11"
+updatedAt: "2026-12-26"
 draft: false
 cover: cover.jpg
 coverCredit: "Shin Yun-bok, Throwing Arrows into a Pot under the Trees (Imhatuho)"
@@ -127,7 +128,7 @@ Lees dan het transcript. Bewaar de woorden die je miste in hun woordenboekvorm, 
 
 Luister dan opnieuw. De plekken die ruis waren, zouden nu woorden moeten zijn. Zijn ze nog steeds ruis, dan zit de aflevering boven je niveau. Ga een niveau omlaag en herhaal de test volgende maand.
 
-Waar een show geen transcript heeft, heeft de lus tekst van ergens anders nodig. Daar draagt lezen de last. Importeer een boek dat je bezit, in EPUB, PDF of TXT, in [Lucerna](https://lucernaread.com/landing/blog/learn-korean-by-reading) en bewaar de woorden die je daar tegenkomt met je eigen AI-sleutel voor vertaling en zinsanalyse. Lucerna levert geen boeken en levert de sleutel niet. Jij brengt beide mee. Het gratis account bevat 5 boeken en 200 bewaarde woorden. Twee eerlijke beperkingen horen hierbij. Er is nog geen Anki-export met één klik en geen native mobiele app. De webversie opent in een browser en desktopversies dekken macOS, Windows en Linux.
+Waar een show geen transcript heeft, heeft de lus tekst van ergens anders nodig. Daar draagt lezen de last. Importeer een boek dat je bezit, in EPUB, PDF of TXT, in [Lucerna](https://lucernaread.com/landing/blog/learn-korean-by-reading) en bewaar de woorden die je daar tegenkomt met je eigen AI-sleutel voor vertaling en zinsanalyse. Lucerna levert geen boeken en levert de sleutel niet. Jij brengt beide mee. Het gratis account bevat 5 boeken en 200 bewaarde woorden. Eén eerlijke beperking hoort hierbij. Er is nog geen Anki-export met één klik. De webversie opent in een browser, desktopversies dekken macOS, Windows en Linux, en op de telefoon vind je de app in de App Store voor iPhone en iPad of als Android-APK om direct te downloaden.
 
 ---
 

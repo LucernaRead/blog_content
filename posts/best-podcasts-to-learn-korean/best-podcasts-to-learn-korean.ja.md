@@ -2,6 +2,7 @@
 title: "韓国語ポッドキャスト10選、レベル別"
 excerpt: "韓国語ポッドキャスト10番組をTOPIKレベル別に並べ、10分の判定テスト、配信が止まった番組の正直な注記、1話を単語に変える聞く・読む・聞くの手順を添えた。"
 publishedAt: "2026-12-11"
+updatedAt: "2026-12-26"
 draft: false
 cover: cover.jpg
 coverCredit: "Shin Yun-bok, Throwing Arrows into a Pot under the Trees (Imhatuho)"
@@ -127,7 +128,7 @@ category: "lists"
 
 そしてもう一度聞く。雑音だった場所が単語になっているはずだ。まだ雑音なら、その話は自分のレベルより上にある。1段下げて、来月判定を繰り返そう。
 
-番組に文字起こしがないとき、この手順にはどこか別の文章が要る。そこで読むことが重さを担う。自分が持つ本をEPUB、PDF、TXTで[Lucerna](https://lucernaread.com/landing/blog/learn-korean-by-reading)に取り込み、自分のAIキーで翻訳と文の分析をして、出会った単語を保存する。Lucernaは本を提供せず、キーも提供しない。どちらも自分で持ってくる。無料アカウントには5冊と200語が入る。正直な限界を二つ書いておく。Ankiへのワンクリック書き出しはまだなく、ネイティブのモバイルアプリもない。ウェブ版はブラウザで開き、デスクトップ版はmacOS、Windows、Linuxを覆う。
+番組に文字起こしがないとき、この手順にはどこか別の文章が要る。そこで読むことが重さを担う。自分が持つ本をEPUB、PDF、TXTで[Lucerna](https://lucernaread.com/landing/blog/learn-korean-by-reading)に取り込み、自分のAIキーで翻訳と文の分析をして、出会った単語を保存する。Lucernaは本を提供せず、キーも提供しない。どちらも自分で持ってくる。無料アカウントには5冊と200語が入る。正直な限界を一つ書いておく。Ankiへのワンクリック書き出しはまだない。ウェブ版はブラウザで開き、デスクトップ版はmacOS、Windows、Linuxに対応し、スマホではApp StoreからiPhoneとiPad向けのアプリを入手するか、Android APKを直接ダウンロードできる。
 
 ---
 

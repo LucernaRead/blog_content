@@ -2,6 +2,7 @@
 title: "Die besten Apps, um Bücher in einer Fremdsprache zu lesen"
 excerpt: "Sieben Lese-Apps, gemessen an einer Frage: Welche passt zu den Büchern, die Sie wirklich lesen? Preise und Limits geprüft am 1. Dezember 2026."
 publishedAt: "2026-12-01"
+updatedAt: "2026-12-26"
 draft: false
 cover: cover.jpg
 coverCredit: "James Jebusa Shannon, Woman Reading a Book on a Beach, c. 1891–96 · Metropolitan Museum of Art"
@@ -35,7 +36,7 @@ Zwei Gewohnheiten machen den Test erst wertvoll. Speichern Sie Wendungen als Gan
 
 | App | Eigene Bücher | Hilfe beim Lesen | Audio | Gespeicherte Wörter | Plattformen | Preis |
 | --- | --- | --- | --- | --- | --- | --- |
-| **Lucerna** | EPUB, PDF, TXT | Antippen und übersetzen; KI-Satzanalyse auf Englisch, Deutsch, Französisch | Kein eingebautes Audio | Mit dem Satz gespeichert, in dem sie vorkamen; noch kein Export | Web, macOS, Windows, Linux | Kostenlos: 1 Buch, 5 Wörter ohne Anmeldung; 5 Bücher, 200 Wörter mit kostenlosem Konto |
+| **Lucerna** | EPUB, PDF, TXT, HTML; OCR für gescannte PDFs | Antippen und übersetzen; KI-Satzanalyse auf Englisch, Deutsch, Französisch | Seiten vorlesen lassen (Cloud-Stimme mit Lucerna Cloud); auf dem Desktop lokale Stimmen und Hörbücher mit wortweiser Hervorhebung | Mit dem Satz gespeichert, in dem sie vorkamen; noch kein Export | Web, macOS, Windows, Linux, iPhone, iPad, Android (APK) | Kostenlos: 1 Buch, 5 Wörter ohne Anmeldung; 5 Bücher, 200 Wörter mit kostenlosem Konto; Lucerna Cloud $3 im Monat oder $30 im Jahr |
 | **LingQ** | EPUB, PDF, Web, Video | Antippen und übersetzen; Wortstatus in Farbe | TTS und Audio | Mit der Wendung gespeichert; Spaced Repetition eingebaut | Web, iOS, Android | Kostenlos: 20 Wörter, 5 Importe; Premium 14,99 $ im Monat oder 119,99 $ im Jahr |
 | **Readlang** | EPUB, TXT, Web | Anklicken und übersetzen; KI-Erklärungen | TTS | Karteikarten; Anki-Export | Web, Browser-Erweiterung | Kostenlos: 10 Wendungen am Tag; Premium 6 $ im Monat oder 48 $ im Jahr |
 | **Beelinguapp** | Nein, nur kuratierte Geschichten | Zweisprachig nebeneinander | Erzähltes Audio, Karaoke-Hervorhebung | Glossar und Karteikarten | iOS, Android | Kostenlos mit Werbung; Premium 7,99 $ im Monat oder 49,90 $ im Jahr |
@@ -51,7 +52,7 @@ Zwei Gewohnheiten machen den Test erst wertvoll. Speichern Sie Wendungen als Gan
 
 Lucerna ist der Reader für Menschen, die schon Bücher haben. Sie bringen Ihr eigenes EPUB, PDF oder TXT mit, in einer von 71 lesbaren Sprachen, und lesen es im Web oder auf dem Desktop. Übersetzung und Satzanalyse laufen über Ihren eigenen LLM-Key, von OpenAI, Anthropic, DeepSeek, Kimi, Groq, SiliconFlow oder einer kompatiblen Schnittstelle, oder über ein lokales Modell wie Ollama, LM Studio oder llama.cpp, offline und kostenlos. Das kostenlose Konto fasst 5 Bücher und 200 Wörter und synchronisiert sie über Geräte hinweg.
 
-Die KI-Satzanalyse deckt Englisch, Deutsch und Französisch ab. In anderen Sprachen gibt es Wörterbuchsuche und Wörter, die mit ihrem Satz gespeichert werden. Es gibt keine eingebaute Bibliothek und keine Handy-App. **Am besten für:** Leser mit eigenen Büchern, die ihren eigenen KI-Key nutzen wollen.
+Die KI-Satzanalyse deckt Englisch, Deutsch und Französisch ab. In anderen Sprachen gibt es Wörterbuchsuche und Wörter, die mit ihrem Satz gespeichert werden. Es gibt eine eingebaute Project-Gutenberg-Bibliothek, doch eigene Bücher mitzubringen bleibt die Hauptlinie, und auf dem Handy gibt es Lucerna im App Store für iPhone und iPad oder als Android-APK zum direkten Download. **Am besten für:** Leser mit eigenen Büchern, die ihren eigenen KI-Key nutzen wollen.
 
 ### LingQ
 
@@ -115,7 +116,7 @@ Zwischen dem günstigsten und dem teuersten bezahlten Reader hier liegen etwa 80
 
 Lucerna kann nicht alles auf dieser Liste, und die Lücken sind konkret.
 
-Es hat keine native Handy-App; auf dem Handy lesen Sie im mobilen Browser. Es hat noch keinen Anki- oder CSV-Export, also bleiben Wörter, die Sie speichern, in Lucerna. Die KI-Satzanalyse deckt nur Englisch, Deutsch und Französisch ab; in anderen Sprachen gibt es Wörterbuchsuche und Wörter, die mit ihrem Satz gespeichert werden. Es färbt Wörter nicht danach ein, wie gut Sie sie kennen, und es hat keine eingebaute Bibliothek, weil die Bücher von Ihnen kommen.
+Auf dem Handy gibt es Lucerna im App Store für iPhone und iPad oder als Android-APK zum direkten Download. Es hat noch keinen Anki- oder CSV-Export, also bleiben Wörter, die Sie speichern, in Lucerna. Die KI-Satzanalyse deckt nur Englisch, Deutsch und Französisch ab; in anderen Sprachen gibt es Wörterbuchsuche und Wörter, die mit ihrem Satz gespeichert werden. Es färbt Wörter nicht danach ein, wie gut Sie sie kennen, und es hat zwar eine eingebaute Project-Gutenberg-Bibliothek, doch eigene Bücher mitzubringen bleibt die Hauptlinie.
 
 Wenn einer dieser Punkte für Sie der wichtigste ist, nehmen Sie die App, die ihn hat. LingQ verfolgt den Wortstatus über Bücher hinweg. Readlang exportiert nach Anki. Beelinguapp ist fürs Handy gebaut. Ein Reader, der zu Ihrer Gewohnheit passt, schlägt einen Reader mit der längsten Funktionsliste.
 
@@ -133,7 +134,7 @@ Jeder Reader hier, der EPUB annimmt, importiert auch Manga als EPUB, aber auf bi
 
 ### Welche App ist am besten, wenn ich nur auf dem Handy lese?
 
-Beelinguapp ist fürs Handy gebaut, und LingQ hat richtige Handy-Apps mit Offline-Lernen bei Premium. Lucerna läuft im mobilen Browser, hat aber keine native App, und Lute ist ein selbst gehosteter Reader für den Rechner.
+Beelinguapp ist fürs Handy gebaut, und LingQ hat richtige Handy-Apps mit Offline-Lernen bei Premium. Lucerna gibt es für iPhone und iPad im App Store und für Android als APK zum direkten Download, und Lute ist ein selbst gehosteter Reader für den Rechner.
 
 ### Was ist, wenn meine Sprache nicht Englisch, Deutsch oder Französisch ist?
 

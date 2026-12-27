@@ -2,6 +2,7 @@
 title: "Best Podcasts to Learn Italian: 10 Shows by Level"
 excerpt: "Ten Italian podcasts that still publish, sorted by level, with a ten-minute test for your level and a listen-read-listen loop that turns one episode into words that stick."
 publishedAt: "2026-12-08"
+updatedAt: "2026-12-26"
 draft: false
 cover: cover.jpg
 coverCredit: "Antonello da Messina, St Jerome in His Study, c. 1474 · National Gallery, London"
@@ -152,7 +153,7 @@ Listening alone will not teach you to speak. Understanding *ce lo puoi dire?* is
 
 A podcast never tells you it is too hard for you. The ten-minute test is your difficulty signal. Use it.
 
-And two honest limits of the tool in this article. Lucerna has no native mobile app yet, and it has no Anki export. If you want your saved words in Anki, you will export them by hand for now. And do not pay for what is free. Eight of the ten shows above cost nothing to listen to, and the two that charge keep their best material, transcripts and notes, behind the paywall.
+And one honest limit of the tool in this article. Lucerna has no Anki export. If you want your saved words in Anki, you will export them by hand for now. On a phone, get it from the App Store on iPhone and iPad, or download the Android APK directly. And do not pay for what is free. Eight of the ten shows above cost nothing to listen to, and the two that charge keep their best material, transcripts and notes, behind the paywall.
 
 If you want the reading side of the same habit, start with [best Italian audiobooks for beginners](https://lucernaread.com/landing/blog/italian-audiobooks-for-beginners) and [learn Italian by reading](https://lucernaread.com/landing/blog/learn-italian-by-reading). For the books behind the podcasts, see [Italian books for beginners](https://lucernaread.com/landing/blog/italian-books-for-beginners) and [short stories in Italian for beginners](https://lucernaread.com/landing/blog/short-stories-in-italian-for-beginners). The listening method in this article follows [learn a language by listening](https://lucernaread.com/landing/blog/learn-a-language-by-listening).
 

@@ -2,6 +2,7 @@
 title: "Die besten Podcasts zum Spanischlernen: 10 Sendungen nach Niveau"
 excerpt: "Zehn spanische Podcasts, die noch erscheinen, nach Niveau sortiert, mit Zehn-Minuten-Test und Hör-Lese-Hör-Schleife, die Gehörtes in bleibende Wörter verwandelt."
 publishedAt: "2026-12-05"
+updatedAt: "2026-12-26"
 draft: false
 cover: cover.jpg
 coverCredit: "Joaquín Sorolla, Sewing the Sail, 1896 · Galleria Internazionale d'Arte Moderna, Venice"
@@ -134,7 +135,7 @@ Alleiniges Hören lehrt Sie nicht zu sprechen. Kombinieren Sie jede Sendung in d
 
 Eine Sendung stuft sich nicht selbst ein. Sie sagt Ihnen nie, ob ihre nächste Folge schwerer ist als die letzte. Das kann nur der Test.
 
-Zwei Grenzen gehören zu Lucerna und seien offen genannt. Es gibt noch keine native mobile App, also lesen Sie auf dem Telefon im mobilen Browser. Und es gibt keinen Anki-Export, sodass die gespeicherten Wörter in Lucernas eigenem Wiederholungssystem bleiben und nicht anderswohin mitgenommen werden können. Auch das Importieren eigener Podcast-Audiodateien mit automatischer Ausrichtung am Transkript ist keine Funktion, die Lucerna verspricht. Behandeln Sie das Transkript also als Text, den Sie lesen, nicht als Audio, das Ihrer Position folgt.
+Eine Grenze gehört zu Lucerna und sei offen genannt. Es gibt keinen Anki-Export, sodass die gespeicherten Wörter in Lucernas eigenem Wiederholungssystem bleiben und nicht anderswohin mitgenommen werden können. Auf dem Telefon holen Sie sich die App auf iPhone und iPad aus dem App Store oder laden Sie für Android die APK direkt herunter. Auch das Importieren eigener Podcast-Audiodateien mit automatischer Ausrichtung am Transkript ist keine Funktion, die Lucerna verspricht. Behandeln Sie das Transkript also als Text, den Sie lesen, nicht als Audio, das Ihrer Position folgt.
 
 Bezahlen Sie nicht für etwas, das kostenlos ist. Alle zehn Sendungen in dieser Liste sind kostenlos zu hören, und die Transkripte von Radio Ambulante sind ebenfalls kostenlos. Probieren Sie die kostenlosen Sendungen oben einen Monat lang aus und sehen Sie, was der Zehn-Minuten-Test sagt, bevor Sie für einen Podcast-Kurs oder ein Transkript-Abo bezahlen.
 

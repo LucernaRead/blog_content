@@ -2,6 +2,7 @@
 title: "French Audiobooks for Beginners: How to Listen and Learn"
 excerpt: "Pick a French audiobook at your level, test it in ten minutes, and use a listen-read-listen loop to turn what you hear into words you keep."
 publishedAt: "2026-11-22"
+updatedAt: "2026-12-26"
 draft: false
 cover: cover.jpg
 coverCredit: "Pierre-Auguste Renoir, Luncheon of the Boating Party, 1880–1881 · The Phillips Collection"
@@ -114,7 +115,7 @@ Hearing a word is not the same as keeping it. French verbs change shape constant
 
 Save fixed phrases as whole items. *Avoir beau faire* means to do something in vain. *Il s'agit de* means it is about. *Avoir l'habitude de* means to be used to. If you save *beau* and *s'agit* on their own, you learn two words and miss the phrase entirely.
 
-Keep your own list, one book at a time, with the sentence each word came from. In Lucerna, the vocabulary book stores each word with its sentence, and the three review modes quiz you on it later. On the desktop app, audiobook playback highlights each word as it sounds, so you can follow the text while you listen. There is no native mobile app yet, so for now use the mobile browser when you listen on your phone.
+Keep your own list, one book at a time, with the sentence each word came from. In Lucerna, the vocabulary book stores each word with its sentence, and the three review modes quiz you on it later. On the desktop app, audiobook playback highlights each word as it sounds, so you can follow the text while you listen. When you listen on your phone, get it from the App Store on iPhone and iPad, or download the Android APK directly.
 
 ---
 

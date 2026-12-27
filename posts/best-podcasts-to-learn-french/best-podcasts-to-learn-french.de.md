@@ -2,6 +2,7 @@
 title: "Die 10 besten Podcasts zum Französischlernen nach Niveau"
 excerpt: "Zehn französische Podcasts, die noch erscheinen, sortiert nach Niveau — mit einem Zehn-Minuten-Test und einem Hör-Lese-Hör-Kreislauf, der aus Folgen Wörter macht, die bleiben."
 publishedAt: "2026-12-06"
+updatedAt: "2026-12-26"
 draft: false
 cover: cover.jpg
 coverCredit: "Pierre-Auguste Renoir, Dance at Le Moulin de la Galette, 1876 · Musée d'Orsay"
@@ -152,7 +153,7 @@ Hören allein lehrt dich nicht zu sprechen. Verbinde jede Sendung in dieser List
 
 Eine Sendung sagt dir nie, ob ihre nächste Folge schwerer ist als die letzte. Nur der Test kann dir das sagen.
 
-Zwei Grenzen gehören zu Lucerna, offen gesagt. Es gibt noch keine native mobile App, also liest du auf dem Telefon vorerst im mobilen Browser. Und es gibt keinen Anki-Export, sodass die Wörter, die du speicherst, in Lucernas eigenem Wiederholungssystem bleiben und nicht anderswohin mitgenommen werden können. Eigene Podcast-Audios zu importieren und automatisch am Transkript auszurichten, ist ebenfalls keine Funktion, die Lucerna angibt, also behandle das Transkript als Text, den du liest.
+Eine Grenze gehört zu Lucerna, offen gesagt. Es gibt keinen Anki-Export, sodass die Wörter, die du speicherst, in Lucernas eigenem Wiederholungssystem bleiben und nicht anderswohin mitgenommen werden können. Auf dem Telefon bekommst du sie im App Store für iPhone und iPad, oder du lädst die Android-APK direkt herunter. Eigene Podcast-Audios zu importieren und automatisch am Transkript auszurichten, ist ebenfalls keine Funktion, die Lucerna angibt, also behandle das Transkript als Text, den du liest.
 
 Bezahle nicht für das, was kostenlos ist. Alle zehn Sendungen in dieser Liste sind kostenlos zu hören, und vier von ihnen veröffentlichen auch kostenlose Transkripte. Probiere die kostenlosen Sendungen oben einen Monat lang aus und sieh, was der Zehn-Minuten-Test sagt, bevor du für einen Podcast-Kurs oder ein Transkript-Abonnement bezahlst.
 

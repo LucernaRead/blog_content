@@ -2,6 +2,7 @@
 title: "레벨별 러시아어 팟캐스트 10선"
 excerpt: "CEFR 레벨별로 고른 러시아어 팟캐스트 10개. 10분 테스트, 종료된 프로그램에 대한 솔직한 안내, 듣기-읽기-듣기 루프까지."
 publishedAt: "2026-12-12"
+updatedAt: "2026-12-26"
 draft: false
 cover: cover.jpg
 coverCredit: "Wassily Kandinsky, Impression III (Concert), 1911 · Städtische Galerie im Lenbachhaus"
@@ -125,7 +126,7 @@ category: "lists"
 
 그리고 다시 듣습니다. 소음이던 자리가 단어가 되어 있어야 합니다. 여전히 소음이면 그 회차는 내 레벨보다 위입니다. 한 단계 내리고 다음 달에 다시 테스트하세요.
 
-텍스트가 없는 프로그램에서는 루프에 필요한 글을 다른 곳에서 가져와야 합니다. 그때 읽기가 짐을 집니다. 가진 책을 EPUB, PDF, TXT로 [Lucerna](https://lucernaread.com/landing/blog/learn-russian-by-reading)에 가져오고, 거기서 만난 단어를 자기 AI 키로 번역과 문장 분석을 하며 저장하세요. Lucerna는 책도 키도 제공하지 않습니다. 둘 다 직접 가져옵니다. 무료 계정은 책 5권과 저장 단어 200개를 담을 수 있고, 러시아어는 읽을 수 있는 71개 언어 중 기능이 더 깊은 12개 언어 중 하나입니다. 솔직한 한계가 두 가지 있습니다. 원클릭 Anki 내보내기는 아직 없고, 네이티브 모바일 앱도 없습니다. 웹판은 브라우저에서 열리고, 데스크톱판은 macOS, Windows, Linux를 지원합니다.
+텍스트가 없는 프로그램에서는 루프에 필요한 글을 다른 곳에서 가져와야 합니다. 그때 읽기가 짐을 집니다. 가진 책을 EPUB, PDF, TXT로 [Lucerna](https://lucernaread.com/landing/blog/learn-russian-by-reading)에 가져오고, 거기서 만난 단어를 자기 AI 키로 번역과 문장 분석을 하며 저장하세요. Lucerna는 책도 키도 제공하지 않습니다. 둘 다 직접 가져옵니다. 무료 계정은 책 5권과 저장 단어 200개를 담을 수 있고, 러시아어는 읽을 수 있는 71개 언어 중 기능이 더 깊은 12개 언어 중 하나입니다. 솔직한 한계 한 가지가 여기 속한다. 아직 원클릭 Anki 내보내기는 없다. 웹 버전은 브라우저에서 열리고, 데스크톱 버전은 macOS, Windows, Linux를 지원하며, 휴대폰에서는 App Store에서 iPhone과 iPad용 앱을 받거나 Android APK를 직접 내려받을 수 있다.
 
 ---
 

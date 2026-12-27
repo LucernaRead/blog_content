@@ -2,6 +2,7 @@
 title: "De beste podcasts om Italiaans te leren: 10 shows per niveau"
 excerpt: "Tien Italiaanse podcasts die nog verschijnen, gesorteerd op niveau, met een test van tien minuten en een luister-lees-luisterlus die van één aflevering woorden maakt die blijven."
 publishedAt: "2026-12-08"
+updatedAt: "2026-12-26"
 draft: false
 cover: cover.jpg
 coverCredit: "Antonello da Messina, St Jerome in His Study, c. 1474 · National Gallery, London"
@@ -152,7 +153,7 @@ Alleen luisteren leert je niet spreken. *Ce lo puoi dire?* begrijpen is niet het
 
 Een podcast vertelt je nooit dat hij te moeilijk voor je is. De test van tien minuten is je moeilijkheidssignaal. Gebruik hem.
 
-En twee eerlijke grenzen van het hulpmiddel in dit artikel: Lucerna heeft nog geen native mobiele app, en er is geen Anki-export. Wie zijn bewaarde woorden in Anki wil hebben, exporteert ze voorlopig met de hand. En betaal niet voor wat gratis is: acht van de tien shows hierboven kosten niets om te beluisteren, en de twee die iets vragen, vragen het voor hun beste materiaal, transcripten en notities, niet voor de audio.
+En één eerlijke grens van het hulpmiddel in dit artikel: Lucerna heeft geen Anki-export. Wie zijn bewaarde woorden in Anki wil hebben, exporteert ze voorlopig met de hand. Op een telefoon vind je de app in de App Store voor iPhone en iPad, of download je de Android-APK direct. En betaal niet voor wat gratis is: acht van de tien shows hierboven kosten niets om te beluisteren, en de twee die iets vragen, vragen het voor hun beste materiaal, transcripten en notities, niet voor de audio.
 
 Wie de leeskant van dezelfde gewoonte wil zien, begint met [Italiaanse luisterboeken voor beginners](https://lucernaread.com/landing/blog/italian-audiobooks-for-beginners) en [Italiaans leren door te lezen](https://lucernaread.com/landing/blog/learn-italian-by-reading). De boeken achter de podcasts staan in [Italiaanse boeken voor beginners](https://lucernaread.com/landing/blog/italian-books-for-beginners) en [Korte verhalen in het Italiaans voor beginners](https://lucernaread.com/landing/blog/short-stories-in-italian-for-beginners). De luistermethode in dit artikel volgt [Een taal leren door te luisteren](https://lucernaread.com/landing/blog/learn-a-language-by-listening).
 

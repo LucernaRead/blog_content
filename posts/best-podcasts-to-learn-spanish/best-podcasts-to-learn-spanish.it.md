@@ -2,6 +2,7 @@
 title: "I migliori podcast per imparare lo spagnolo: 10 programmi per livello"
 excerpt: "Dieci podcast di spagnolo ancora attivi, divisi per livello, con un test di dieci minuti e un ciclo ascolta-leggi-ascolta che trasforma ciò che senti in parole che restano."
 publishedAt: "2026-12-05"
+updatedAt: "2026-12-26"
 draft: false
 cover: cover.jpg
 coverCredit: "Joaquín Sorolla, Sewing the Sail, 1896 · Galleria Internazionale d'Arte Moderna, Venice"
@@ -134,7 +135,7 @@ Ascoltare soltanto non ti insegnerà a parlare. Abbina qualsiasi programma di qu
 
 Un programma non si valuta da solo. Non ti dice mai se il suo prossimo episodio è più difficile del precedente. Solo il test può dirlo.
 
-Due limiti appartengono a Lucerna e vanno detti con chiarezza. Non c'è ancora un'app mobile nativa, quindi sul telefono si legge nel browser mobile. E non c'è esportazione in Anki, quindi le parole salvate restano nel sistema di ripasso di Lucerna e non si possono portare altrove. Anche importare il proprio audio di podcast con allineamento automatico alla trascrizione non è una funzione che Lucerna annuncia. Tratta la trascrizione come un testo da leggere, non come un audio che segue la tua posizione.
+Un limite appartiene a Lucerna e va detto con chiarezza. Non c'è esportazione in Anki, quindi le parole salvate restano nel sistema di ripasso di Lucerna e non si possono portare altrove. Sul telefono, prendila dall'App Store su iPhone e iPad, oppure scarica direttamente l'APK Android. Anche importare il proprio audio di podcast con allineamento automatico alla trascrizione non è una funzione che Lucerna annuncia. Tratta la trascrizione come un testo da leggere, non come un audio che segue la tua posizione.
 
 Non pagare per ciò che è gratis. I dieci programmi di questa lista si ascoltano gratuitamente, e anche le trascrizioni di Radio Ambulante sono gratuite. Prova i programmi gratuiti qui sopra per un mese e guarda cosa dice il test di dieci minuti prima di pagare per un corso di podcast o un abbonamento alle trascrizioni.
 

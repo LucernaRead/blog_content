@@ -2,6 +2,7 @@
 title: "Les meilleurs podcasts pour apprendre l'espagnol : 10 émissions par niveau"
 excerpt: "Dix podcasts d’espagnol encore actifs, classés par niveau, avec un test de dix minutes et une boucle écouter-lire-écouter qui transforme ce que vous entendez en mots retenus."
 publishedAt: "2026-12-05"
+updatedAt: "2026-12-26"
 draft: false
 cover: cover.jpg
 coverCredit: "Joaquín Sorolla, Sewing the Sail, 1896 · Galleria Internazionale d'Arte Moderna, Venice"
@@ -134,7 +135,7 @@ Ils ne suivent pas les mots que vous rencontrez. Aucune application de podcast n
 
 Une émission ne s'évalue pas elle-même. Elle ne vous dit jamais si son prochain épisode est plus difficile que le précédent. Seul le test peut le dire.
 
-Deux limites appartiennent à Lucerna et doivent être dites franchement. Il n'y a pas encore d'application mobile native, donc sur un téléphone, on lit dans le navigateur mobile. Et il n'y a pas d'export Anki, donc les mots enregistrés restent dans le système de révision de Lucerna et ne peuvent pas être emportés ailleurs. Importer votre propre audio de podcast avec alignement automatique sur la transcription n'est pas non plus une fonction que Lucerna annonce. Traitez donc la transcription comme un texte à lire, pas comme un audio qui suit votre position.
+Une limite appartient à Lucerna et doit être dite franchement. Il n'y a pas d'export Anki, donc les mots enregistrés restent dans le système de révision de Lucerna et ne peuvent pas être emportés ailleurs. Sur téléphone, récupérez-la sur l'App Store sur iPhone et iPad, ou téléchargez directement l'APK Android. Importer votre propre audio de podcast avec alignement automatique sur la transcription n'est pas non plus une fonction que Lucerna annonce. Traitez donc la transcription comme un texte à lire, pas comme un audio qui suit votre position.
 
 Ne payez pas pour ce qui est gratuit. Les dix émissions de cette liste s'écoutent gratuitement, et les transcriptions de Radio Ambulante sont gratuites aussi. Essayez les émissions gratuites ci-dessus pendant un mois et voyez ce que dit le test de dix minutes avant de payer pour un cours de podcast ou un abonnement aux transcriptions.
 

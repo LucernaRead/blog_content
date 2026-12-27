@@ -2,6 +2,7 @@
 title: "学俄语播客：按水平选10个节目"
 excerpt: "十个俄语播客按CEFR等级排好，附十分钟自测、停更提醒，和听读听循环，帮生词记牢。"
 publishedAt: "2026-12-12"
+updatedAt: "2026-12-26"
 draft: false
 cover: cover.jpg
 coverCredit: "Wassily Kandinsky, Impression III (Concert), 1911 · Städtische Galerie im Lenbachhaus"
@@ -125,7 +126,7 @@ category: "lists"
 
 然后再听一遍。原来是噪音的地方，现在该变成词了。还是噪音，这一集就高过你的水平。降一级，下个月再测。
 
-节目没有文字稿时，循环需要别处的文本。这时阅读来扛。把你自己的书以EPUB、PDF或TXT导入[Lucerna](https://lucernaread.com/landing/blog/learn-russian-by-reading)。用你自己的AI密钥做翻译和句子分析，把遇到的词存下来。Lucerna不提供书，也不提供密钥。两样都由你带来。免费账号能存5本书和200个生词。俄语是71种可读语言里功能更全的12种之一。两个实在的限制要写明。目前没有一键导出Anki，也没有原生移动应用。网页版在浏览器里打开。桌面版覆盖macOS、Windows和Linux。
+节目没有文字稿时，循环需要别处的文本。这时阅读来扛。把你自己的书以EPUB、PDF或TXT导入[Lucerna](https://lucernaread.com/landing/blog/learn-russian-by-reading)。用你自己的AI密钥做翻译和句子分析，把遇到的词存下来。Lucerna不提供书，也不提供密钥。两样都由你带来。免费账号能存5本书和200个生词。俄语是71种可读语言里功能更全的12种之一。一个实在的限制写在这里。目前没有一键导出Anki。网页版在浏览器里打开，桌面版支持macOS、Windows和Linux，手机上可在App Store下载iPhone和iPad版，或直接下载Android APK。
 
 ---
 

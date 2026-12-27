@@ -2,6 +2,7 @@
 title: "Apprendre le coréen en podcasts : 10 émissions par niveau"
 excerpt: "Dix podcasts coréens classés par niveau TOPIK, avec un test de dix minutes, un point honnête sur les émissions arrêtées et une boucle écoute-lecture-écoute pour les mots."
 publishedAt: "2026-12-11"
+updatedAt: "2026-12-26"
 draft: false
 cover: cover.jpg
 coverCredit: "Shin Yun-bok, Throwing Arrows into a Pot under the Trees (Imhatuho)"
@@ -127,7 +128,7 @@ Ensuite, lisez la transcription. Sauvegardez les mots manqués dans leur forme d
 
 Ensuite, écoutez encore. Les endroits qui étaient du bruit devraient maintenant être des mots. S'ils sont encore du bruit, l'épisode est au-dessus de votre niveau. Descendez d'un niveau et répétez le test le mois prochain.
 
-Là où une émission n'a pas de transcription, la boucle a besoin d'un texte venu d'ailleurs. C'est là que la lecture porte la charge. Importez un livre que vous possédez, en EPUB, PDF ou TXT, dans [Lucerna](https://lucernaread.com/landing/blog/learn-korean-by-reading), et sauvegardez les mots que vous y rencontrez avec votre propre clé AI pour la traduction et l'analyse de phrases. Lucerna ne fournit pas de livres, et il ne fournit pas la clé. Vous apportez les deux. Le compte gratuit tient 5 livres et 200 mots sauvegardés. Deux limites honnêtes ont leur place ici. Il n'y a pas encore d'export Anki en un clic, et pas d'application mobile native. La version web s'ouvre dans un navigateur, et les versions de bureau couvrent macOS, Windows et Linux.
+Là où une émission n'a pas de transcription, la boucle a besoin d'un texte venu d'ailleurs. C'est là que la lecture porte la charge. Importez un livre que vous possédez, en EPUB, PDF ou TXT, dans [Lucerna](https://lucernaread.com/landing/blog/learn-korean-by-reading), et sauvegardez les mots que vous y rencontrez avec votre propre clé AI pour la traduction et l'analyse de phrases. Lucerna ne fournit pas de livres, et il ne fournit pas la clé. Vous apportez les deux. Le compte gratuit tient 5 livres et 200 mots sauvegardés. Une limite honnête a sa place ici. Il n'y a pas encore d'export Anki en un clic. La version web s'ouvre dans un navigateur, les versions de bureau couvrent macOS, Windows et Linux, et sur téléphone, l'application est disponible sur l'App Store pour iPhone et iPad ou en téléchargement direct au format APK pour Android.
 
 ---
 

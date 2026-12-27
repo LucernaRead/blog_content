@@ -2,6 +2,7 @@
 title: "Nederlandse luisterboeken voor beginners: luisteren en leren"
 excerpt: "Kies een Nederlands luisterboek op jouw niveau, test het in tien minuten en verander wat je hoort in woorden die blijven met de luister-lees-luistercyclus."
 publishedAt: "2026-11-25"
+updatedAt: "2026-12-26"
 draft: false
 cover: cover.jpg
 coverCredit: "Frans Hals, The Lute Player, c. 1623–24 · Louvre"
@@ -117,7 +118,7 @@ Bewaar ook scheidbare werkwoorden als geheel. *Opstaan* is één regel, met zijn
 
 ==Eén werkwoord, één kaart, in welke vorm het oor het ook treft.==
 
-Houd je eigen lijst bij, boek na boek, elk woord met de zin waar het vandaan komt. Sorteer hem onderweg in vijf stapels: woorden die je nog nooit hebt gezien, woorden die je één keer hebt gezien, woorden die je aan het leren bent, woorden die je herkent, en woorden die je kent. De stapels zijn de maat. Van het ene boek naar het andere groeit de "kent"-stapel en krimpt de "nooit gezien"-stapel, en dat is vooruitgang. In Lucerna bewaart het woordenboek elk woord met zijn zin, en drie herhalingsmodi overhoren je later. Een eerlijke beperking: Lucerna's AI-zinsanalyse dekt nu alleen Engels, Duits en Frans, dus voor Nederlands werk je met het woordenboek en je woordenlijst, zonder AI-grammaticaontleding. De luisterboekweergave op desktop markeert elk woord terwijl het klinkt, zodat je de tekst kunt volgen terwijl je luistert. Er is nog geen native mobiele app: op je telefoon luister je voorlopig via de mobiele browser.
+Houd je eigen lijst bij, boek na boek, elk woord met de zin waar het vandaan komt. Sorteer hem onderweg in vijf stapels: woorden die je nog nooit hebt gezien, woorden die je één keer hebt gezien, woorden die je aan het leren bent, woorden die je herkent, en woorden die je kent. De stapels zijn de maat. Van het ene boek naar het andere groeit de "kent"-stapel en krimpt de "nooit gezien"-stapel, en dat is vooruitgang. In Lucerna bewaart het woordenboek elk woord met zijn zin, en drie herhalingsmodi overhoren je later. Een eerlijke beperking: Lucerna's AI-zinsanalyse dekt nu alleen Engels, Duits en Frans, dus voor Nederlands werk je met het woordenboek en je woordenlijst, zonder AI-grammaticaontleding. De luisterboekweergave op desktop markeert elk woord terwijl het klinkt, zodat je de tekst kunt volgen terwijl je luistert. Om op je telefoon te luisteren, haal je de app op iPhone en iPad uit de App Store, of download je voor Android direct de APK.
 
 ---
 

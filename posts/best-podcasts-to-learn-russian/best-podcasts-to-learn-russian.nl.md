@@ -2,6 +2,7 @@
 title: "Russisch leren met podcasts: 10 shows per niveau"
 excerpt: "Tien Russische podcasts per ERK-niveau, met een test van tien minuten, eerlijke notities over gestopte shows en een luister-lees-luisterlus."
 publishedAt: "2026-12-12"
+updatedAt: "2026-12-26"
 draft: false
 cover: cover.jpg
 coverCredit: "Wassily Kandinsky, Impression III (Concert), 1911 · Städtische Galerie im Lenbachhaus"
@@ -125,7 +126,7 @@ Lees daarna het transcript. Bewaar de woorden die u miste in hun woordenboekvorm
 
 Luister daarna opnieuw. De plaatsen die ruis waren, moeten nu woorden zijn. Als ze nog ruis zijn, ligt de aflevering boven uw niveau. Ga één niveau omlaag en herhaal de test volgende maand.
 
-Waar een show geen transcript heeft, heeft de lus tekst van elders nodig. Daar draagt lezen de last. Importeer een boek dat u bezit, in EPUB, PDF of TXT, in [Lucerna](https://lucernaread.com/landing/blog/learn-russian-by-reading), en bewaar de woorden die u daar tegenkomt met uw eigen AI-sleutel voor vertaling en zinsanalyse. Lucerna levert geen boeken en levert de sleutel niet. U brengt beide mee. Het gratis account bevat 5 boeken en 200 bewaarde woorden, en Russisch is een van de 12 talen met diepere ondersteuning onder 71 leesbare talen. Twee eerlijke grenzen horen hierbij. Er is nog geen Anki-export met één klik en geen native mobiele app. De webversie opent in een browser, en desktopversies dekken macOS, Windows en Linux.
+Waar een show geen transcript heeft, heeft de lus tekst van elders nodig. Daar draagt lezen de last. Importeer een boek dat u bezit, in EPUB, PDF of TXT, in [Lucerna](https://lucernaread.com/landing/blog/learn-russian-by-reading), en bewaar de woorden die u daar tegenkomt met uw eigen AI-sleutel voor vertaling en zinsanalyse. Lucerna levert geen boeken en levert de sleutel niet. U brengt beide mee. Het gratis account bevat 5 boeken en 200 bewaarde woorden, en Russisch is een van de 12 talen met diepere ondersteuning onder 71 leesbare talen. Eén eerlijke beperking hoort hierbij. Er is nog geen Anki-export met één klik. De webversie opent in een browser, desktopversies dekken macOS, Windows en Linux, en op de telefoon vind je de app in de App Store voor iPhone en iPad of als Android-APK om direct te downloaden.
 
 ---
 

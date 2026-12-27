@@ -2,6 +2,7 @@
 title: "Podcasts para aprender russo: 10 programas por nível"
 excerpt: "Dez podcasts de russo por nível do QECR, com um teste de dez minutos, programas já encerrados e um ciclo ouvir-ler-ouvir que fixa as palavras."
 publishedAt: "2026-12-12"
+updatedAt: "2026-12-26"
 draft: false
 cover: cover.jpg
 coverCredit: "Wassily Kandinsky, Impression III (Concert), 1911 · Städtische Galerie im Lenbachhaus"
@@ -125,7 +126,7 @@ Depois leia a transcrição. Guarde as palavras que perdeu na forma do dicionár
 
 Depois ouça outra vez. Os lugares que eram ruído devem agora ser palavras. Se ainda forem ruído, o episódio está acima do seu nível. Desça um nível e repita o teste no próximo mês.
 
-Onde um programa não tem transcrição, o ciclo precisa de um texto de outro lugar. É aí que a leitura carrega o peso. Importe um livro seu, em EPUB, PDF ou TXT, para o [Lucerna](https://lucernaread.com/landing/blog/learn-russian-by-reading), e guarde as palavras que encontrar lá com a sua própria chave de IA para tradução e análise de frases. O Lucerna não fornece livros, e não fornece a chave. Traz os dois. A conta gratuita guarda 5 livros e 200 palavras guardadas, e o russo é uma das 12 línguas com apoio mais profundo entre 71 línguas legíveis. Dois limites honestos pertencem aqui. Ainda não há exportação para Anki num clique, nem aplicação móvel nativa. A versão web abre num navegador, e as versões de secretária cobrem macOS, Windows e Linux.
+Onde um programa não tem transcrição, o ciclo precisa de um texto de outro lugar. É aí que a leitura carrega o peso. Importe um livro seu, em EPUB, PDF ou TXT, para o [Lucerna](https://lucernaread.com/landing/blog/learn-russian-by-reading), e guarde as palavras que encontrar lá com a sua própria chave de IA para tradução e análise de frases. O Lucerna não fornece livros, e não fornece a chave. Traz os dois. A conta gratuita guarda 5 livros e 200 palavras guardadas, e o russo é uma das 12 línguas com apoio mais profundo entre 71 línguas legíveis. Um limite honesto cabe aqui. Ainda não há exportação para o Anki com um clique. A versão web abre num navegador, as versões para computador cobrem macOS, Windows e Linux, e no telefone, está disponível na App Store para iPhone e iPad ou como APK do Android para download direto.
 
 ---
 

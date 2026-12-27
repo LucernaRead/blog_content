@@ -2,6 +2,7 @@
 title: "Duitse luisterboeken voor beginners: luisteren en leren"
 excerpt: "Kies een Duits luisterboek op jouw niveau, test het in tien minuten en verander wat je hoort in woorden die blijven met de luister-lees-luistercyclus."
 publishedAt: "2026-11-23"
+updatedAt: "2026-12-26"
 draft: false
 cover: cover.jpg
 coverCredit: "Adolph Menzel, Flute Concert of Frederick the Great at Sanssouci, 1850–1852 · Alte Nationalgalerie, Berlin"
@@ -114,7 +115,7 @@ Bewaar een zelfstandig naamwoord met zijn geslacht en meervoud, zoals *der Bahnh
 
 ==Eén werkwoord, één ingang, in welke vorm je oor het ook tegenkomt.==
 
-Houd je eigen lijst bij, één boek tegelijk, met de zin waar elk woord vandaan komt. In Lucerna bewaart het woordenboek elk woord met zijn zin, en de drie herhaalmodi vragen het later op. Duits is een van de talen met volledige AI-zinsanalyse in Lucerna, dus je kunt vragen waarom een werkwoord aan het einde van de zin staat, en krijgt een antwoord dat op precies die zin is gebaseerd. In de desktop-app licht het afspelen van het luisterboek elk woord uit terwijl het klinkt, zodat je de tekst kunt volgen terwijl je luistert. Er is nog geen native mobiele app, dus gebruik voorlopig de mobiele browser als je op je telefoon luistert.
+Houd je eigen lijst bij, één boek tegelijk, met de zin waar elk woord vandaan komt. In Lucerna bewaart het woordenboek elk woord met zijn zin, en de drie herhaalmodi vragen het later op. Duits is een van de talen met volledige AI-zinsanalyse in Lucerna, dus je kunt vragen waarom een werkwoord aan het einde van de zin staat, en krijgt een antwoord dat op precies die zin is gebaseerd. In de desktop-app licht het afspelen van het luisterboek elk woord uit terwijl het klinkt, zodat je de tekst kunt volgen terwijl je luistert. Als je op je telefoon luistert, installeer je hem op iPhone en iPad via de App Store, of je downloadt de Android APK direct.
 
 ---
 
