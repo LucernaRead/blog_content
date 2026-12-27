@@ -2,6 +2,7 @@
 title: "Apprendre une langue en écoutant : méthode, test et progression"
 excerpt: "Écouter marche quand on comprend presque tout. Un test de dix minutes trouve votre niveau, la boucle écoute-lecture-écoute garde les mots, et quatre étapes mènent aux vrais livres."
 publishedAt: "2026-12-03"
+updatedAt: "2026-12-26"
 draft: false
 cover: cover.jpg
 coverCredit: "Nainsukh, Music in the Night: Balwant Singh Listening to Music, 1748"
@@ -68,7 +69,7 @@ Entendre un mot n'est pas la même chose que le garder. Votre oreille rencontre 
 
 Enregistrez les expressions figées comme des unités entières. *Fare fuori* veut dire se débarrasser de quelqu'un. *Prendere in giro* veut dire se moquer. Si vous enregistrez *fare*, *fuori*, *prendere* et *giro* séparément, vous apprenez quatre mots et vous manquez les expressions elles-mêmes. C'est pareil dans toutes les langues : l'expression est l'unité, pas le mot à l'intérieur.
 
-Tenez votre propre liste, un livre à la fois, chaque mot avec la phrase d'où il vient. Dans Lucerna, le carnet de vocabulaire conserve chaque mot avec sa phrase, et les trois modes de révision vous l'interrogent ensuite. L'anglais, l'allemand et le français sont les trois langues couvertes par l'analyse de phrases par IA de Lucerna, donc dans ces langues vous pouvez demander à l'IA d'expliquer une phrase en contexte avec votre propre clé API. Dans les neuf autres langues, vous avez toujours la recherche dans le dictionnaire et l'enregistrement avec la phrase. Sur l'application de bureau, la lecture des livres audio surligne chaque mot au moment où il sonne, pour que vous puissiez suivre le texte en écoutant. Il n'y a pas encore d'application mobile native, donc pour l'instant utilisez le navigateur mobile quand vous écoutez sur votre téléphone.
+Tenez votre propre liste, un livre à la fois, chaque mot avec la phrase d'où il vient. Dans Lucerna, le carnet de vocabulaire conserve chaque mot avec sa phrase, et les trois modes de révision vous l'interrogent ensuite. L'anglais, l'allemand et le français sont les trois langues couvertes par l'analyse de phrases par IA de Lucerna, donc dans ces langues vous pouvez demander à l'IA d'expliquer une phrase en contexte avec votre propre clé API. Dans les neuf autres langues, vous avez toujours la recherche dans le dictionnaire et l'enregistrement avec la phrase. Sur l'application de bureau, la lecture des livres audio surligne chaque mot au moment où il sonne, pour que vous puissiez suivre le texte en écoutant. Pour écouter sur votre téléphone, récupérez-la sur l'App Store sur iPhone et iPad, ou téléchargez directement l'APK Android.
 
 ---
 

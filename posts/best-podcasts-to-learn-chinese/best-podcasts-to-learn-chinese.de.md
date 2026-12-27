@@ -2,6 +2,7 @@
 title: "Chinesisch lernen mit Podcasts: 10 Sendungen nach Niveau"
 excerpt: "Zehn Mandarin-Podcasts nach HSK-Niveau, mit Zehn-Minuten-Test, ehrlicher Angabe zu beendeten Sendungen und einer Hör-Lese-Schleife, die Wörter festigt."
 publishedAt: "2026-12-13"
+updatedAt: "2026-12-26"
 draft: false
 cover: cover.jpg
 coverCredit: "Liu Songnian, Listening to the Qin (Zither), 1150–after 1225 · Cleveland Museum of Art"
@@ -131,7 +132,7 @@ Lesen Sie dann das Transkript. Speichern Sie die verpassten Wörter als Schriftz
 
 Hören Sie dann noch einmal zu. Die Stellen, die Lärm waren, sollten jetzt Wörter sein. Sind sie immer noch Lärm, liegt die Folge über Ihrem Niveau. Gehen Sie eine Stufe tiefer und wiederholen Sie den Test nächsten Monat.
 
-Wo eine Sendung kein Transkript hat, braucht die Schleife einen Text von anderswo. Dort trägt das Lesen die Last. Importieren Sie ein Buch, das Ihnen gehört, als EPUB, PDF oder TXT, in [Lucerna](https://lucernaread.com/landing/blog/learn-chinese-by-reading). Speichern Sie die Wörter, denen Sie dort begegnen, mit Ihrem eigenen AI-Schlüssel für Übersetzung und Satzanalyse. Lucerna liefert keine Bücher und keinen Schlüssel. Sie bringen beides mit. Das kostenlose Konto hält 5 Bücher und 200 gespeicherte Wörter. Vereinfachtes und traditionelles Chinesisch gehören zu den 12 Sprachen mit tieferer Unterstützung unter 71 lesbaren Sprachen. Zwei ehrliche Grenzen gehören hierher. Es gibt noch keinen Anki-Export mit einem Klick und keine native mobile App. Die Webversion öffnet sich im Browser. Desktop-Versionen decken macOS, Windows und Linux ab.
+Wo eine Sendung kein Transkript hat, braucht die Schleife einen Text von anderswo. Dort trägt das Lesen die Last. Importieren Sie ein Buch, das Ihnen gehört, als EPUB, PDF oder TXT, in [Lucerna](https://lucernaread.com/landing/blog/learn-chinese-by-reading). Speichern Sie die Wörter, denen Sie dort begegnen, mit Ihrem eigenen AI-Schlüssel für Übersetzung und Satzanalyse. Lucerna liefert keine Bücher und keinen Schlüssel. Sie bringen beides mit. Das kostenlose Konto hält 5 Bücher und 200 gespeicherte Wörter. Vereinfachtes und traditionelles Chinesisch gehören zu den 12 Sprachen mit tieferer Unterstützung unter 71 lesbaren Sprachen. Eine ehrliche Grenze gehört hierher. Es gibt noch keinen Anki-Export mit einem Klick. Die Webversion öffnet sich im Browser, Desktopversionen decken macOS, Windows und Linux ab, und auf dem Handy gibt es die App im App Store für iPhone und iPad oder als Android-APK zum direkten Download.
 
 ---
 

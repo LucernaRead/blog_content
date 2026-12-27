@@ -2,6 +2,7 @@
 title: "Aprender italiano leyendo: cuatro trampas, una prueba y una rutina"
 excerpt: "Un método de lectura hecho para el italiano: cuatro trampas de la página, una prueba de diez minutos para elegir libro y una rutina que une la página con el sonido."
 publishedAt: "2026-11-19"
+updatedAt: "2026-12-26"
 draft: false
 cover: cover.jpg
 coverCredit: "Silvestro Lega, Romantic Reading, c. 1870"
@@ -107,7 +108,7 @@ Lleva tu propio diccionario. Una tarjeta por familia de palabras, con tu propia 
 
 Lee un poco, la mayoría de los días. Las formas verbales italianas y las palabras pequeñas que sostienen una frase se vuelven familiares con la repetición en intervalos cortos, y quince páginas por la noche superan un maratón de domingo que te deja demasiado cansado para abrir el libro el lunes. Quince a veinte minutos al día bastan. Terminar importa. Una lectura graduada que terminas te da todo el arco de una historia italiana de una vez, finales incluidos, y los finales son donde las formas verbales y el subjuntivo dejan de ser una tabla y empiezan a ser un hábito.
 
-Todavía no hay una aplicación móvil nativa, así que lee en el navegador del móvil cuando tengas unos minutos libres. Un capítulo en el tren cuenta igual que un capítulo en un escritorio. Cuando un libro terminado te resultó cómodo, prueba el siguiente peldaño antes de comprar nada. La escalera solo se sube de una prueba en una.
+En el móvil, descárgala desde la App Store en iPhone y iPad, o descarga directamente el Android APK, y lee cuando tengas unos minutos libres. Un capítulo en el tren cuenta igual que un capítulo en un escritorio. Cuando un libro terminado te resultó cómodo, prueba el siguiente peldaño antes de comprar nada. La escalera solo se sube de una prueba en una.
 
 No compres tres libros a la vez. Compra uno, pruébalo, termínalo, y deja que la prueba elija el siguiente. Una estantería de libros italianos sin leer no enseña nada. Un libro terminado enseña la forma del siguiente.
 

@@ -2,6 +2,7 @@
 title: "Livres audio en français pour débutants : écouter pour apprendre"
 excerpt: "Choisissez un livre audio en français à votre niveau, testez-le en dix minutes, utilisez une boucle écouter-lire-écouter pour transformer ce que vous entendez en mots qui restent."
 publishedAt: "2026-11-22"
+updatedAt: "2026-12-26"
 draft: false
 cover: cover.jpg
 coverCredit: "Pierre-Auguste Renoir, Luncheon of the Boating Party, 1880–1881 · The Phillips Collection"
@@ -114,7 +115,7 @@ Entendre un mot n'est pas la même chose que le garder. Les verbes français cha
 
 Gardez les expressions fixes comme des blocs entiers. *Avoir beau faire* veut dire faire quelque chose en vain. *Il s'agit de* veut dire il est question de. *Avoir l'habitude de* veut dire avoir l'habitude de. Si vous gardez *beau* et *s'agit* seuls, vous apprenez deux mots et vous ratez l'expression entièrement.
 
-Tenez votre propre liste, un livre à la fois, avec la phrase d'où chaque mot est venu. Dans Lucerna, le carnet de vocabulaire garde chaque mot avec sa phrase, et les trois modes de révision vous interrogent dessus plus tard. Sur l'application de bureau, la lecture du livre audio surligne chaque mot au moment où il sonne, donc vous pouvez suivre le texte en écoutant. Il n'y a pas encore d'application mobile native, donc pour l'instant utilisez le navigateur mobile quand vous écoutez sur votre téléphone.
+Tenez votre propre liste, un livre à la fois, avec la phrase d'où chaque mot est venu. Dans Lucerna, le carnet de vocabulaire garde chaque mot avec sa phrase, et les trois modes de révision vous interrogent dessus plus tard. Sur l'application de bureau, la lecture du livre audio surligne chaque mot au moment où il sonne, donc vous pouvez suivre le texte en écoutant. Quand vous écoutez sur votre téléphone, téléchargez-la depuis l'App Store sur iPhone et iPad, ou téléchargez directement l'Android APK.
 
 ---
 

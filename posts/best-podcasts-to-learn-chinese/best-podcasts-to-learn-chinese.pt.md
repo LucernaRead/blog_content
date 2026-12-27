@@ -2,6 +2,7 @@
 title: "Os melhores podcasts para aprender chinês por nível"
 excerpt: "Dez podcasts de mandarim por nível HSK, com um teste de dez minutos e um ciclo de ouvir, ler e ouvir de novo."
 publishedAt: "2026-12-13"
+updatedAt: "2026-12-26"
 draft: false
 cover: cover.jpg
 coverCredit: "Liu Songnian, Listening to the Qin (Zither), 1150–after 1225 · Cleveland Museum of Art"
@@ -131,7 +132,7 @@ Depois leia a transcrição. Salve as palavras que você perdeu como caracteres 
 
 Depois ouça de novo. Os lugares que eram ruído agora deveriam ser palavras. Se ainda forem ruído, o episódio está acima do seu nível. Desça um nível e repita o teste no mês que vem.
 
-Onde um programa não tem transcrição, o ciclo precisa de um texto de outro lugar. É aí que a leitura carrega o peso. Importe um livro seu, em EPUB, PDF ou TXT, para [Lucerna](https://lucernaread.com/landing/blog/learn-chinese-by-reading), e salve as palavras que encontrar lá com sua própria chave de IA para tradução e análise de frases. Lucerna não fornece livros, e não fornece a chave. Você traz os dois. A conta gratuita guarda 5 livros e 200 palavras salvas, e o chinês simplificado e o tradicional estão entre as 12 línguas com suporte mais profundo entre 71 línguas legíveis. Dois limites honestos cabem aqui. Ainda não há exportação para Anki com um clique, e não há aplicativo móvel nativo. A versão web abre num navegador, e as versões para desktop cobrem macOS, Windows e Linux.
+Onde um programa não tem transcrição, o ciclo precisa de um texto de outro lugar. É aí que a leitura carrega o peso. Importe um livro seu, em EPUB, PDF ou TXT, para [Lucerna](https://lucernaread.com/landing/blog/learn-chinese-by-reading), e salve as palavras que encontrar lá com sua própria chave de IA para tradução e análise de frases. Lucerna não fornece livros, e não fornece a chave. Você traz os dois. A conta gratuita guarda 5 livros e 200 palavras salvas, e o chinês simplificado e o tradicional estão entre as 12 línguas com suporte mais profundo entre 71 línguas legíveis. Um limite honesto cabe aqui. Ainda não há exportação para o Anki com um clique. A versão web abre num navegador, as versões para computador cobrem macOS, Windows e Linux, e no telefone, está disponível na App Store para iPhone e iPad ou como APK do Android para download direto.
 
 ---
 

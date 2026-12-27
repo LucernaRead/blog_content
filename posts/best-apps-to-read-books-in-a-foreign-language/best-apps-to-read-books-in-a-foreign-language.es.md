@@ -2,6 +2,7 @@
 title: "Las mejores apps para leer libros en otro idioma"
 excerpt: "Siete apps de lectura comparadas con una sola pregunta: ¿cuál se ajusta a los libros que realmente lees? Precios y límites revisados el 1 de diciembre de 2026."
 publishedAt: "2026-12-01"
+updatedAt: "2026-12-26"
 draft: false
 cover: cover.jpg
 coverCredit: "James Jebusa Shannon, Woman Reading a Book on a Beach, c. 1891–96 · Metropolitan Museum of Art"
@@ -35,7 +36,7 @@ Dos hábitos hacen que la prueba rinda de verdad. Guarda las frases enteras: *gi
 
 | App | Tus propios libros | Ayuda mientras lees | Audio | Palabras guardadas | Plataformas | Precio |
 | --- | --- | --- | --- | --- | --- | --- |
-| **Lucerna** | EPUB, PDF, TXT | Toca para traducir; análisis de frases con IA en inglés, alemán y francés | Sin audio integrado | Guardadas con la frase en la que aparecieron; aún sin exportar | Web, macOS, Windows, Linux | Gratis: 1 libro, 5 palabras sin registrarse; 5 libros, 200 palabras con cuenta gratuita |
+| **Lucerna** | EPUB, PDF, TXT, HTML; OCR para PDF escaneados | Toca para traducir; análisis de frases con IA en inglés, alemán y francés | Lectura de la página en voz alta (voz en la nube con Lucerna Cloud); en el escritorio, voces locales y audiolibros con resaltado palabra por palabra | Guardadas con la frase en la que aparecieron; aún sin exportar | Web, macOS, Windows, Linux, iPhone, iPad, Android (APK) | Gratis: 1 libro, 5 palabras sin registrarse; 5 libros, 200 palabras con cuenta gratuita; Lucerna Cloud $3 al mes o $30 al año |
 | **LingQ** | EPUB, PDF, web, vídeo | Toca para traducir; estado de las palabras en color | TTS y audio | Guardadas con la frase; repetición espaciada integrada | Web, iOS, Android | Gratis: 20 palabras, 5 importaciones; Premium 14,99 $ al mes o 119,99 $ al año |
 | **Readlang** | EPUB, TXT, web | Clic para traducir; explicaciones con IA | TTS | Tarjetas; exporta a Anki | Web, extensión de navegador | Gratis: 10 frases al día; Premium 6 $ al mes o 48 $ al año |
 | **Beelinguapp** | No, solo historias seleccionadas | Traducción en paralelo | Audio narrado, resaltado estilo karaoke | Glosario y tarjetas | iOS, Android | Gratis con anuncios; Premium 7,99 $ al mes o 49,90 $ al año |
@@ -51,7 +52,7 @@ Dos hábitos hacen que la prueba rinda de verdad. Guarda las frases enteras: *gi
 
 Lucerna es el lector para la gente que ya tiene libros. Traes tu propio EPUB, PDF o TXT, en cualquiera de los 71 idiomas que se pueden leer, y lo lees en la web o en el escritorio. La traducción y el análisis de frases funcionan con tu propia clave de LLM, de OpenAI, Anthropic, DeepSeek, Kimi, Groq, SiliconFlow o una interfaz compatible, o con un modelo local como Ollama, LM Studio o llama.cpp, sin conexión y gratis. La cuenta gratuita guarda 5 libros y 200 palabras, y se sincroniza entre dispositivos.
 
-El análisis de frases con IA cubre inglés, alemán y francés. En otros idiomas tienes la consulta del diccionario y palabras guardadas con su frase. No hay biblioteca integrada ni app de móvil. **Ideal para:** lectores con sus propios libros que quieren usar su propia clave de IA.
+El análisis de frases con IA cubre inglés, alemán y francés. En otros idiomas tienes la consulta del diccionario y palabras guardadas con su frase. Hay una biblioteca integrada de Project Gutenberg, aunque traer tus propios libros sigue siendo la vía principal, y en el móvil puedes obtener Lucerna en la App Store para iPhone y iPad o descargar directamente el APK de Android. **Ideal para:** lectores con sus propios libros que quieren usar su propia clave de IA.
 
 ### LingQ
 
@@ -115,7 +116,7 @@ Entre el lector de pago más barato y el más caro de aquí hay unos 80 $ al añ
 
 Lucerna no hace todo lo de esta lista, y las carencias son concretas.
 
-No tiene app nativa de móvil; en el teléfono lees en el navegador móvil. Todavía no exporta a Anki ni a CSV, así que las palabras que guardas se quedan en Lucerna. El análisis de frases con IA cubre solo inglés, alemán y francés; en otros idiomas tienes la consulta del diccionario y palabras guardadas con su frase. No colorea las palabras según lo bien que las conoces de un libro a otro, y no tiene biblioteca integrada, porque los libros los traes tú.
+En el móvil puedes obtener Lucerna en la App Store para iPhone y iPad o descargar directamente el APK de Android. Todavía no exporta a Anki ni a CSV, así que las palabras que guardas se quedan en Lucerna. El análisis de frases con IA cubre solo inglés, alemán y francés; en otros idiomas tienes la consulta del diccionario y palabras guardadas con su frase. No colorea las palabras según lo bien que las conoces de un libro a otro, y sí tiene una biblioteca integrada de Project Gutenberg, aunque traer tus propios libros sigue siendo la vía principal.
 
 Si alguno de esos puntos es lo que más necesitas, elige la app que lo tenga. LingQ sigue el estado de las palabras de un libro a otro. Readlang exporta a Anki. Beelinguapp está hecha para el móvil. Un lector que se ajuste a tu hábito vale más que un lector con la lista de funciones más larga.
 
@@ -133,7 +134,7 @@ Cualquier lector de aquí que acepte EPUB importa también manga en EPUB, pero l
 
 ### ¿Qué app es mejor si solo leo en el móvil?
 
-Beelinguapp está hecha para el móvil, y LingQ tiene apps de móvil de verdad con estudio sin conexión en Premium. Lucerna funciona en un navegador móvil pero no tiene app nativa, y Lute es un lector autoalojado para el ordenador.
+Beelinguapp está hecha para el móvil, y LingQ tiene apps de móvil de verdad con estudio sin conexión en Premium. Lucerna está en iPhone y iPad a través de la App Store, con un APK de Android para descargar directamente, y Lute es un lector autoalojado para el ordenador.
 
 ### ¿Y si mi idioma no es inglés, alemán ni francés?
 

@@ -2,6 +2,7 @@
 title: "德語有聲書入門：邊聽邊學"
 excerpt: "先花十分鐘試聽，判斷一本有聲書合不合你的水平，再用聽—讀—聽三遍法，把聽到的詞留下來。"
 publishedAt: "2026-11-23"
+updatedAt: "2026-12-26"
 draft: false
 cover: cover.jpg
 coverCredit: "Adolph Menzel, Flute Concert of Frederick the Great at Sanssouci, 1850–1852 · Alte Nationalgalerie, Berlin"
@@ -114,7 +115,7 @@ category: "lists"
 
 ==一個動詞只存一條，不管耳朵遇到的是哪個樣子。==
 
-每本書單獨記一張表，每個詞帶上它出自的句子。在 Lucerna 裡，生詞本把每個詞和它的句子存在一起，三種複習模式以後會考你。德語是 Lucerna 提供完整 AI 句分析的語言之一，你可以問為什麼動詞在句末，答案就根據這句本身給出。桌面應用裡，有聲書播放時會逐詞高亮，你可以邊聽邊跟讀文本。還沒有原生手機應用，手機上聽的時候先用手機瀏覽器。
+每本書單獨記一張表，每個詞帶上它出自的句子。在 Lucerna 裡，生詞本把每個詞和它的句子存在一起，三種複習模式以後會考你。德語是 Lucerna 提供完整 AI 句分析的語言之一，你可以問為什麼動詞在句末，答案就根據這句本身給出。桌面應用裡，有聲書播放時會逐詞高亮，你可以邊聽邊跟讀文本。在手機上聽，iPhone 和 iPad 去 App Store 下載，或直接下載 Android APK。
 
 ---
 

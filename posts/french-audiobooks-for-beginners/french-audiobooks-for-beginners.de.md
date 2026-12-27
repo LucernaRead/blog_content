@@ -2,6 +2,7 @@
 title: "Französische Hörbücher für Anfänger: Hören und dabei lernen"
 excerpt: "Wähle ein französisches Hörbuch auf deinem Niveau, teste es in zehn Minuten und nutze eine Hör-Lese-Hör-Schleife, damit Gehörtes zu Wörtern wird, die bleiben."
 publishedAt: "2026-11-22"
+updatedAt: "2026-12-26"
 draft: false
 cover: cover.jpg
 coverCredit: "Pierre-Auguste Renoir, Luncheon of the Boating Party, 1880–1881 · The Phillips Collection"
@@ -114,7 +115,7 @@ Ein Wort zu hören ist nicht dasselbe, wie es zu behalten. Französische Verben 
 
 Speichere feste Wendungen als ganze Einheiten. *Avoir beau faire* heißt, etwas vergeblich zu tun. *Il s'agit de* heißt, es geht um. *Avoir l'habitude de* heißt, gewöhnt zu sein. Wenn du *beau* und *s'agit* einzeln speicherst, lernst du zwei Wörter und verpasst die Wendung ganz.
 
-Führ deine eigene Liste, ein Buch nach dem anderen, mit dem Satz, aus dem jedes Wort kam. In Lucerna speichert das Vokabelbuch jedes Wort mit seinem Satz, und die drei Wiederholungsmodi fragen dich später danach. In der Desktop-App hebt die Hörbuchwiedergabe jedes Wort hervor, während es klingt, so dass du dem Text beim Hören folgen kannst. Es gibt noch keine native mobile App, also nutze vorerst den mobilen Browser, wenn du auf dem Handy hörst.
+Führ deine eigene Liste, ein Buch nach dem anderen, mit dem Satz, aus dem jedes Wort kam. In Lucerna speichert das Vokabelbuch jedes Wort mit seinem Satz, und die drei Wiederholungsmodi fragen dich später danach. In der Desktop-App hebt die Hörbuchwiedergabe jedes Wort hervor, während es klingt, so dass du dem Text beim Hören folgen kannst. Wenn du auf dem Handy hörst, lade sie auf iPhone und iPad aus dem App Store oder lade die Android APK direkt herunter.
 
 ---
 

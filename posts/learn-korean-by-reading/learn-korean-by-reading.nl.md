@@ -2,6 +2,7 @@
 title: "Koreaans leren door te lezen: vier valkuilen, een test, een routine"
 excerpt: "Een leesmethode die past bij het Koreaans zelf: vier valkuilen op de pagina, een test van tien minuten en een routine die lezen met luisteren verbindt."
 publishedAt: "2026-11-20"
+updatedAt: "2026-12-26"
 draft: false
 cover: cover.jpg
 coverCredit: "Yi Taek-gyun, Books and Scholars' Accoutrements, late 1800s · Cleveland Museum of Art"
@@ -113,7 +114,7 @@ Houd je eigen woordenboek bij. Eén kaart per woordfamilie, met een eigen voorbe
 
 Lees een beetje, op de meeste dagen. Koreaanse partikels en werkwoordsuitgangen worden vertrouwd door herhaling met korte tussenpozen, en vijftien pagina's op een avond zijn beter dan een zondagsmarathon die je maandag te moe maakt om het boek te openen. Vijftien tot twintig minuten per dag is genoeg. Afmaken telt. Een graded reader die je afmaakt, geeft je de hele boog van een Koreaans verhaal in één keer, eindes inbegrepen, en eindes zijn de plek waar de werkwoordsvormen en beleefdheidsniveaus ophouden een tabel te zijn en een gewoonte worden.
 
-Er is nog geen native mobiele app, dus lees je in vrije minuten in de mobiele browser. Een hoofdstuk in de trein telt evenveel als een hoofdstuk aan je bureau. Als een afgemaakt boek comfortabel voelde, probeer je het volgende niveau uit voordat je iets koopt. Je hoeft de ladder maar trede voor trede te beklimmen.
+Op je telefoon installeer je hem op iPhone en iPad via de App Store, of je downloadt de Android APK direct, en lees je in vrije minuten. Een hoofdstuk in de trein telt evenveel als een hoofdstuk aan je bureau. Als een afgemaakt boek comfortabel voelde, probeer je het volgende niveau uit voordat je iets koopt. Je hoeft de ladder maar trede voor trede te beklimmen.
 
 Koop niet drie boeken tegelijk. Koop er één, probeer het uit, maak het af, en laat de test het volgende kiezen. Een plank met ongelezen Koreaanse boeken leert niets; een afgemaakt boek leert de vorm van het volgende.
 

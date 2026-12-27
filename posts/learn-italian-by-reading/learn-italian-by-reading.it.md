@@ -2,6 +2,7 @@
 title: "Imparare l'italiano leggendo"
 excerpt: "Un metodo di lettura costruito sull'italiano stesso: quattro trappole della pagina, una prova di dieci minuti e una routine che unisce pagina e suono."
 publishedAt: "2026-11-19"
+updatedAt: "2026-12-26"
 draft: false
 cover: cover.jpg
 coverCredit: "Silvestro Lega, Romantic Reading, c. 1870"
@@ -107,7 +108,7 @@ Tieni il tuo dizionario. Una scheda per famiglia di parole, con la tua frase di 
 
 Leggi poco, quasi ogni giorno. Le forme verbali italiane e le paroline che portano una frase diventano familiari con la ripetizione a brevi intervalli, e quindici pagine ogni sera battono una maratona domenicale che ti lascia troppo stanco per aprire il libro il lunedì. Quindici o venti minuti al giorno bastano. Finire conta. Un graded reader che finisci ti dà una volta sola l'arco intero di una storia italiana, finali inclusi, e i finali sono dove le forme verbali e il congiuntivo smettono di essere una tabella e cominciano a essere un'abitudine.
 
-Non c'è ancora un'app mobile nativa, quindi leggi nel browser del telefono quando hai minuti liberi. Un capitolo sul treno vale quanto un capitolo alla scrivania. Quando un libro finito è stato comodo, assaggia il gradino dopo prima di comprare qualcosa. La scala va salita un test alla volta.
+Sul telefono, scaricala dall'App Store su iPhone e iPad, oppure scarica direttamente l'Android APK, e leggi quando hai minuti liberi. Un capitolo sul treno vale quanto un capitolo alla scrivania. Quando un libro finito è stato comodo, assaggia il gradino dopo prima di comprare qualcosa. La scala va salita un test alla volta.
 
 Non comprare tre libri in una volta. Comprane uno, assaggialo, finiscilo, e lascia che il test scelga il prossimo. Uno scaffale di libri italiani non letti non insegna niente. Un libro finito insegna la forma del prossimo.
 

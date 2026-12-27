@@ -2,6 +2,7 @@
 title: "學法語最好的播客：按水平選的 10 檔"
 excerpt: "10 檔仍在更新的法語播客，按水平分級，附十分鐘水平測試與聽讀聽循環，把一集變成記得住的詞。"
 publishedAt: "2026-12-06"
+updatedAt: "2026-12-26"
 draft: false
 cover: cover.jpg
 coverCredit: "Pierre-Auguste Renoir, Dance at Le Moulin de la Galette, 1876 · Musée d'Orsay"
@@ -152,7 +153,7 @@ category: "lists"
 
 一檔節目永遠不會告訴你，下一集是不是比上一集難。只有測試能告訴你。
 
-關於 Lucerna，有兩個限度要明說。還沒有原生行動應用，所以在手機上先用手機瀏覽器讀。也沒有 Anki 匯出，存下來的詞只能留在 Lucerna 自己的複習系統裡，帶不出去。匯入自己的播客音訊再自動對齊文字稿也不是 Lucerna 宣稱的功能，所以把文字稿當文本讀就好。
+關於 Lucerna，有一個限度要明說。沒有 Anki 匯出，存下來的詞只能留在 Lucerna 自己的複習系統裡，帶不出去。手機上用，iPhone 和 iPad 從 App Store 下載，Android 直接下載 APK。匯入自己的播客音訊再自動對齊文字稿也不是 Lucerna 宣稱的功能，所以把文字稿當文本讀就好。
 
 免費的東西別花錢買。這份榜單裡的 10 檔節目聽起來都免費，其中 4 檔還免費提供文字稿。先免費聽一個月，再看十分鐘測試怎麼說，然後再決定要不要為播客課程或文字稿訂閱花錢。
 

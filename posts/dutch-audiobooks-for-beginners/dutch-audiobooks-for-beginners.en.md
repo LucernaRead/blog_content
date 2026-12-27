@@ -2,6 +2,7 @@
 title: "Dutch Audiobooks for Beginners: How to Listen and Learn"
 excerpt: "Pick a Dutch audiobook at your level, test it in ten minutes, and use a listen-read-listen loop to turn what you hear into words you keep."
 publishedAt: "2026-11-25"
+updatedAt: "2026-12-26"
 draft: false
 cover: cover.jpg
 coverCredit: "Frans Hals, The Lute Player, c. 1623–24 · Louvre"
@@ -117,7 +118,7 @@ Save a separable verb whole, too. *Opstaan* is one item, with its split halves a
 
 ==One verb, one entry, whatever shape your ear meets.==
 
-Keep your own list, one book at a time, with the sentence each word came from. Sort it into five piles as you go. Words you have never seen, words you have met once, words you are learning, words you recognise, and words you know. The piles are the measure. When the "know" pile grows and the "never seen" pile shrinks from one book to the next, you are improving. In Lucerna, the vocabulary book stores each word with its sentence, and the three review modes quiz you on it later. One honest limit: Lucerna's AI sentence analysis currently covers English, German, and French, so for Dutch you work with dictionary lookups and the vocabulary book, not AI grammar breakdowns. On the desktop app, audiobook playback highlights each word as it sounds, so you can follow the text while you listen. There is no native mobile app yet, so for now use the mobile browser when you listen on your phone.
+Keep your own list, one book at a time, with the sentence each word came from. Sort it into five piles as you go. Words you have never seen, words you have met once, words you are learning, words you recognise, and words you know. The piles are the measure. When the "know" pile grows and the "never seen" pile shrinks from one book to the next, you are improving. In Lucerna, the vocabulary book stores each word with its sentence, and the three review modes quiz you on it later. One honest limit: Lucerna's AI sentence analysis currently covers English, German, and French, so for Dutch you work with dictionary lookups and the vocabulary book, not AI grammar breakdowns. On the desktop app, audiobook playback highlights each word as it sounds, so you can follow the text while you listen. To listen on your phone, get it from the App Store on iPhone and iPad, or download the Android APK directly.
 
 ---
 

@@ -2,6 +2,7 @@
 title: "English Audiobooks for Beginners: How to Listen and Learn"
 excerpt: "Pick an English audiobook at your level, test it in ten minutes, and use a listen-read-listen loop to turn what you hear into words you keep."
 publishedAt: "2026-12-02"
+updatedAt: "2026-12-26"
 draft: false
 cover: cover.jpg
 coverCredit: "Lawrence Alma-Tadema, A Reading from Homer, 1885 · Philadelphia Museum of Art"
@@ -112,7 +113,7 @@ Hearing a word is not the same as keeping it. English verbs change shape constan
 
 Save fixed phrases as whole items. *By the way* means incidentally. *On the other hand* means from the other side of the question. *As a matter of fact* means actually. If you save *way*, *hand*, and *matter* on their own, you learn three words and miss the phrases entirely.
 
-Keep your own list, one book at a time, with the sentence each word came from. In Lucerna, the vocabulary book stores each word with its sentence, and the three review modes quiz you on it later. English is one of the three languages Lucerna's AI sentence analysis covers, alongside German and French, so you can ask the AI to explain a sentence in context with your own API key. On the desktop app, audiobook playback highlights each word as it sounds, so you can follow the text while you listen. There is no native mobile app yet, so for now use the mobile browser when you listen on your phone.
+Keep your own list, one book at a time, with the sentence each word came from. In Lucerna, the vocabulary book stores each word with its sentence, and the three review modes quiz you on it later. English is one of the three languages Lucerna's AI sentence analysis covers, alongside German and French, so you can ask the AI to explain a sentence in context with your own API key. On the desktop app, audiobook playback highlights each word as it sounds, so you can follow the text while you listen. To listen on your phone, get it from the App Store on iPhone and iPad, or download the Android APK directly.
 
 ---
 

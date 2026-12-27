@@ -2,6 +2,7 @@
 title: "中国語ポッドキャスト10選：レベル別"
 excerpt: "HSKレベル別に中国語ポッドキャストを10本紹介。10分テスト、配信終了番組の見分け方、単語が残る聞く・読む・聞く循環も解説します。"
 publishedAt: "2026-12-13"
+updatedAt: "2026-12-26"
 draft: false
 cover: cover.jpg
 coverCredit: "Liu Songnian, Listening to the Qin (Zither), 1150–after 1225 · Cleveland Museum of Art"
@@ -131,7 +132,7 @@ maayot の **Learn Chinese with Beginner Stories** は、英語から離れる�
 
 そしてもう一度聞きます。雑音だった場所が単語になっているはずです。まだ雑音なら、そのエピソードはレベルより上です。一つ下げて、来月テストを繰り返してください。
 
-文字起こしのない番組では、循環に別の場所からのテキストが必要です。そこで読むことが荷を担います。所有する本を EPUB、PDF、TXT で [Lucerna](https://lucernaread.com/landing/blog/learn-chinese-by-reading) に取り込み、自分の AI キーで翻訳と文の分析を行いながら、出会った単語を保存してください。Lucerna は本を提供せず、キーも提供しません。どちらも自分で持ち込みます。無料アカウントは5冊と保存単語200語までで、簡体字と繁体字の中国語は、読める71言語のうち手厚い支援のある12言語に入ります。正直な限界が二つあります。Anki へのワンクリック書き出しはまだなく、ネイティブのモバイルアプリもありません。ウェブ版はブラウザで開き、デスクトップ版は macOS、Windows、Linux に対応します。
+文字起こしのない番組では、循環に別の場所からのテキストが必要です。そこで読むことが荷を担います。所有する本を EPUB、PDF、TXT で [Lucerna](https://lucernaread.com/landing/blog/learn-chinese-by-reading) に取り込み、自分の AI キーで翻訳と文の分析を行いながら、出会った単語を保存してください。Lucerna は本を提供せず、キーも提供しません。どちらも自分で持ち込みます。無料アカウントは5冊と保存単語200語までで、簡体字と繁体字の中国語は、読める71言語のうち手厚い支援のある12言語に入ります。正直な限界を一つ書いておく。Ankiへのワンクリック書き出しはまだない。ウェブ版はブラウザで開き、デスクトップ版はmacOS、Windows、Linuxに対応し、スマホではApp StoreからiPhoneとiPad向けのアプリを入手するか、Android APKを直接ダウンロードできる。
 
 ---
 

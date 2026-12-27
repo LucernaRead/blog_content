@@ -2,6 +2,7 @@
 title: "西班牙语有声书入门：先听，再读，留住生词"
 excerpt: "按级别挑一本西班牙语有声书，十分钟试听定级，再用听-读-听三遍法把听到的词留下来。"
 publishedAt: "2026-11-21"
+updatedAt: "2026-12-26"
 draft: false
 cover: cover.jpg
 coverCredit: "Ferdinand Keller, Scheherazade und Sultan Schariar, 1880"
@@ -98,7 +99,7 @@ category: "lists"
 
 固定搭配要整条存，不要拆成单个词。*Darse cuenta de* 是意识到。*Echar de menos* 是想念某人。只存 *cuenta* 和 *menos*，你学会两个词，却错过了整个搭配。
 
-自己留一张表，一本书一张，词后面跟它出自的那句话。Lucerna 的生词本就是这样存的：词带着原句，三种复习模式以后再考你。桌面版播有声书时会逐词高亮，边听边跟文本很方便。暂时还没有原生手机应用，手机上先用浏览器读。
+自己留一张表，一本书一张，词后面跟它出自的那句话。Lucerna 的生词本就是这样存的：词带着原句，三种复习模式以后再考你。桌面版播有声书时会逐词高亮，边听边跟文本很方便。在手机上听，iPhone 和 iPad 去 App Store 下载，或直接下载 Android APK。
 
 ---
 

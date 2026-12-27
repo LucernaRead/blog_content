@@ -2,6 +2,7 @@
 title: "Aprender coreano leyendo: cuatro trampas, una prueba y una rutina"
 excerpt: "Un método de lectura adaptado al coreano mismo: cuatro trampas de la página, una prueba de diez minutos y una rutina que une lectura y escucha."
 publishedAt: "2026-11-20"
+updatedAt: "2026-12-26"
 draft: false
 cover: cover.jpg
 coverCredit: "Yi Taek-gyun, Books and Scholars' Accoutrements, late 1800s · Cleveland Museum of Art"
@@ -113,7 +114,7 @@ Se lleva el propio diccionario. Una tarjeta por familia de palabras, con su prop
 
 Se lee un poco, la mayoría de los días. Las partículas y las terminaciones verbales coreanas se vuelven familiares por repetición a intervalos cortos, y quince páginas una noche valen más que un maratón de domingo que deja demasiado cansado para abrir el libro el lunes. Quince a veinte minutos al día bastan. Terminar cuenta. Un lector graduado terminado da el arco completo de una historia coreana de una vez, finales incluidos, y los finales son el lugar donde las formas verbales y los niveles de cortesía dejan de ser una tabla y se convierten en hábito.
 
-Todavía no hay aplicación móvil nativa, así que se lee en el navegador móvil en los minutos libres. Un capítulo en el tren vale tanto como un capítulo en el escritorio. Cuando un libro terminado se sintió cómodo, se prueba el nivel siguiente antes de comprar. Basta subir la escalera peldaño a peldaño.
+En el móvil, se descarga desde la App Store en iPhone y iPad, o se descarga directamente el Android APK, y se lee en los minutos libres. Un capítulo en el tren vale tanto como un capítulo en el escritorio. Cuando un libro terminado se sintió cómodo, se prueba el nivel siguiente antes de comprar. Basta subir la escalera peldaño a peldaño.
 
 No se compran tres libros de una vez. Se compra uno, se prueba, se termina, y la prueba elige el siguiente. Una estantería de libros coreanos sin leer no enseña nada; un libro terminado enseña la forma del siguiente.
 

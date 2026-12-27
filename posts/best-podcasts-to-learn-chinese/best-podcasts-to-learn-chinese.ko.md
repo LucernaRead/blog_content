@@ -2,6 +2,7 @@
 title: "중국어 팟캐스트 10선: 수준별 추천"
 excerpt: "HSK 수준별로 중국어 팟캐스트 10개를 골랐습니다. 10분 테스트, 종료된 프로그램 확인법, 단어가 남는 듣기·읽기·듣기 순환까지 담았습니다."
 publishedAt: "2026-12-13"
+updatedAt: "2026-12-26"
 draft: false
 cover: cover.jpg
 coverCredit: "Liu Songnian, Listening to the Qin (Zither), 1150–after 1225 · Cleveland Museum of Art"
@@ -131,7 +132,7 @@ maayot의 **Learn Chinese with Beginner Stories**는 영어에서 벗어나는 �
 
 그리고 다시 들으세요. 소음이던 곳이 단어가 돼 있어야 합니다. 여전히 소음이면 그 회차는 수준보다 위입니다. 한 단계 내리고 다음 달에 테스트를 반복하세요.
 
-대본이 없는 프로그램에서는 순환에 다른 곳의 텍스트가 필요합니다. 그때 읽기가 짐을 맡습니다. 소유한 책을 EPUB, PDF, TXT로 [Lucerna](https://lucernaread.com/landing/blog/learn-chinese-by-reading)에 가져오고, 자기 AI 키로 번역과 문장 분석을 하며 만난 단어를 저장하세요. Lucerna는 책을 제공하지 않고 키도 제공하지 않습니다. 둘 다 직접 가져옵니다. 무료 계정은 책 5권과 저장 단어 200개까지이고, 간체자와 번체자 중국어는 읽을 수 있는 71개 언어 중 더 깊은 지원이 있는 12개 언어에 듭니다. 솔직한 한계 두 가지가 여기 속합니다. 아직 원클릭 Anki 내보내기가 없고, 네이티브 모바일 앱도 없습니다. 웹 버전은 브라우저에서 열리고, 데스크톱 버전은 macOS, Windows, Linux를 지원합니다.
+대본이 없는 프로그램에서는 순환에 다른 곳의 텍스트가 필요합니다. 그때 읽기가 짐을 맡습니다. 소유한 책을 EPUB, PDF, TXT로 [Lucerna](https://lucernaread.com/landing/blog/learn-chinese-by-reading)에 가져오고, 자기 AI 키로 번역과 문장 분석을 하며 만난 단어를 저장하세요. Lucerna는 책을 제공하지 않고 키도 제공하지 않습니다. 둘 다 직접 가져옵니다. 무료 계정은 책 5권과 저장 단어 200개까지이고, 간체자와 번체자 중국어는 읽을 수 있는 71개 언어 중 더 깊은 지원이 있는 12개 언어에 듭니다. 솔직한 한계 한 가지가 여기 속한다. 아직 원클릭 Anki 내보내기는 없다. 웹 버전은 브라우저에서 열리고, 데스크톱 버전은 macOS, Windows, Linux를 지원하며, 휴대폰에서는 App Store에서 iPhone과 iPad용 앱을 받거나 Android APK를 직접 내려받을 수 있다.
 
 ---
 

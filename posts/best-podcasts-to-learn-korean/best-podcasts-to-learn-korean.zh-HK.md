@@ -2,6 +2,7 @@
 title: "學韓語Podcast：按等級選十檔"
 excerpt: "十檔韓語Podcast按TOPIK等級排好，附十分鐘自測、哪些已停更的實話，還有聽讀聽一輪把一集變成生詞的方法。"
 publishedAt: "2026-12-11"
+updatedAt: "2026-12-26"
 draft: false
 cover: cover.jpg
 coverCredit: "Shin Yun-bok, Throwing Arrows into a Pot under the Trees (Imhatuho)"
@@ -127,7 +128,7 @@ category: "lists"
 
 再聽一遍。剛才還是噪音的地方，現在應該是詞了。如果還是噪音，這一集高過你的等級。降一檔，下個月再測。
 
-節目沒有逐字稿時，這套循環需要別處的文本。這時靠閱讀補上。把你自己的一本書以EPUB、PDF或TXT匯入[Lucerna](https://lucernaread.com/landing/blog/learn-korean-by-reading)，用你自己的AI key做翻譯和句子分析，存下遇到的詞。Lucerna不提供書，也不提供key，兩樣都由你帶來。免費帳號可放5本書、存200個生詞。兩個實在的限制寫在這裡。目前沒有一鍵匯出Anki，也沒有原生手機應用。網頁版在瀏覽器裡打開，桌面版支援macOS、Windows和Linux。
+節目沒有逐字稿時，這套循環需要別處的文本。這時靠閱讀補上。把你自己的一本書以EPUB、PDF或TXT匯入[Lucerna](https://lucernaread.com/landing/blog/learn-korean-by-reading)，用你自己的AI key做翻譯和句子分析，存下遇到的詞。Lucerna不提供書，也不提供key，兩樣都由你帶來。免費帳號可放5本書、存200個生詞。一個實在的限制寫在這裡。目前沒有一鍵匯出Anki。網頁版在瀏覽器裡打開，桌面版支援macOS、Windows和Linux，手機上可在App Store下載iPhone和iPad版，或直接下載Android APK。
 
 ---
 

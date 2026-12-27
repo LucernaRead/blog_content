@@ -2,6 +2,7 @@
 title: "Italiaans leren door te lezen"
 excerpt: "Een leesmethode op maat van het Italiaans zelf: vier valkuilen op de bladzijde, een test van tien minuten en een routine die lezen koppelt aan luisteren."
 publishedAt: "2026-11-19"
+updatedAt: "2026-12-26"
 draft: false
 cover: cover.jpg
 coverCredit: "Silvestro Lega, Romantic Reading, c. 1870"
@@ -107,7 +108,7 @@ Houd je eigen woordenboek bij. Eén kaart per woordfamilie, met je eigen voorbee
 
 Lees een beetje, de meeste dagen. Italiaanse werkwoordsvormen en de kleine woorden die een zin dragen, worden vertrouwd door herhaling met korte tussenpozen, en vijftien bladzijden per avond verslaan een zondagmarathon die je maandag te moe maakt om het boek te openen. Vijftien tot twintig minuten per dag is genoeg. Uitlezen telt. Een graded reader die je uitleest, geeft je één keer de hele boog van een Italiaans verhaal, einde inbegrepen, en eindes zijn waar de werkwoordsvormen en de aanvoegende wijs ophouden een tabel te zijn en een gewoonte beginnen te worden.
 
-Er is nog geen eigen mobiele app, dus lees in de mobiele browser als je vrije minuten hebt. Een hoofdstuk in de trein telt even zwaar als een hoofdstuk aan een bureau. Als een uitgelezen boek prettig voelde, proef dan de volgende trede voor je iets koopt. De ladder hoeft maar één test tegelijk te worden beklommen.
+Op je telefoon installeer je hem op iPhone en iPad via de App Store, of je downloadt de Android APK direct, en lees je als je vrije minuten hebt. Een hoofdstuk in de trein telt even zwaar als een hoofdstuk aan een bureau. Als een uitgelezen boek prettig voelde, proef dan de volgende trede voor je iets koopt. De ladder hoeft maar één test tegelijk te worden beklommen.
 
 Koop geen drie boeken tegelijk. Koop er één, proef het, lees het uit, en laat de test het volgende kiezen. Een plank vol ongelezen Italiaanse boeken leert niets. Eén uitgelezen boek leert de vorm van het volgende.
 

@@ -2,6 +2,7 @@
 title: "Aprender japonês com podcasts: 10 programas por nível"
 excerpt: "Dez podcasts japoneses que ainda publicam, por nível JLPT, com um teste de dez minutos e um ciclo ouvir-ler-ouvir que transforma um episódio em palavras que ficam."
 publishedAt: "2026-12-10"
+updatedAt: "2026-12-26"
 draft: false
 cover: cover.jpg
 coverCredit: "Katsushika Hokusai, Woman Reading a Letter, Edo period · Cincinnati Art Museum"
@@ -159,7 +160,7 @@ Ouvir sozinho não vai ensinar você a falar. Entender *ki ni naru* não é o me
 
 Um podcast nunca lhe diz que é difícil demais para você. O teste de dez minutos é o seu sinal de dificuldade. Use-o.
 
-E dois limites honestos da ferramenta neste artigo. O Lucerna ainda não tem aplicativo móvel nativo, e não tem exportação para o Anki. Se quiser suas palavras guardadas no Anki, você as exportará à mão por enquanto. Ele também não vai marcar as palavras como conhecidas enquanto você vira a página; esse passo continua manual. E não pague pelo que é grátis. Os dez programas acima não custam nada para ouvir. O dinheiro está nas transcrições: Slow Japanese, Miku Real Japanese e Easy Japanese mantêm suas transcrições completas ou notas atrás de uma assinatura, enquanto Noriko, Tomo e YUYU no YouTube as dão de graça.
+E um limite honesto da ferramenta neste artigo. O Lucerna não tem exportação para o Anki. Se quiser suas palavras guardadas no Anki, você as exportará à mão por enquanto. No celular, baixe na App Store para iPhone e iPad, ou baixe o APK do Android diretamente. Ele também não vai marcar as palavras como conhecidas enquanto você vira a página; esse passo continua manual. E não pague pelo que é grátis. Os dez programas acima não custam nada para ouvir. O dinheiro está nas transcrições: Slow Japanese, Miku Real Japanese e Easy Japanese mantêm suas transcrições completas ou notas atrás de uma assinatura, enquanto Noriko, Tomo e YUYU no YouTube as dão de graça.
 
 Se quiser o lado da leitura do mesmo hábito, comece com [best Japanese audiobooks for beginners](https://lucernaread.com/landing/blog/japanese-audiobooks-for-beginners) e [learn Japanese by reading](https://lucernaread.com/landing/blog/learn-japanese-by-reading). Para os livros por trás dos podcasts, veja [Japanese books for beginners](https://lucernaread.com/landing/blog/japanese-books-for-beginners) e [short stories in Japanese for beginners](https://lucernaread.com/landing/blog/short-stories-in-japanese-for-beginners). O método de escuta deste artigo segue [learn a language by listening](https://lucernaread.com/landing/blog/learn-a-language-by-listening).
 

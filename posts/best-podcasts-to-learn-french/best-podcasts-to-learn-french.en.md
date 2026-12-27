@@ -2,6 +2,7 @@
 title: "Best Podcasts to Learn French: 10 Shows by Level"
 excerpt: "Ten French podcasts that still publish, sorted by level, with a ten-minute test for your level and a listen-read-listen loop that turns one episode into words that stick."
 publishedAt: "2026-12-06"
+updatedAt: "2026-12-26"
 draft: false
 cover: cover.jpg
 coverCredit: "Pierre-Auguste Renoir, Dance at Le Moulin de la Galette, 1876 · Musée d'Orsay"
@@ -152,7 +153,7 @@ Listening alone will not teach you to speak. Pair any show in this list with rea
 
 A show never tells you whether its next episode is harder than its last. Only the test can tell you that.
 
-Two limits belong to Lucerna, stated plainly. There is no native mobile app yet, so on a phone you read in the mobile browser. And there is no Anki export, so the words you save live in Lucerna's own review system and cannot be carried elsewhere. Importing your own podcast audio and having it aligned to the transcript automatically is also not a feature Lucerna states, so treat the transcript as text you read.
+One limit belongs to Lucerna, stated plainly. There is no Anki export, so the words you save live in Lucerna's own review system and cannot be carried elsewhere. On a phone, get it from the App Store on iPhone and iPad, or download the Android APK directly. Importing your own podcast audio and having it aligned to the transcript automatically is also not a feature Lucerna states, so treat the transcript as text you read.
 
 Do not pay for what is free. All ten shows in this list are free to listen to, and four of them publish free transcripts as well. Before you pay for a podcast course or a transcript subscription, try the free shows above for a month and see what the ten-minute test says.
 

@@ -2,6 +2,7 @@
 title: "Los mejores pódcasts para aprender alemán: 10 programas por nivel"
 excerpt: "Diez pódcasts de alemán que siguen publicándose, ordenados por nivel, con una prueba de diez minutos y un ciclo de escuchar-leer-escuchar."
 publishedAt: "2026-12-07"
+updatedAt: "2026-12-26"
 draft: false
 cover: cover.jpg
 coverCredit: "Wilhelm Leibl, The Village Politicians, 1877 · Wallraf–Richartz Museum, Cologne"
@@ -152,7 +153,7 @@ Escuchar solo no te enseñará a hablar. Combina cualquier programa de esta list
 
 Un programa nunca te dice si su próximo episodio es más difícil que el anterior. Solo la prueba puede decírtelo.
 
-Dos límites pertenecen a Lucerna, dichos con franqueza. Todavía no hay aplicación móvil nativa, así que en el teléfono se lee por ahora en el navegador móvil. Y no hay exportación a Anki, así que las palabras guardadas viven en el propio sistema de repaso de Lucerna y no se pueden llevar a otra parte. Importar tus propios audios de pódcast y alinearlos automáticamente con la transcripción tampoco es una función que Lucerna anuncie, así que trata la transcripción como un texto que leer.
+Un límite pertenece a Lucerna, dichos con franqueza. No hay exportación a Anki, así que las palabras guardadas viven en el propio sistema de repaso de Lucerna y no se pueden llevar a otra parte. En el teléfono, consíguela en la App Store para iPhone y iPad, o descarga directamente el APK de Android. Importar tus propios audios de pódcast y alinearlos automáticamente con la transcripción tampoco es una función que Lucerna anuncie, así que trata la transcripción como un texto que leer.
 
 No pagues por lo que es gratis. Los diez programas de esta lista son gratuitos de escuchar, y cuatro de ellos publican además transcripciones gratuitas. Antes de pagar por un curso de pódcast o una suscripción a transcripciones, prueba los programas gratuitos de arriba durante un mes y mira lo que dice la prueba de diez minutos.
 

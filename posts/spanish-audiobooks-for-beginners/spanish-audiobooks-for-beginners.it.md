@@ -2,6 +2,7 @@
 title: "Audiolibri in spagnolo per principianti: ascolta, leggi, ricorda"
 excerpt: "Scegli un audiolibro in spagnolo al tuo livello, provalo in dieci minuti e trasforma ciò che senti in parole che restano con il ciclo ascolta-leggi-ascolta."
 publishedAt: "2026-11-21"
+updatedAt: "2026-12-26"
 draft: false
 cover: cover.jpg
 coverCredit: "Ferdinand Keller, Scheherazade und Sultan Schariar, 1880"
@@ -98,7 +99,7 @@ Sentire una parola non è lo stesso che tenerla. I verbi spagnoli cambiano forma
 
 Trattieni le espressioni fisse come blocchi interi, non come parole separate. *Darse cuenta de* significa accorgersi di qualcosa. *Echar de menos* significa sentire la mancanza di qualcuno. Se trattieni *cuenta* e *menos* separatamente, impari due parole e perdi l'espressione intera.
 
-Tieni la tua lista, un libro alla volta, ogni parola con la frase da cui è uscita. In Lucerna, il quaderno di vocabolario conserva ogni parola con la sua frase, e le tre modalità di ripasso te la richiedono di nuovo più tardi. Nell'app desktop, la riproduzione di un audiolibro evidenzia ogni parola mentre suona, così puoi seguire il testo mentre ascolti. Non c'è ancora un'app mobile nativa, quindi per ora usa il browser del telefono.
+Tieni la tua lista, un libro alla volta, ogni parola con la frase da cui è uscita. In Lucerna, il quaderno di vocabolario conserva ogni parola con la sua frase, e le tre modalità di ripasso te la richiedono di nuovo più tardi. Nell'app desktop, la riproduzione di un audiolibro evidenzia ogni parola mentre suona, così puoi seguire il testo mentre ascolti. Quando ascolti sul telefono, scaricala dall'App Store su iPhone e iPad, oppure scarica direttamente l'Android APK.
 
 ---
 

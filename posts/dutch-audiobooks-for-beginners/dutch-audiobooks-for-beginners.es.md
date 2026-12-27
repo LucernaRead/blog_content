@@ -2,6 +2,7 @@
 title: "Audiolibros en neerlandés para principiantes: cómo escuchar y aprender"
 excerpt: "Elige un audiolibro en neerlandés de tu nivel, pruébalo en diez minutos y convierte lo que oyes en palabras que se quedan con el ciclo escuchar-leer-escuchar."
 publishedAt: "2026-11-25"
+updatedAt: "2026-12-26"
 draft: false
 cover: cover.jpg
 coverCredit: "Frans Hals, The Lute Player, c. 1623–24 · Louvre"
@@ -117,7 +118,7 @@ Guarda también enteros los verbos separables. *Opstaan* es una entrada, con sus
 
 ==Un verbo, una tarjeta, sea cual sea la forma que encuentre el oído.==
 
-Lleva tu propia lista libro a libro, cada palabra con la frase de la que salió. Ordénala sobre la marcha en cinco montones: palabras nunca vistas, palabras vistas una vez, palabras que estás aprendiendo, palabras que reconoces y palabras que ya sabes. Los montones son la medida. De un libro al siguiente, el montón de «sabes» crece y el de «nunca vistas» se encoge, y eso es avanzar. En Lucerna, el cuaderno de vocabulario guarda cada palabra con su frase, y tres modos de repaso te preguntan después. Una limitación honesta: el análisis de frases por IA de Lucerna hoy solo cubre inglés, alemán y francés, así que para el neerlandés trabajas con el diccionario y el cuaderno de vocabulario, sin desglose gramatical por IA. La reproducción de audiolibros en el escritorio resalta cada palabra mientras suena, para que puedas seguir el texto mientras escuchas. Todavía no hay aplicación móvil nativa: en el teléfono, escucha por ahora en el navegador móvil.
+Lleva tu propia lista libro a libro, cada palabra con la frase de la que salió. Ordénala sobre la marcha en cinco montones: palabras nunca vistas, palabras vistas una vez, palabras que estás aprendiendo, palabras que reconoces y palabras que ya sabes. Los montones son la medida. De un libro al siguiente, el montón de «sabes» crece y el de «nunca vistas» se encoge, y eso es avanzar. En Lucerna, el cuaderno de vocabulario guarda cada palabra con su frase, y tres modos de repaso te preguntan después. Una limitación honesta: el análisis de frases por IA de Lucerna hoy solo cubre inglés, alemán y francés, así que para el neerlandés trabajas con el diccionario y el cuaderno de vocabulario, sin desglose gramatical por IA. La reproducción de audiolibros en el escritorio resalta cada palabra mientras suena, para que puedas seguir el texto mientras escuchas. Para escuchar en el teléfono, consíguela en la App Store en iPhone y iPad, o descarga directamente el APK de Android.
 
 ---
 

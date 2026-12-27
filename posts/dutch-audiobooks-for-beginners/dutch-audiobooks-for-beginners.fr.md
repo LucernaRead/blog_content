@@ -2,6 +2,7 @@
 title: "Livres audio en néerlandais pour débutants : écouter et apprendre"
 excerpt: "Choisis un livre audio néerlandais à ton niveau, teste-le en dix minutes, puis transforme ce que tu entends en mots qui restent grâce à la boucle écouter-lire-écouter."
 publishedAt: "2026-11-25"
+updatedAt: "2026-12-26"
 draft: false
 cover: cover.jpg
 coverCredit: "Frans Hals, The Lute Player, c. 1623–24 · Louvre"
@@ -117,7 +118,7 @@ Enregistre aussi les verbes séparables entiers. *Opstaan* est une entrée, avec
 
 ==Un verbe, une carte, quelle que soit la forme que l'oreille rencontre.==
 
-Tiens ta propre liste livre après livre, chaque mot avec la phrase d'où il vient. Trie-la au fur et à mesure en cinq piles : les mots jamais vus, les mots vus une fois, les mots en cours d'apprentissage, les mots que tu reconnais et les mots que tu connais. Les piles sont la mesure. D'un livre à l'autre, la pile « connus » grandit et la pile « jamais vus » rétrécit, et c'est que tu progresses. Dans Lucerna, le carnet de vocabulaire garde chaque mot avec sa phrase, et trois modes de révision t'interrogent ensuite. Une limite honnête : l'analyse de phrase par IA de Lucerna ne couvre pour l'instant que l'anglais, l'allemand et le français, donc pour le néerlandais tu travailles avec le dictionnaire et le carnet de vocabulaire, sans décomposition grammaticale par IA. La lecture des livres audio sur ordinateur surligne chaque mot au fur et à mesure, pour que tu puisses suivre le texte en écoutant. Il n'y a pas encore d'application mobile native : sur téléphone, écoute pour l'instant dans le navigateur mobile.
+Tiens ta propre liste livre après livre, chaque mot avec la phrase d'où il vient. Trie-la au fur et à mesure en cinq piles : les mots jamais vus, les mots vus une fois, les mots en cours d'apprentissage, les mots que tu reconnais et les mots que tu connais. Les piles sont la mesure. D'un livre à l'autre, la pile « connus » grandit et la pile « jamais vus » rétrécit, et c'est que tu progresses. Dans Lucerna, le carnet de vocabulaire garde chaque mot avec sa phrase, et trois modes de révision t'interrogent ensuite. Une limite honnête : l'analyse de phrase par IA de Lucerna ne couvre pour l'instant que l'anglais, l'allemand et le français, donc pour le néerlandais tu travailles avec le dictionnaire et le carnet de vocabulaire, sans décomposition grammaticale par IA. La lecture des livres audio sur ordinateur surligne chaque mot au fur et à mesure, pour que tu puisses suivre le texte en écoutant. Pour écouter sur ton téléphone, récupère-la sur l'App Store sur iPhone et iPad, ou télécharge directement l'APK Android.
 
 ---
 

@@ -2,6 +2,7 @@
 title: "Portugiesische Hörbücher für Anfänger: Hören und Lernen"
 excerpt: "Wähle ein portugiesisches Hörbuch auf deinem Niveau, teste es in zehn Minuten und verwandle Gehörtes mit der Hör-Lese-Hör-Schleife in Wörter, die bleiben."
 publishedAt: "2026-11-24"
+updatedAt: "2026-12-26"
 draft: false
 cover: cover.jpg
 coverCredit: "José Ferraz de Almeida Júnior, The Guitar Player (O Violeiro), 1899 · Pinacoteca de São Paulo"
@@ -116,7 +117,7 @@ Speichere ein Substantiv mit seinem Geschlecht, etwa *a casa* und *o livro*. Ein
 
 ==Ein Verb, ein Eintrag, egal in welcher Form dein Ohr es trifft.==
 
-Führ deine eigene Liste, ein Buch nach dem anderen, mit dem Satz, aus dem jedes Wort stammt. Sortiere sie beim Sammeln in fünf Stapel: Wörter, die du noch nie gesehen hast, Wörter, die du einmal gesehen hast, Wörter, die du lernst, Wörter, die du erkennst, und Wörter, die du kennst. Die Stapel sind das Maß. Wenn der "kenne"-Stapel wächst und der "nie gesehen"-Stapel von einem Buch zum nächsten schrumpft, verbesserst du dich. In Lucerna speichert das Vokabelbuch jedes Wort mit seinem Satz, und die drei Wiederholungsmodi fragen dich später danach ab. Eine ehrliche Grenze: Lucernas KI-Satzanalyse deckt derzeit Englisch, Deutsch und Französisch ab, für Portugiesisch arbeitest du also mit Wörterbuchsuche und dem Vokabelbuch, nicht mit KI-Grammatikerklärungen. In der Desktop-App hebt die Hörbuchwiedergabe jedes Wort hervor, während es erklingt, sodass du dem Text beim Hören folgen kannst. Es gibt noch keine native mobile App, benutze also vorerst den mobilen Browser, wenn du auf dem Handy hörst.
+Führ deine eigene Liste, ein Buch nach dem anderen, mit dem Satz, aus dem jedes Wort stammt. Sortiere sie beim Sammeln in fünf Stapel: Wörter, die du noch nie gesehen hast, Wörter, die du einmal gesehen hast, Wörter, die du lernst, Wörter, die du erkennst, und Wörter, die du kennst. Die Stapel sind das Maß. Wenn der "kenne"-Stapel wächst und der "nie gesehen"-Stapel von einem Buch zum nächsten schrumpft, verbesserst du dich. In Lucerna speichert das Vokabelbuch jedes Wort mit seinem Satz, und die drei Wiederholungsmodi fragen dich später danach ab. Eine ehrliche Grenze: Lucernas KI-Satzanalyse deckt derzeit Englisch, Deutsch und Französisch ab, für Portugiesisch arbeitest du also mit Wörterbuchsuche und dem Vokabelbuch, nicht mit KI-Grammatikerklärungen. In der Desktop-App hebt die Hörbuchwiedergabe jedes Wort hervor, während es erklingt, sodass du dem Text beim Hören folgen kannst. Wenn du auf dem Handy hören willst, hol sie dir auf iPhone und iPad aus dem App Store oder lade für Android die APK direkt herunter.
 
 ---
 

@@ -2,6 +2,7 @@
 title: "Een taal leren door te luisteren: methode, test en ladder"
 excerpt: "Luisteren werkt als je bijna alles verstaat. Een test van tien minuten vindt je niveau, een luister-lees-luisterlus houdt woorden vast en vier treden brengen je bij echte boeken."
 publishedAt: "2026-12-03"
+updatedAt: "2026-12-26"
 draft: false
 cover: cover.jpg
 coverCredit: "Nainsukh, Music in the Night: Balwant Singh Listening to Music, 1748"
@@ -68,7 +69,7 @@ Een woord horen is niet hetzelfde als het bewaren. Je oor treft de veranderde vo
 
 Bewaar vaste uitdrukkingen als hele eenheden. *Fare fuori* betekent iemand uit de weg ruimen. *Prendere in giro* betekent iemand voor de gek houden. Als je *fare*, *fuori*, *prendere* en *giro* apart bewaart, leer je vier woorden en mis je de uitdrukkingen zelf. In elke taal geldt hetzelfde: de uitdrukking is de eenheid, niet het woord erin.
 
-Houd je eigen lijst bij, één boek tegelijk, elk woord met de zin waar het vandaan komt. In Lucerna bewaart het woordenboek elk woord met zijn zin, en de drie herhaalmodi vragen het je later. Engels, Duits en Frans zijn de drie talen die Lucerna's AI-zinsanalyse dekt, dus in die talen kun je de AI met je eigen API-sleutel vragen om een zin in context uit te leggen. In de negen andere talen heb je nog steeds woordenboekopzoeking en bewaren met de zin. In de desktopapp licht het afspelen van luisterboeken elk woord uit terwijl het klinkt, zodat je de tekst kunt volgen terwijl je luistert. Er is nog geen native mobiele app, dus gebruik voorlopig de mobiele browser als je op je telefoon luistert.
+Houd je eigen lijst bij, één boek tegelijk, elk woord met de zin waar het vandaan komt. In Lucerna bewaart het woordenboek elk woord met zijn zin, en de drie herhaalmodi vragen het je later. Engels, Duits en Frans zijn de drie talen die Lucerna's AI-zinsanalyse dekt, dus in die talen kun je de AI met je eigen API-sleutel vragen om een zin in context uit te leggen. In de negen andere talen heb je nog steeds woordenboekopzoeking en bewaren met de zin. In de desktopapp licht het afspelen van luisterboeken elk woord uit terwijl het klinkt, zodat je de tekst kunt volgen terwijl je luistert. Om op je telefoon te luisteren, haal je de app op iPhone en iPad uit de App Store, of download je voor Android direct de APK.
 
 ---
 

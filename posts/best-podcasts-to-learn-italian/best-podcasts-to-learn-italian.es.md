@@ -2,6 +2,7 @@
 title: "Los mejores pódcasts para aprender italiano: 10 programas por nivel"
 excerpt: "Diez pódcasts de italiano que siguen publicándose, ordenados por nivel, con una prueba de diez minutos y un ciclo de escuchar-leer-escuchar."
 publishedAt: "2026-12-08"
+updatedAt: "2026-12-26"
 draft: false
 cover: cover.jpg
 coverCredit: "Antonello da Messina, St Jerome in His Study, c. 1474 · National Gallery, London"
@@ -152,7 +153,7 @@ Escuchar solo no te enseñará a hablar. Entender *ce lo puoi dire?* no es lo mi
 
 Un pódcast nunca te dice que es demasiado difícil para ti. La prueba de diez minutos es tu señal de dificultad. Úsala.
 
-Y dos límites honestos de la herramienta en este artículo: Lucerna todavía no tiene aplicación móvil nativa, y no hay exportación a Anki. Si quieres tus palabras guardadas en Anki, por ahora las exportarás a mano. Y no pagues por lo que es gratis: ocho de los diez programas de arriba no cuestan nada escucharlos, y los dos que cobran lo hacen por su mejor material, transcripciones y notas, no por el audio.
+Y un límite honesto de la herramienta en este artículo: Lucerna no tiene exportación a Anki. Si quieres tus palabras guardadas en Anki, por ahora las exportarás a mano. En el teléfono, consíguela en la App Store para iPhone y iPad, o descarga directamente el APK de Android. Y no pagues por lo que es gratis: ocho de los diez programas de arriba no cuestan nada escucharlos, y los dos que cobran lo hacen por su mejor material, transcripciones y notas, no por el audio.
 
 Si quieres el lado de la lectura del mismo hábito, empieza por [los mejores audiolibros de italiano para principiantes](https://lucernaread.com/landing/blog/italian-audiobooks-for-beginners) y [aprender italiano leyendo](https://lucernaread.com/landing/blog/learn-italian-by-reading). Para los libros detrás de los pódcasts, mira [los libros de italiano para principiantes](https://lucernaread.com/landing/blog/italian-books-for-beginners) y [los cuentos en italiano para principiantes](https://lucernaread.com/landing/blog/short-stories-in-italian-for-beginners). El método de escucha de este artículo sigue [aprender un idioma escuchando](https://lucernaread.com/landing/blog/learn-a-language-by-listening).
 

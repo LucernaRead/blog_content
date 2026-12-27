@@ -2,6 +2,7 @@
 title: "I migliori podcast per imparare l'italiano: 10 programmi per livello"
 excerpt: "Dieci podcast di italiano ancora in onda, ordinati per livello, con un test di dieci minuti e un ciclo ascolta-leggi-riascolta che trasforma un episodio in parole che restano."
 publishedAt: "2026-12-08"
+updatedAt: "2026-12-26"
 draft: false
 cover: cover.jpg
 coverCredit: "Antonello da Messina, St Jerome in His Study, c. 1474 · National Gallery, London"
@@ -152,7 +153,7 @@ Ascoltare da solo non ti insegnerà a parlare. Capire *ce lo puoi dire?* non è 
 
 Un podcast non ti dice mai che è troppo difficile per te. Il test di dieci minuti è il tuo segnale di difficoltà. Usalo.
 
-E due limiti onesti dello strumento in questo articolo: Lucerna non ha ancora un'app mobile nativa, e non c'è esportazione verso Anki. Se vuoi le tue parole salvate in Anki, per ora le esporterai a mano. E non pagare per quello che è gratis: otto dei dieci programmi qui sopra non costano nulla da ascoltare, e i due che fanno pagare lo fanno per il loro materiale migliore, trascrizioni e appunti, non per l'audio.
+E un limite onesto dello strumento in questo articolo: Lucerna non ha esportazione verso Anki. Se vuoi le tue parole salvate in Anki, per ora le esporterai a mano. Sul telefono, scaricala dall'App Store per iPhone e iPad, oppure scarica direttamente l'APK Android. E non pagare per quello che è gratis: otto dei dieci programmi qui sopra non costano nulla da ascoltare, e i due che fanno pagare lo fanno per il loro materiale migliore, trascrizioni e appunti, non per l'audio.
 
 Se vuoi il lato della lettura della stessa abitudine, comincia da [i migliori audiolibri italiani per principianti](https://lucernaread.com/landing/blog/italian-audiobooks-for-beginners) e [imparare l'italiano leggendo](https://lucernaread.com/landing/blog/learn-italian-by-reading). Per i libri dietro i podcast, vedi [i libri italiani per principianti](https://lucernaread.com/landing/blog/italian-books-for-beginners) e [i racconti in italiano per principianti](https://lucernaread.com/landing/blog/short-stories-in-italian-for-beginners). Il metodo di ascolto di questo articolo segue [imparare una lingua ascoltando](https://lucernaread.com/landing/blog/learn-a-language-by-listening).
 

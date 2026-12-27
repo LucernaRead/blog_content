@@ -2,6 +2,7 @@
 title: "学中文的播客：按等级选10个"
 excerpt: "十个普通话播客，按HSK等级分好，附十分钟测试和听读听循环，帮你把听到的词留下来。"
 publishedAt: "2026-12-13"
+updatedAt: "2026-12-26"
 draft: false
 cover: cover.jpg
 coverCredit: "Liu Songnian, Listening to the Qin (Zither), 1150–after 1225 · Cleveland Museum of Art"
@@ -163,7 +164,7 @@ category: "lists"
 
 Lucerna不提供书，也不提供密钥。两样都由你带来。免费账号可存5本书和200个生词。简体和繁体中文都在71种可读语言中功能更全的12种之列。
 
-这里有两条实在的限制。目前没有一键导出到Anki，也没有原生手机应用。网页版在浏览器里打开。桌面版覆盖macOS、Windows和Linux。
+一个实在的限制写在这里。目前没有一键导出Anki。网页版在浏览器里打开，桌面版支持macOS、Windows和Linux，手机上可在App Store下载iPhone和iPad版，或直接下载Android APK。
 
 ---
 

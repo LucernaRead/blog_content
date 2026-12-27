@@ -2,6 +2,7 @@
 title: "Portugese luisterboeken voor beginners: luisteren en leren"
 excerpt: "Kies een Portugees luisterboek op jouw niveau, test het in tien minuten en verander wat je hoort in woorden die blijven met de luister-lees-luistercyclus."
 publishedAt: "2026-11-24"
+updatedAt: "2026-12-26"
 draft: false
 cover: cover.jpg
 coverCredit: "José Ferraz de Almeida Júnior, The Guitar Player (O Violeiro), 1899 · Pinacoteca de São Paulo"
@@ -116,7 +117,7 @@ Bewaar een zelfstandig naamwoord met zijn geslacht, zoals *a casa* en *o livro*.
 
 ==Eén werkwoord, één item, welke vorm je oor ook tegenkomt.==
 
-Houd je eigen lijst bij, één boek tegelijk, met de zin waar elk woord vandaan kwam. Sorteer hem onderweg in vijf stapels: woorden die je nog nooit hebt gezien, woorden die je één keer hebt gezien, woorden die je aan het leren bent, woorden die je herkent en woorden die je kent. De stapels zijn de maat. Als de stapel "ken" groeit en de stapel "nooit gezien" krimpt van het ene boek naar het andere, verbeter je. In Lucerna bewaart het woordenboek elk woord met zijn zin, en de drie herhaalmodi vragen je er later naar. Eén eerlijke grens: Lucerna's AI-zinsanalyse dekt op dit moment Engels, Duits en Frans, dus voor Portugees werk je met woordenboekopzoekingen en het woordenboek, niet met AI-grammaticauitleg. In de desktop-app markeert het afspelen van luisterboeken elk woord terwijl het klinkt, zodat je de tekst kunt volgen terwijl je luistert. Er is nog geen native mobiele app, dus gebruik voorlopig de mobiele browser als je op je telefoon luistert.
+Houd je eigen lijst bij, één boek tegelijk, met de zin waar elk woord vandaan kwam. Sorteer hem onderweg in vijf stapels: woorden die je nog nooit hebt gezien, woorden die je één keer hebt gezien, woorden die je aan het leren bent, woorden die je herkent en woorden die je kent. De stapels zijn de maat. Als de stapel "ken" groeit en de stapel "nooit gezien" krimpt van het ene boek naar het andere, verbeter je. In Lucerna bewaart het woordenboek elk woord met zijn zin, en de drie herhaalmodi vragen je er later naar. Eén eerlijke grens: Lucerna's AI-zinsanalyse dekt op dit moment Engels, Duits en Frans, dus voor Portugees werk je met woordenboekopzoekingen en het woordenboek, niet met AI-grammaticauitleg. In de desktop-app markeert het afspelen van luisterboeken elk woord terwijl het klinkt, zodat je de tekst kunt volgen terwijl je luistert. Om op je telefoon te luisteren, haal je de app op iPhone en iPad uit de App Store, of download je voor Android direct de APK.
 
 ---
 

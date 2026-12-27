@@ -2,6 +2,7 @@
 title: "Italienisch lernen durch Lesen: vier Fallen, ein Test, eine Routine"
 excerpt: "Eine Lesemethode, die zur italienischen Sprache passt: vier Fallen auf der Seite, ein Zehn-Minuten-Test für die Buchwahl und eine Routine, die Seite und Ton verbindet."
 publishedAt: "2026-11-19"
+updatedAt: "2026-12-26"
 draft: false
 cover: cover.jpg
 coverCredit: "Silvestro Lega, Romantic Reading, c. 1870"
@@ -107,7 +108,7 @@ Führen Sie Ihr eigenes Wörterbuch. Eine Karte pro Wortfamilie, mit Ihrem eigen
 
 Lesen Sie ein wenig, an den meisten Tagen. Italienische Verbformen und die kleinen Wörter, die einen Satz tragen, werden durch Wiederholung in kurzen Abständen vertraut, und fünfzehn Seiten am Abend schlagen einen Sonntagsmarathon, der Sie am Montag zu müde zum Öffnen des Buches lässt. Fünfzehn bis zwanzig Minuten am Tag genügen. Zu Ende lesen zählt. Eine gestufte Lektüre, die Sie beenden, gibt Ihnen den ganzen Bogen einer italienischen Geschichte einmal, Enden eingeschlossen, und Enden sind der Ort, wo die Verbformen und der Konjunktiv aufhören, eine Tabelle zu sein, und anfangen, eine Gewohnheit zu sein.
 
-Es gibt noch keine native mobile App, also lesen Sie im mobilen Browser, wenn Sie freie Minuten haben. Ein Kapitel im Zug zählt genauso wie ein Kapitel am Schreibtisch. Wenn ein beendetes Buch sich bequem angefühlt hat, probieren Sie die nächste Stufe aus, bevor Sie etwas kaufen. Die Leiter muss man nur einen Test nach dem anderen hinaufsteigen.
+Auf dem Handy laden Sie sie auf iPhone und iPad aus dem App Store oder laden die Android APK direkt herunter und lesen, wenn Sie freie Minuten haben. Ein Kapitel im Zug zählt genauso wie ein Kapitel am Schreibtisch. Wenn ein beendetes Buch sich bequem angefühlt hat, probieren Sie die nächste Stufe aus, bevor Sie etwas kaufen. Die Leiter muss man nur einen Test nach dem anderen hinaufsteigen.
 
 Kaufen Sie nicht drei Bücher auf einmal. Kaufen Sie eines, probieren Sie es aus, lesen Sie es zu Ende, und lassen Sie den Test das nächste wählen. Ein Regal ungelesener italienischer Bücher lehrt nichts. Ein beendetes Buch lehrt die Gestalt des nächsten.
 

@@ -2,6 +2,7 @@
 title: "Audiolibri in olandese per principianti: ascoltare e imparare"
 excerpt: "Scegli un audiolibro in olandese al tuo livello, provalo in dieci minuti e trasforma ciò che ascolti in parole che restano con il ciclo ascolta-leggi-ascolta."
 publishedAt: "2026-11-25"
+updatedAt: "2026-12-26"
 draft: false
 cover: cover.jpg
 coverCredit: "Frans Hals, The Lute Player, c. 1623–24 · Louvre"
@@ -117,7 +118,7 @@ Salva interi anche i verbi separabili. *Opstaan* è una voce, con le sue due met
 
 ==Un verbo, una scheda, qualunque sia la forma che incontra l'orecchio.==
 
-Tieni la tua lista libro dopo libro, ogni parola con la frase da cui è uscita. Ordinala man mano in cinque pile: parole mai viste, parole viste una volta, parole che stai imparando, parole che riconosci e parole che sai. Le pile sono la misura. Da un libro all'altro, la pila del "so" cresce e quella del "mai viste" si restringe, e questo è avanzare. In Lucerna, il quaderno di vocabolario conserva ogni parola con la sua frase, e tre modalità di ripasso ti interrogano dopo. Un limite onesto: l'analisi delle frasi con IA di Lucerna oggi copre solo inglese, tedesco e francese, quindi per l'olandese lavori con il dizionario e il quaderno di vocabolario, senza scomposizione grammaticale con IA. La riproduzione degli audiolibri sul desktop evidenzia ogni parola mentre suona, così puoi seguire il testo mentre ascolti. Non c'è ancora un'app mobile nativa: sul telefono, ascolta per ora nel browser mobile.
+Tieni la tua lista libro dopo libro, ogni parola con la frase da cui è uscita. Ordinala man mano in cinque pile: parole mai viste, parole viste una volta, parole che stai imparando, parole che riconosci e parole che sai. Le pile sono la misura. Da un libro all'altro, la pila del "so" cresce e quella del "mai viste" si restringe, e questo è avanzare. In Lucerna, il quaderno di vocabolario conserva ogni parola con la sua frase, e tre modalità di ripasso ti interrogano dopo. Un limite onesto: l'analisi delle frasi con IA di Lucerna oggi copre solo inglese, tedesco e francese, quindi per l'olandese lavori con il dizionario e il quaderno di vocabolario, senza scomposizione grammaticale con IA. La riproduzione degli audiolibri sul desktop evidenzia ogni parola mentre suona, così puoi seguire il testo mentre ascolti. Per ascoltare sul telefono, prendila dall'App Store su iPhone e iPad, oppure scarica direttamente l'APK Android.
 
 ---
 

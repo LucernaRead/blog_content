@@ -2,6 +2,7 @@
 title: "Os melhores podcasts para aprender espanhol: 10 programas por nível"
 excerpt: "Dez podcasts de espanhol ainda ativos, organizados por nível, com um teste de dez minutos e um ciclo ouvir-ler-ouvir que transforma o que você ouve em palavras que ficam."
 publishedAt: "2026-12-05"
+updatedAt: "2026-12-26"
 draft: false
 cover: cover.jpg
 coverCredit: "Joaquín Sorolla, Sewing the Sail, 1896 · Galleria Internazionale d'Arte Moderna, Venice"
@@ -134,7 +135,7 @@ Ouvir apenas não vai ensinar você a falar. Combine qualquer programa desta lis
 
 Um programa não se avalia a si mesmo. Nunca diz se o próximo episódio é mais difícil que o anterior. Só o teste pode dizer isso.
 
-Dois limites pertencem ao Lucerna e devem ser ditos com clareza. Ainda não há aplicativo móvel nativo, então no telefone lê-se no navegador móvel. E não há exportação para o Anki, então as palavras guardadas ficam no próprio sistema de revisão do Lucerna e não podem ser levadas para outro lugar. Importar o seu próprio áudio de podcast com alinhamento automático à transcrição também não é uma função que o Lucerna anuncie. Trate a transcrição como um texto para ler, não como um áudio que segue a sua posição.
+Um limite pertence ao Lucerna e deve ser dito com clareza. Não há exportação para o Anki, então as palavras guardadas ficam no próprio sistema de revisão do Lucerna e não podem ser levadas para outro lugar. No telefone, obtenha-a na App Store no iPhone e no iPad, ou baixe diretamente o APK do Android. Importar o seu próprio áudio de podcast com alinhamento automático à transcrição também não é uma função que o Lucerna anuncie. Trate a transcrição como um texto para ler, não como um áudio que segue a sua posição.
 
 Não pague por algo que é grátis. Os dez programas desta lista podem ser ouvidos de graça, e as transcrições do Radio Ambulante também são gratuitas. Teste os programas gratuitos acima por um mês e veja o que diz o teste de dez minutos antes de pagar por um curso de podcast ou uma assinatura de transcrições.
 

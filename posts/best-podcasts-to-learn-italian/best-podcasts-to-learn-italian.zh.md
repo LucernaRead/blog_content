@@ -2,6 +2,7 @@
 title: "学意大利语最好的播客：按级别选 10 档"
 excerpt: "十档仍在更新的意大利语播客，按级别排好，附十分钟水平测试和听读听循环，听一集就能留下生词。"
 publishedAt: "2026-12-08"
+updatedAt: "2026-12-26"
 draft: false
 cover: cover.jpg
 coverCredit: "Antonello da Messina, St Jerome in His Study, c. 1474 · National Gallery, London"
@@ -152,7 +153,7 @@ category: "lists"
 
 播客永远不会告诉你它太难了。十分钟测试就是你的难度信号，用它。
 
-还有本文里这个工具的两个诚实限制。Lucerna 还没有原生手机应用，也没有 Anki 导出。想把存下的词放进 Anki，现在只能手工导出。别为免费的东西付钱：上面十档里八档听是免费的，收费的两档收的是最好的材料，也就是文本和笔记，不是音频。
+还有本文里这个工具的一个诚实限制。Lucerna 没有 Anki 导出。想把存下的词放进 Anki，现在只能手工导出。手机上用，iPhone 和 iPad 从 App Store 下载，Android 直接下载 APK。别为免费的东西付钱：上面十档里八档听是免费的，收费的两档收的是最好的材料，也就是文本和笔记，不是音频。
 
 想看阅读那一边的同样习惯，先看[意大利语初级有声书](https://lucernaread.com/landing/blog/italian-audiobooks-for-beginners)和[靠阅读学意大利语](https://lucernaread.com/landing/blog/learn-italian-by-reading)。播客背后的书，见[意大利语初级书单](https://lucernaread.com/landing/blog/italian-books-for-beginners)和[意大利语初级短篇故事](https://lucernaread.com/landing/blog/short-stories-in-italian-for-beginners)。本文的听力方法沿用[靠听力学语言](https://lucernaread.com/landing/blog/learn-a-language-by-listening)。
 

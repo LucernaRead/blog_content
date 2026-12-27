@@ -2,6 +2,7 @@
 title: "法語有聲書入門：邊聽邊學"
 excerpt: "先挑一本適合你程度的法語有聲書，用十分鐘測一測，再用聽讀再聽的方法，把聽到的詞留下來。"
 publishedAt: "2026-11-22"
+updatedAt: "2026-12-26"
 draft: false
 cover: cover.jpg
 coverCredit: "Pierre-Auguste Renoir, Luncheon of the Boating Party, 1880–1881 · The Phillips Collection"
@@ -114,7 +115,7 @@ category: "lists"
 
 固定短語要整條存。*Avoir beau faire* 的意思是白費力氣做某事。*Il s'agit de* 的意思是這是關於。*Avoir l'habitude de* 的意思是習慣於。只存 *beau* 和 *s'agit*，學到兩個詞，卻錯過了整個短語。
 
-自己建一個詞單，一次只做一本書，每個詞附上它所在的句子。在 Lucerna 裡，生詞本把每個詞和它的句子存在一起，三種複習模式以後會考你。桌面版播放有聲書時，每個詞讀到哪裡就亮到哪裡，可以邊聽邊跟讀。目前還沒有原生手機 App，手機上聽的時候先用行動瀏覽器。
+自己建一個詞單，一次只做一本書，每個詞附上它所在的句子。在 Lucerna 裡，生詞本把每個詞和它的句子存在一起，三種複習模式以後會考你。桌面版播放有聲書時，每個詞讀到哪裡就亮到哪裡，可以邊聽邊跟讀。在手機上聽，iPhone 和 iPad 去 App Store 下載，或直接下載 Android APK。
 
 ---
 

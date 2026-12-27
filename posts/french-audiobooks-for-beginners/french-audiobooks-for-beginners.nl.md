@@ -2,6 +2,7 @@
 title: "Franse luisterboeken voor beginners: luisteren en leren"
 excerpt: "Kies een Frans luisterboek op jouw niveau, test het in tien minuten en gebruik de luister-lees-luistercyclus om wat je hoort te onthouden."
 publishedAt: "2026-11-22"
+updatedAt: "2026-12-26"
 draft: false
 cover: cover.jpg
 coverCredit: "Pierre-Auguste Renoir, Luncheon of the Boating Party, 1880–1881 · The Phillips Collection"
@@ -114,7 +115,7 @@ Een woord horen is niet hetzelfde als het onthouden. Franse werkwoorden verander
 
 Bewaar vaste uitdrukkingen als hele items. *Avoir beau faire* betekent iets tevergeefs doen. *Il s'agit de* betekent het gaat over. *Avoir l'habitude de* betekent gewend zijn aan. Als je *beau* en *s'agit* apart bewaart, leer je twee woorden en mis je de uitdrukking helemaal.
 
-Houd je eigen lijst bij, één boek per keer, met de zin waar elk woord vandaan kwam. In Lucerna bewaart het woordenboek elk woord met zijn zin, en de drie herhaalmodi overhoren je er later mee. Op de desktopapp licht het afspelen van luisterboeken elk woord uit terwijl het klinkt, zodat je de tekst kunt volgen terwijl je luistert. Er is nog geen mobiele app, dus gebruik voorlopig de mobiele browser als je op je telefoon luistert.
+Houd je eigen lijst bij, één boek per keer, met de zin waar elk woord vandaan kwam. In Lucerna bewaart het woordenboek elk woord met zijn zin, en de drie herhaalmodi overhoren je er later mee. Op de desktopapp licht het afspelen van luisterboeken elk woord uit terwijl het klinkt, zodat je de tekst kunt volgen terwijl je luistert. Als je op je telefoon luistert, installeer je hem op iPhone en iPad via de App Store, of je downloadt de Android APK direct.
 
 ---
 

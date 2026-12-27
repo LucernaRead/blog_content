@@ -2,6 +2,7 @@
 title: "Niederländische Hörbücher für Anfänger: Hören und Lernen"
 excerpt: "Wähle ein niederländisches Hörbuch auf deinem Niveau, teste es in zehn Minuten und verwandle Gehörtes mit der Hör-Lese-Hör-Schleife in Wörter, die bleiben."
 publishedAt: "2026-11-25"
+updatedAt: "2026-12-26"
 draft: false
 cover: cover.jpg
 coverCredit: "Frans Hals, The Lute Player, c. 1623–24 · Louvre"
@@ -117,7 +118,7 @@ Speichere auch trennbare Verben als Ganzes. *Opstaan* ist ein Eintrag, mit seine
 
 ==Ein Verb, eine Karte, egal in welcher Form das Ohr es trifft.==
 
-Führ deine eigene Liste Buch für Buch, jedes Wort mit dem Satz, aus dem es stammt. Sortiere sie unterwegs in fünf Stapel: Wörter, die du noch nie gesehen hast, Wörter, die du einmal gesehen hast, Wörter, die du gerade lernst, Wörter, die du erkennst, und Wörter, die du kannst. Die Stapel sind das Maß. Von einem Buch zum nächsten wächst der „kann"-Stapel und schrumpft der „nie gesehen"-Stapel – dann kommst du voran. In Lucerna speichert das Vokabelbuch jedes Wort mit seinem Satz, und drei Wiederholungsmodi prüfen dich später. Eine ehrliche Einschränkung: Lucernas KI-Satzanalyse deckt derzeit nur Englisch, Deutsch und Französisch ab, also arbeitest du für Niederländisch mit Wörterbuch und Vokabelbuch, ohne KI-Grammatikzerlegung. Die Hörbuchwiedergabe auf dem Desktop hebt jedes Wort beim Abspielen hervor, sodass du dem Text folgen kannst, während du hörst. Eine native mobile App gibt es noch nicht – auf dem Handy hörst du vorerst über den mobilen Browser.
+Führ deine eigene Liste Buch für Buch, jedes Wort mit dem Satz, aus dem es stammt. Sortiere sie unterwegs in fünf Stapel: Wörter, die du noch nie gesehen hast, Wörter, die du einmal gesehen hast, Wörter, die du gerade lernst, Wörter, die du erkennst, und Wörter, die du kannst. Die Stapel sind das Maß. Von einem Buch zum nächsten wächst der „kann"-Stapel und schrumpft der „nie gesehen"-Stapel – dann kommst du voran. In Lucerna speichert das Vokabelbuch jedes Wort mit seinem Satz, und drei Wiederholungsmodi prüfen dich später. Eine ehrliche Einschränkung: Lucernas KI-Satzanalyse deckt derzeit nur Englisch, Deutsch und Französisch ab, also arbeitest du für Niederländisch mit Wörterbuch und Vokabelbuch, ohne KI-Grammatikzerlegung. Die Hörbuchwiedergabe auf dem Desktop hebt jedes Wort beim Abspielen hervor, sodass du dem Text folgen kannst, während du hörst. Wenn du auf dem Handy hören willst, hol sie dir auf iPhone und iPad aus dem App Store oder lade für Android die APK direkt herunter.
 
 ---
 

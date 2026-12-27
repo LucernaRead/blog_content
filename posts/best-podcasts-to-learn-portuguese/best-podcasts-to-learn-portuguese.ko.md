@@ -2,6 +2,7 @@
 title: "포르투갈어 팟캐스트 10선: 수준별 추천"
 excerpt: "지금도 업데이트되는 포르투갈어 팟캐스트 10개를 수준별로 정리했다. 10분 테스트와 듣기-읽기-듣기 루프로 한 회분을 오래 남는 단어로 바꾼다."
 publishedAt: "2026-12-09"
+updatedAt: "2026-12-26"
 draft: false
 cover: cover.jpg
 coverCredit: "Columbano Bordalo Pinheiro, O Grupo do Leão, 1885"
@@ -152,7 +153,7 @@ category: "lists"
 
 팟캐스트는 자기 자신이 당신에게 너무 어렵다고 절대 말하지 않는다. 10분 테스트가 난이도 신호다. 쓰자.
 
-그리고 이 글의 도구에 대한 솔직한 한계 두 가지가 있다. Lucerna에는 아직 네이티브 모바일 앱이 없고 Anki 내보내기도 없다. 저장한 단어를 Anki에 넣고 싶다면 지금은 손으로 내보내야 한다. 페이지를 넘길 때 아는 단어를 자동으로 표시해주지도 않는다. 그 단계는 아직 수동이다. 그리고 무료인 것에 돈을 내지 말자. 위의 열 개는 듣는 데 모두 무료다. 돈은 대본 쪽에 있다. Practice Portuguese, Carioca Connection, Speaking Brazilian, Slow Portuguese는 전체 대본이나 노트를 회원제 뒤에 두고, Leo, Portuguese Lab, Portuguesepedia는 무료로 제공한다.
+그리고 이 글의 도구에 대한 솔직한 한계 한 가지가 있다. Lucerna에는 Anki 내보내기가 없다. 저장한 단어를 Anki에 넣고 싶다면 지금은 손으로 내보내야 한다. 휴대폰에서는 iPhone과 iPad는 App Store에서 받고, Android는 APK를 직접 내려받으면 된다. 페이지를 넘길 때 아는 단어를 자동으로 표시해주지도 않는다. 그 단계는 아직 수동이다. 그리고 무료인 것에 돈을 내지 말자. 위의 열 개는 듣는 데 모두 무료다. 돈은 대본 쪽에 있다. Practice Portuguese, Carioca Connection, Speaking Brazilian, Slow Portuguese는 전체 대본이나 노트를 회원제 뒤에 두고, Leo, Portuguese Lab, Portuguesepedia는 무료로 제공한다.
 
 같은 습관의 읽기 쪽이 보고 싶다면 [초보자용 포르투갈어 오디오북](https://lucernaread.com/landing/blog/portuguese-audiobooks-for-beginners)과 [읽기로 포르투갈어 배우기](https://lucernaread.com/landing/blog/learn-portuguese-by-reading)부터 시작하자. 팟캐스트 뒤에 있는 책은 [초보자용 포르투갈어 책](https://lucernaread.com/landing/blog/portuguese-books-for-beginners)과 [초보자용 포르투갈어 단편](https://lucernaread.com/landing/blog/short-stories-in-portuguese-for-beginners)에 있다. 이 글의 듣기 방법은 [듣기로 언어 배우기](https://lucernaread.com/landing/blog/learn-a-language-by-listening)를 따른다.
 

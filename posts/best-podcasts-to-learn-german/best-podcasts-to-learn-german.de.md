@@ -2,6 +2,7 @@
 title: "Die besten Podcasts zum Deutschlernen: 10 Sendungen nach Niveau"
 excerpt: "Zehn Deutsch-Podcasts, die noch erscheinen, nach Niveau sortiert, mit einem Zehn-Minuten-Test und einer Hör-Lese-Hör-Schleife."
 publishedAt: "2026-12-07"
+updatedAt: "2026-12-26"
 draft: false
 cover: cover.jpg
 coverCredit: "Wilhelm Leibl, The Village Politicians, 1877 · Wallraf–Richartz Museum, Cologne"
@@ -152,7 +153,7 @@ Hören allein lehrt einen nicht zu sprechen. Verbinde jede Sendung in dieser Lis
 
 Eine Sendung sagt einem nie, ob ihre nächste Folge schwerer ist als die letzte. Nur der Test kann das sagen.
 
-Zwei Grenzen gehören zu Lucerna, offen gesagt. Es gibt noch keine native mobile App, also liest man auf dem Telefon vorerst im mobilen Browser. Und es gibt keinen Anki-Export, sodass die gespeicherten Wörter in Lucernas eigenem Wiederholungssystem leben und sich nicht woandershin tragen lassen. Eigene Podcast-Audios zu importieren und automatisch mit dem Transkript abzugleichen ist ebenfalls keine Funktion, die Lucerna verspricht. Behandle das Transkript also als Text, den man liest.
+Eine Grenze gehört zu Lucerna, offen gesagt. Es gibt keinen Anki-Export, sodass die gespeicherten Wörter in Lucernas eigenem Wiederholungssystem leben und sich nicht woandershin tragen lassen. Auf dem Telefon bekommst du sie im App Store für iPhone und iPad, oder du lädst die Android-APK direkt herunter. Eigene Podcast-Audios zu importieren und automatisch mit dem Transkript abzugleichen ist ebenfalls keine Funktion, die Lucerna verspricht. Behandle das Transkript also als Text, den man liest.
 
 Bezahle nicht für das, was kostenlos ist. Alle zehn Sendungen in dieser Liste sind kostenlos zu hören, und vier von ihnen veröffentlichen auch kostenlose Transkripte. Probiere die kostenlosen Sendungen erst einen Monat lang aus und sieh, was der Zehn-Minuten-Test sagt, bevor du für einen Podcast-Kurs oder ein Transkript-Abonnement bezahlst.
 

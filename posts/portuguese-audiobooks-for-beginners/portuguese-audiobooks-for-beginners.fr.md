@@ -2,6 +2,7 @@
 title: "Livres audio en portugais pour débutants : écouter et apprendre"
 excerpt: "Choisis un livre audio portugais à ton niveau, teste-le en dix minutes, puis transforme ce que tu entends en mots qui restent grâce à la boucle écouter-lire-écouter."
 publishedAt: "2026-11-24"
+updatedAt: "2026-12-26"
 draft: false
 cover: cover.jpg
 coverCredit: "José Ferraz de Almeida Júnior, The Guitar Player (O Violeiro), 1899 · Pinacoteca de São Paulo"
@@ -116,7 +117,7 @@ Retiens un nom avec son genre, comme *a casa* et *o livro*. Un mot sans son genr
 
 ==Un verbe, une entrée, quelle que soit la forme que ton oreille rencontre.==
 
-Tiens ta propre liste, un livre à la fois, avec la phrase d'où chaque mot vient. Trie-la en cinq piles au fur et à mesure : les mots que tu n'as jamais vus, les mots que tu as vus une fois, les mots que tu apprends, les mots que tu reconnais et les mots que tu connais. Les piles sont la mesure. Quand la pile « connais » grandit et que la pile « jamais vu » rétrécit d'un livre à l'autre, tu progresses. Dans Lucerna, le carnet de vocabulaire conserve chaque mot avec sa phrase, et les trois modes de révision te les feront revoir plus tard. Une limite honnête : l'analyse de phrases par IA de Lucerna couvre aujourd'hui l'anglais, l'allemand et le français, donc pour le portugais tu travailles avec des recherches dans le dictionnaire et le carnet de vocabulaire, pas avec des explications de grammaire par IA. Dans l'application de bureau, la lecture des livres audio surligne chaque mot au moment où il sonne, donc tu peux suivre le texte en écoutant. Il n'y a pas encore d'application mobile native, alors utilise pour l'instant le navigateur du téléphone quand tu écoutes sur ton téléphone.
+Tiens ta propre liste, un livre à la fois, avec la phrase d'où chaque mot vient. Trie-la en cinq piles au fur et à mesure : les mots que tu n'as jamais vus, les mots que tu as vus une fois, les mots que tu apprends, les mots que tu reconnais et les mots que tu connais. Les piles sont la mesure. Quand la pile « connais » grandit et que la pile « jamais vu » rétrécit d'un livre à l'autre, tu progresses. Dans Lucerna, le carnet de vocabulaire conserve chaque mot avec sa phrase, et les trois modes de révision te les feront revoir plus tard. Une limite honnête : l'analyse de phrases par IA de Lucerna couvre aujourd'hui l'anglais, l'allemand et le français, donc pour le portugais tu travailles avec des recherches dans le dictionnaire et le carnet de vocabulaire, pas avec des explications de grammaire par IA. Dans l'application de bureau, la lecture des livres audio surligne chaque mot au moment où il sonne, donc tu peux suivre le texte en écoutant. Pour écouter sur ton téléphone, récupère-la sur l'App Store sur iPhone et iPad, ou télécharge directement l'APK Android.
 
 ---
 

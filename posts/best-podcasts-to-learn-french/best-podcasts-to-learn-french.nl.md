@@ -2,6 +2,7 @@
 title: "De 10 beste podcasts om Frans te leren, per niveau"
 excerpt: "Tien Franse podcasts die verschijnen, gesorteerd op niveau, met een test van tien minuten en een luister-lees-luisterlus die van een aflevering woorden maakt die blijven."
 publishedAt: "2026-12-06"
+updatedAt: "2026-12-26"
 draft: false
 cover: cover.jpg
 coverCredit: "Pierre-Auguste Renoir, Dance at Le Moulin de la Galette, 1876 · Musée d'Orsay"
@@ -152,7 +153,7 @@ Alleen luisteren leert je niet spreken. Combineer elk programma in deze lijst me
 
 Een programma zal je nooit vertellen of zijn volgende aflevering moeilijker is dan de vorige. Alleen de test kan je dat vertellen.
 
-Twee grenzen horen bij Lucerna, eerlijk gezegd. Er is nog geen native mobiele app, dus op de telefoon lees je voorlopig in de mobiele browser. En er is geen Anki-export, dus de woorden die je opslaat blijven in Lucerna's eigen herhaalsysteem en kunnen niet ergens anders heen worden meegenomen. Je eigen podcastaudio's importeren en automatisch uitlijnen met de transcriptie is ook geen functie die Lucerna vermeldt, dus behandel de transcriptie als tekst die je leest.
+Eén grens hoort bij Lucerna, eerlijk gezegd. Er is geen Anki-export, dus de woorden die je opslaat blijven in Lucerna's eigen herhaalsysteem en kunnen niet ergens anders heen worden meegenomen. Op een telefoon vind je de app in de App Store voor iPhone en iPad, of download je de Android-APK direct. Je eigen podcastaudio's importeren en automatisch uitlijnen met de transcriptie is ook geen functie die Lucerna vermeldt, dus behandel de transcriptie als tekst die je leest.
 
 Betaal niet voor wat gratis is. Alle tien programma's in deze lijst zijn gratis te beluisteren, en vier ervan publiceren ook gratis transcripties. Probeer de gratis programma's hierboven een maand lang en kijk wat de test van tien minuten zegt voordat je betaalt voor een podcastcursus of een transcriptieabonnement.
 

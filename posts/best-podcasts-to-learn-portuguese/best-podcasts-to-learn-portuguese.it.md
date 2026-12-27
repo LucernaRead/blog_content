@@ -2,6 +2,7 @@
 title: "Imparare il portoghese con i podcast: 10 programmi per livello"
 excerpt: "Dieci podcast in portoghese che pubblicano ancora, per livello, con un test di dieci minuti e un ciclo ascolta-leggi-ascolta che trasforma un episodio in parole che restano."
 publishedAt: "2026-12-09"
+updatedAt: "2026-12-26"
 draft: false
 cover: cover.jpg
 coverCredit: "Columbano Bordalo Pinheiro, O Grupo do Leão, 1885"
@@ -152,7 +153,7 @@ Ascoltare soltanto non ti insegnerà a parlare. Capire *não vejo a hora de te v
 
 Un podcast non ti dice mai che è troppo difficile per te. Il test di dieci minuti è il tuo segnale di difficoltà. Usalo.
 
-E due limiti onesti dello strumento in questo articolo. Lucerna non ha ancora un'app mobile nativa, né un'esportazione per Anki. Se vuoi le tue parole salvate in Anki, per ora le esporterai a mano. Non segnerà nemmeno le parole conosciute per te mentre giri pagina; quel passo è ancora manuale. E non pagare per ciò che è gratis. I dieci programmi qui sopra non costano nulla da ascoltare. I soldi sono nelle trascrizioni: Practice Portuguese, Carioca Connection, Speaking Brazilian e Slow Portuguese tengono le loro trascrizioni complete o i loro appunti dietro un abbonamento, mentre Leo, Portuguese Lab e Portuguesepedia li danno gratis.
+E un limite onesto dello strumento in questo articolo. Lucerna non ha un'esportazione per Anki. Se vuoi le tue parole salvate in Anki, per ora le esporterai a mano. Sul telefono, scaricala dall'App Store per iPhone e iPad, oppure scarica direttamente l'APK Android. Non segnerà nemmeno le parole conosciute per te mentre giri pagina; quel passo è ancora manuale. E non pagare per ciò che è gratis. I dieci programmi qui sopra non costano nulla da ascoltare. I soldi sono nelle trascrizioni: Practice Portuguese, Carioca Connection, Speaking Brazilian e Slow Portuguese tengono le loro trascrizioni complete o i loro appunti dietro un abbonamento, mentre Leo, Portuguese Lab e Portuguesepedia li danno gratis.
 
 Se vuoi il lato lettura della stessa abitudine, inizia con [i migliori audiolibri in portoghese per principianti](https://lucernaread.com/landing/blog/portuguese-audiobooks-for-beginners) e [imparare il portoghese leggendo](https://lucernaread.com/landing/blog/learn-portuguese-by-reading). Per i libri dietro i podcast, vedi [i libri in portoghese per principianti](https://lucernaread.com/landing/blog/portuguese-books-for-beginners) e [i racconti in portoghese per principianti](https://lucernaread.com/landing/blog/short-stories-in-portuguese-for-beginners). Il metodo di ascolto di questo articolo segue [imparare una lingua ascoltando](https://lucernaread.com/landing/blog/learn-a-language-by-listening).
 

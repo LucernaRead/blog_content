@@ -2,6 +2,7 @@
 title: "Aprender italiano a ler: quatro armadilhas, um teste e uma rotina"
 excerpt: "Um método de leitura feito para o italiano: quatro armadilhas da página, um teste de dez minutos para escolher o livro e uma rotina que une a página ao som."
 publishedAt: "2026-11-19"
+updatedAt: "2026-12-26"
 draft: false
 cover: cover.jpg
 coverCredit: "Silvestro Lega, Romantic Reading, c. 1870"
@@ -107,7 +108,7 @@ Mantenha o seu próprio dicionário. Um cartão por família de palavras, com a 
 
 Leia um pouco, na maioria dos dias. As formas verbais italianas e as palavras pequenas que sustentam uma frase tornam-se familiares com a repetição em intervalos curtos, e quinze páginas à noite vencem uma maratona de domingo que o deixa demasiado cansado para abrir o livro na segunda-feira. Quinze a vinte minutos por dia bastam. Terminar importa. Uma leitura graduada que termina dá-lhe todo o arco de uma história italiana de uma vez, finais incluídos, e os finais são onde as formas verbais e o conjuntivo deixam de ser uma tabela e passam a ser um hábito.
 
-Ainda não há uma aplicação móvel nativa, por isso leia no navegador do telemóvel quando tiver alguns minutos livres. Um capítulo no comboio conta tanto como um capítulo a uma secretária. Quando um livro terminado lhe pareceu confortável, prove o degrau seguinte antes de comprar seja o que for. A escada só se sobe um teste de cada vez.
+No telemóvel, descarregue-a na App Store no iPhone e no iPad, ou descarregue diretamente o Android APK, e leia quando tiver alguns minutos livres. Um capítulo no comboio conta tanto como um capítulo a uma secretária. Quando um livro terminado lhe pareceu confortável, prove o degrau seguinte antes de comprar seja o que for. A escada só se sobe um teste de cada vez.
 
 Não compre três livros de uma vez. Compre um, prove-o, termine-o, e deixe o teste escolher o seguinte. Uma prateleira de livros italianos por ler não ensina nada. Um livro terminado ensina a forma do seguinte.
 

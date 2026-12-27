@@ -2,6 +2,7 @@
 title: "Imparare una lingua ascoltando: metodo, test e percorso"
 excerpt: "Ascoltare funziona quando capisci quasi tutto. Un test di dieci minuti trova il livello, il ciclo ascolto-lettura-ascolto trattiene le parole e quattro gradini portano ai libri."
 publishedAt: "2026-12-03"
+updatedAt: "2026-12-26"
 draft: false
 cover: cover.jpg
 coverCredit: "Nainsukh, Music in the Night: Balwant Singh Listening to Music, 1748"
@@ -68,7 +69,7 @@ Sentire una parola non è lo stesso che trattenerla. Il tuo orecchio incontra la
 
 Salva le espressioni fisse come unità intere. *Fare fuori* significa sbarazzarsi di qualcuno. *Prendere in giro* significa prendere in giro. Se salvi *fare*, *fuori*, *prendere* e *giro* separatamente, impari quattro parole e perdi le espressioni stesse. In ogni lingua vale lo stesso: l'espressione è l'unità, non la parola dentro di essa.
 
-Tieni la tua lista, un libro alla volta, ogni parola con la frase da cui viene. In Lucerna, il quaderno del vocabolario conserva ogni parola con la sua frase, e le tre modalità di ripasso te la chiedono dopo. Inglese, tedesco e francese sono le tre lingue coperte dall'analisi delle frasi con IA di Lucerna, quindi in queste lingue puoi chiedere all'IA di spiegare una frase nel contesto con la tua chiave API. Nelle altre nove lingue, hai comunque la ricerca nel dizionario e il salvataggio con la frase. Nell'app desktop, la riproduzione degli audiolibri evidenzia ogni parola mentre suona, così puoi seguire il testo mentre ascolti. Non c'è ancora un'app mobile nativa, quindi per ora usa il browser del telefono quando ascolti dal cellulare.
+Tieni la tua lista, un libro alla volta, ogni parola con la frase da cui viene. In Lucerna, il quaderno del vocabolario conserva ogni parola con la sua frase, e le tre modalità di ripasso te la chiedono dopo. Inglese, tedesco e francese sono le tre lingue coperte dall'analisi delle frasi con IA di Lucerna, quindi in queste lingue puoi chiedere all'IA di spiegare una frase nel contesto con la tua chiave API. Nelle altre nove lingue, hai comunque la ricerca nel dizionario e il salvataggio con la frase. Nell'app desktop, la riproduzione degli audiolibri evidenzia ogni parola mentre suona, così puoi seguire il testo mentre ascolti. Per ascoltare sul telefono, prendila dall'App Store su iPhone e iPad, oppure scarica direttamente l'APK Android.
 
 ---
 

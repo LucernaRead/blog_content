@@ -2,6 +2,7 @@
 title: "Apprendre le chinois avec des podcasts : 10 émissions par niveau"
 excerpt: "Dix podcasts en mandarin par niveau HSK, un test de dix minutes, le point sur les émissions terminées et une boucle écoute-lecture-écoute qui ancre les mots."
 publishedAt: "2026-12-13"
+updatedAt: "2026-12-26"
 draft: false
 cover: cover.jpg
 coverCredit: "Liu Songnian, Listening to the Qin (Zither), 1150–after 1225 · Cleveland Museum of Art"
@@ -131,7 +132,7 @@ Puis lisez la transcription. Enregistrez les mots manqués en caractères avec p
 
 Puis écoutez encore. Les endroits qui étaient du bruit devraient maintenant être des mots. S'ils sont encore du bruit, l'épisode est au-dessus de votre niveau. Descendez d'un niveau et refaites le test le mois prochain.
 
-Quand une émission n'a pas de transcription, la boucle a besoin d'un texte venu d'ailleurs. C'est là que la lecture porte la charge. Importez un livre qui vous appartient, en EPUB, PDF ou TXT, dans [Lucerna](https://lucernaread.com/landing/blog/learn-chinese-by-reading). Enregistrez les mots que vous y rencontrez avec votre propre clé AI pour la traduction et l'analyse de phrases. Lucerna ne fournit pas de livres et ne fournit pas la clé. Vous apportez les deux. Le compte gratuit contient 5 livres et 200 mots enregistrés. Le chinois simplifié et le chinois traditionnel font partie des 12 langues avec un soutien plus profond, parmi 71 langues lisibles. Deux limites honnêtes ont leur place ici. Il n'y a pas encore d'export Anki en un clic, ni d'application mobile native. La version web s'ouvre dans un navigateur. Les versions de bureau couvrent macOS, Windows et Linux.
+Quand une émission n'a pas de transcription, la boucle a besoin d'un texte venu d'ailleurs. C'est là que la lecture porte la charge. Importez un livre qui vous appartient, en EPUB, PDF ou TXT, dans [Lucerna](https://lucernaread.com/landing/blog/learn-chinese-by-reading). Enregistrez les mots que vous y rencontrez avec votre propre clé AI pour la traduction et l'analyse de phrases. Lucerna ne fournit pas de livres et ne fournit pas la clé. Vous apportez les deux. Le compte gratuit contient 5 livres et 200 mots enregistrés. Le chinois simplifié et le chinois traditionnel font partie des 12 langues avec un soutien plus profond, parmi 71 langues lisibles. Une limite honnête a sa place ici. Il n'y a pas encore d'export Anki en un clic. La version web s'ouvre dans un navigateur, les versions de bureau couvrent macOS, Windows et Linux, et sur téléphone, l'application est disponible sur l'App Store pour iPhone et iPad ou en téléchargement direct au format APK pour Android.
 
 ---
 

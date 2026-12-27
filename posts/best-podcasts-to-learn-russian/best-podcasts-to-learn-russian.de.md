@@ -2,6 +2,7 @@
 title: "Russisch-Podcasts: 10 Sendungen für jedes Niveau"
 excerpt: "Zehn russische Podcasts nach GER-Niveau, ein Zehn-Minuten-Test und eine Hör-Lese-Schleife, mit der Wörter wirklich hängen bleiben."
 publishedAt: "2026-12-12"
+updatedAt: "2026-12-26"
 draft: false
 cover: cover.jpg
 coverCredit: "Wassily Kandinsky, Impression III (Concert), 1911 · Städtische Galerie im Lenbachhaus"
@@ -125,7 +126,7 @@ Lesen Sie dann das Transkript. Speichern Sie die Wörter, die Ihnen entgangen si
 
 Hören Sie dann noch einmal zu. Die Stellen, die Rauschen waren, sollten jetzt Wörter sein. Sind sie immer noch Rauschen, liegt die Folge über Ihrem Niveau. Gehen Sie ein Niveau herunter und wiederholen Sie den Test nächsten Monat.
 
-Wo eine Sendung kein Transkript hat, braucht die Schleife einen Text von woanders. Dort trägt das Lesen die Last. Importieren Sie ein Buch, das Ihnen gehört, als EPUB, PDF oder TXT, in [Lucerna](https://lucernaread.com/landing/blog/learn-russian-by-reading), und speichern Sie die Wörter, denen Sie dort begegnen, mit Ihrem eigenen KI-Schlüssel für Übersetzung und Satzanalyse. Lucerna liefert keine Bücher, und es liefert den Schlüssel nicht. Beides bringen Sie mit. Das kostenlose Konto hält 5 Bücher und 200 gespeicherte Wörter, und Russisch ist eine der 12 Sprachen mit tieferer Unterstützung unter 71 lesbaren Sprachen. Zwei ehrliche Grenzen gehören hierher. Es gibt noch keinen Anki-Export mit einem Klick, und keine native mobile App. Die Webversion öffnet sich im Browser, und Desktopversionen decken macOS, Windows und Linux ab.
+Wo eine Sendung kein Transkript hat, braucht die Schleife einen Text von woanders. Dort trägt das Lesen die Last. Importieren Sie ein Buch, das Ihnen gehört, als EPUB, PDF oder TXT, in [Lucerna](https://lucernaread.com/landing/blog/learn-russian-by-reading), und speichern Sie die Wörter, denen Sie dort begegnen, mit Ihrem eigenen KI-Schlüssel für Übersetzung und Satzanalyse. Lucerna liefert keine Bücher, und es liefert den Schlüssel nicht. Beides bringen Sie mit. Das kostenlose Konto hält 5 Bücher und 200 gespeicherte Wörter, und Russisch ist eine der 12 Sprachen mit tieferer Unterstützung unter 71 lesbaren Sprachen. Eine ehrliche Grenze gehört hierher. Es gibt noch keinen Anki-Export mit einem Klick. Die Webversion öffnet sich im Browser, Desktopversionen decken macOS, Windows und Linux ab, und auf dem Handy gibt es die App im App Store für iPhone und iPad oder als Android-APK zum direkten Download.
 
 ---
 

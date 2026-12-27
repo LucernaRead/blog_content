@@ -2,6 +2,7 @@
 title: "Learn a Language by Listening: Method, Test, Ladder"
 excerpt: "Listening works when you can almost follow it. A ten-minute test finds your level, a listen-read-listen loop keeps the words, and a four-stage ladder carries you to real books."
 publishedAt: "2026-12-03"
+updatedAt: "2026-12-26"
 draft: false
 cover: cover.jpg
 coverCredit: "Nainsukh, Music in the Night: Balwant Singh Listening to Music, 1748"
@@ -68,7 +69,7 @@ Hearing a word is not the same as keeping it. Your ear meets the changed shape, 
 
 Save fixed phrases as whole items. *Fare fuori* means to get rid of someone. *Prendere in giro* means to tease. If you save *fare*, *fuori*, *prendere*, and *giro* on their own, you learn four words and miss the phrases entirely. The same holds in every language. The phrase is the unit, not the word inside it.
 
-Keep your own list, one book at a time, with the sentence each word came from. In Lucerna, the vocabulary book stores each word with its sentence, and the three review modes quiz you on it later. English, German, and French are the three languages Lucerna's AI sentence analysis covers, so in those languages you can ask the AI to explain a sentence in context with your own API key. In the other nine languages, you still get dictionary lookup and saving with the sentence. On the desktop app, audiobook playback highlights each word as it sounds, so you can follow the text while you listen. There is no native mobile app yet, so for now use the mobile browser when you listen on your phone.
+Keep your own list, one book at a time, with the sentence each word came from. In Lucerna, the vocabulary book stores each word with its sentence, and the three review modes quiz you on it later. English, German, and French are the three languages Lucerna's AI sentence analysis covers, so in those languages you can ask the AI to explain a sentence in context with your own API key. In the other nine languages, you still get dictionary lookup and saving with the sentence. On the desktop app, audiobook playback highlights each word as it sounds, so you can follow the text while you listen. To listen on your phone, get it from the App Store on iPhone and iPad, or download the Android APK directly.
 
 ---
 

@@ -2,6 +2,7 @@
 title: "Японский по подкастам: 10 шоу по уровням"
 excerpt: "Десять японских подкастов, которые всё ещё выходят, по уровням JLPT: десятиминутный тест и цикл «слушай — читай — слушай», превращающий выпуск в слова, которые запоминаются."
 publishedAt: "2026-12-10"
+updatedAt: "2026-12-26"
 draft: false
 cover: cover.jpg
 coverCredit: "Katsushika Hokusai, Woman Reading a Letter, Edo period · Cincinnati Art Museum"
@@ -159,7 +160,7 @@ category: "lists"
 
 Подкаст никогда не скажет вам, что он слишком труден для вас. Десятиминутный тест — ваш сигнал сложности. Пользуйтесь им.
 
-И два честных ограничения инструмента в этой статье. У Lucerna пока нет собственного мобильного приложения и нет экспорта в Anki. Если хотите перенести сохранённые слова в Anki, пока что экспортируйте их вручную. Она также не будет сама отмечать слова известными, пока вы переворачиваете страницу; этот шаг пока делается вручную. И не платите за то, что бесплатно. Все десять шоу выше ничего не стоят для прослушивания. Деньги — в транскриптах: Slow Japanese, Miku Real Japanese и Easy Japanese держат полные транскрипты или конспекты за членством, а Норико, Томо и YUYU на YouTube дают их бесплатно.
+И одно честное ограничение инструмента в этой статье. У Lucerna нет экспорта в Anki. Если хотите перенести сохранённые слова в Anki, пока что экспортируйте их вручную. На телефоне скачайте её в App Store для iPhone и iPad или скачайте Android-APK напрямую. Она также не будет сама отмечать слова известными, пока вы переворачиваете страницу; этот шаг пока делается вручную. И не платите за то, что бесплатно. Все десять шоу выше ничего не стоят для прослушивания. Деньги — в транскриптах: Slow Japanese, Miku Real Japanese и Easy Japanese держат полные транскрипты или конспекты за членством, а Норико, Томо и YUYU на YouTube дают их бесплатно.
 
 Если хотите читательскую сторону той же привычки, начните с [best Japanese audiobooks for beginners](https://lucernaread.com/landing/blog/japanese-audiobooks-for-beginners) и [learn Japanese by reading](https://lucernaread.com/landing/blog/learn-japanese-by-reading). Книги, стоящие за подкастами, смотрите в [Japanese books for beginners](https://lucernaread.com/landing/blog/japanese-books-for-beginners) и [short stories in Japanese for beginners](https://lucernaread.com/landing/blog/short-stories-in-japanese-for-beginners). Метод аудирования в этой статье следует [learn a language by listening](https://lucernaread.com/landing/blog/learn-a-language-by-listening).
 

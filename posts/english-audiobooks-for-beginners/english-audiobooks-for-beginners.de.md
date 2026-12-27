@@ -2,6 +2,7 @@
 title: "Englische Hörbücher für Anfänger: Hören und lernen"
 excerpt: "Wähle ein englisches Hörbuch auf deinem Niveau, teste es in zehn Minuten und verwandle Gehörtes mit der Hör-Lese-Hör-Schleife in Wörter, die bleiben."
 publishedAt: "2026-12-02"
+updatedAt: "2026-12-26"
 draft: false
 cover: cover.jpg
 coverCredit: "Lawrence Alma-Tadema, A Reading from Homer, 1885 · Philadelphia Museum of Art"
@@ -112,7 +113,7 @@ Ein Wort zu hören ist nicht dasselbe, wie es zu behalten. Englische Verben änd
 
 Speichere feste Wendungen als ganze Einheiten. *By the way* heißt übrigens. *On the other hand* heißt andererseits. *As a matter of fact* heißt tatsächlich. Wenn du *way*, *hand* und *matter* einzeln speicherst, lernst du drei Wörter und verpasst die Wendungen vollständig.
 
-Führe deine eigene Liste, ein Buch nach dem anderen, mit dem Satz, aus dem jedes Wort stammt. In Lucerna speichert das Vokabelheft jedes Wort mit seinem Satz, und die drei Wiederholungsmodi fragen dich später danach ab. Englisch ist eine der drei Sprachen, die Lucernas KI-Satzanalyse abdeckt, neben Deutsch und Französisch, sodass du die KI mit deinem eigenen API-Schlüssel bitten kannst, einen Satz im Zusammenhang zu erklären. In der Desktop-App hebt die Hörbuchwiedergabe jedes Wort hervor, während es klingt, sodass du dem Text beim Hören folgen kannst. Eine native mobile App gibt es noch nicht, also nutze vorerst den mobilen Browser, wenn du auf dem Handy hörst.
+Führe deine eigene Liste, ein Buch nach dem anderen, mit dem Satz, aus dem jedes Wort stammt. In Lucerna speichert das Vokabelheft jedes Wort mit seinem Satz, und die drei Wiederholungsmodi fragen dich später danach ab. Englisch ist eine der drei Sprachen, die Lucernas KI-Satzanalyse abdeckt, neben Deutsch und Französisch, sodass du die KI mit deinem eigenen API-Schlüssel bitten kannst, einen Satz im Zusammenhang zu erklären. In der Desktop-App hebt die Hörbuchwiedergabe jedes Wort hervor, während es klingt, sodass du dem Text beim Hören folgen kannst. Wenn du auf dem Handy hören willst, hol sie dir auf iPhone und iPad aus dem App Store oder lade für Android die APK direkt herunter.
 
 ---
 

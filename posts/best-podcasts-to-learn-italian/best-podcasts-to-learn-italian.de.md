@@ -2,6 +2,7 @@
 title: "Die besten Podcasts zum Italienischlernen: 10 Sendungen nach Niveau"
 excerpt: "Zehn italienische Podcasts, die noch erscheinen, nach Niveau sortiert, mit einem Zehn-Minuten-Test und einer Hör-Lese-Hör-Schleife, die aus einer Folge Wörter macht, die bleiben."
 publishedAt: "2026-12-08"
+updatedAt: "2026-12-26"
 draft: false
 cover: cover.jpg
 coverCredit: "Antonello da Messina, St Jerome in His Study, c. 1474 · National Gallery, London"
@@ -152,7 +153,7 @@ Hören allein lehrt dich nicht sprechen. *Ce lo puoi dire?* zu verstehen ist nic
 
 Ein Podcast sagt dir nie, dass er zu schwer für dich ist. Der Zehn-Minuten-Test ist dein Schwierigkeitssignal. Benutze ihn.
 
-Und zwei ehrliche Grenzen des Werkzeugs in diesem Artikel: Lucerna hat noch keine native mobile App, und es gibt keinen Anki-Export. Wer seine gespeicherten Wörter in Anki haben will, exportiert sie vorerst von Hand. Und bezahle nicht für das, was kostenlos ist: Acht der zehn Sendungen oben kosten nichts zum Hören, und die zwei, die etwas verlangen, verlangen es für ihr bestes Material, Transkripte und Notizen, nicht für das Audio.
+Und eine ehrliche Grenze des Werkzeugs in diesem Artikel: Lucerna hat keinen Anki-Export. Wer seine gespeicherten Wörter in Anki haben will, exportiert sie vorerst von Hand. Auf dem Telefon bekommst du sie im App Store für iPhone und iPad, oder du lädst die Android-APK direkt herunter. Und bezahle nicht für das, was kostenlos ist: Acht der zehn Sendungen oben kosten nichts zum Hören, und die zwei, die etwas verlangen, verlangen es für ihr bestes Material, Transkripte und Notizen, nicht für das Audio.
 
 Wer die Leseseite derselben Gewohnheit sehen will, beginnt mit [italienischen Hörbüchern für Anfänger](https://lucernaread.com/landing/blog/italian-audiobooks-for-beginners) und [Italienisch lernen durch Lesen](https://lucernaread.com/landing/blog/learn-italian-by-reading). Die Bücher hinter den Podcasts stehen in [italienischen Büchern für Anfänger](https://lucernaread.com/landing/blog/italian-books-for-beginners) und [Kurzgeschichten auf Italienisch für Anfänger](https://lucernaread.com/landing/blog/short-stories-in-italian-for-beginners). Die Hörmethode in diesem Artikel folgt [Eine Sprache durch Hören lernen](https://lucernaread.com/landing/blog/learn-a-language-by-listening).
 

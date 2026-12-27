@@ -2,6 +2,7 @@
 title: "Audiolibri in francese per principianti: ascoltare e imparare"
 excerpt: "Scegli un audiolibro in francese al tuo livello, provalo in dieci minuti e usa il ciclo ascolta-leggi-riascolta per ricordare ciò che ascolti."
 publishedAt: "2026-11-22"
+updatedAt: "2026-12-26"
 draft: false
 cover: cover.jpg
 coverCredit: "Pierre-Auguste Renoir, Luncheon of the Boating Party, 1880–1881 · The Phillips Collection"
@@ -114,7 +115,7 @@ Sentire una parola non è lo stesso che tenerla. I verbi francesi cambiano forma
 
 Salva le espressioni fisse come voci intere. *Avoir beau faire* significa fare qualcosa invano. *Il s'agit de* significa si tratta di. *Avoir l'habitude de* significa essere abituato a. Se salvi *beau* e *s'agit* da soli, impari due parole e perdi l'espressione intera.
 
-Tieni la tua lista, un libro alla volta, con la frase da cui viene ogni parola. In Lucerna, il quaderno di vocabolario conserva ogni parola con la sua frase, e le tre modalità di ripasso te la chiedono dopo. Nell'app desktop, la riproduzione degli audiolibri evidenzia ogni parola mentre suona, così puoi seguire il testo mentre ascolti. Non c'è ancora un'app mobile nativa, quindi per ora usa il browser del telefono quando ascolti dal telefono.
+Tieni la tua lista, un libro alla volta, con la frase da cui viene ogni parola. In Lucerna, il quaderno di vocabolario conserva ogni parola con la sua frase, e le tre modalità di ripasso te la chiedono dopo. Nell'app desktop, la riproduzione degli audiolibri evidenzia ogni parola mentre suona, così puoi seguire il testo mentre ascolti. Quando ascolti sul telefono, scaricala dall'App Store su iPhone e iPad, oppure scarica direttamente l'Android APK.
 
 ---
 

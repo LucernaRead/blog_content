@@ -2,6 +2,7 @@
 title: "学韩语的播客：按等级选十档"
 excerpt: "十档韩语播客按TOPIK等级排好，附十分钟自测、哪些已停更的实话，还有听读听一轮把一集变成生词的方法。"
 publishedAt: "2026-12-11"
+updatedAt: "2026-12-26"
 draft: false
 cover: cover.jpg
 coverCredit: "Shin Yun-bok, Throwing Arrows into a Pot under the Trees (Imhatuho)"
@@ -127,7 +128,7 @@ category: "lists"
 
 再听一遍。刚才还是噪音的地方，现在应该是词了。如果还是噪音，这一集高过你的等级。降一档，下个月再测。
 
-节目没有逐字稿时，这套循环需要别处的文本。这时靠阅读补上。把你自己的一本书以EPUB、PDF或TXT导入[Lucerna](https://lucernaread.com/landing/blog/learn-korean-by-reading)，用你自己的AI key做翻译和句子分析，存下遇到的词。Lucerna不提供书，也不提供key，两样都由你带来。免费账号可放5本书、存200个生词。两个实在的限制写在这里。目前没有一键导出Anki，也没有原生手机应用。网页版在浏览器里打开，桌面版支持macOS、Windows和Linux。
+节目没有逐字稿时，这套循环需要别处的文本。这时靠阅读补上。把你自己的一本书以EPUB、PDF或TXT导入[Lucerna](https://lucernaread.com/landing/blog/learn-korean-by-reading)，用你自己的AI key做翻译和句子分析，存下遇到的词。Lucerna不提供书，也不提供key，两样都由你带来。免费账号可放5本书、存200个生词。一个实在的限制写在这里。目前没有一键导出Anki。网页版在浏览器里打开，桌面版支持macOS、Windows和Linux，手机上可在App Store下载iPhone和iPad版，或直接下载Android APK。
 
 ---
 

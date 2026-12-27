@@ -2,6 +2,7 @@
 title: "Spaanse luisterboeken voor beginners: luister, lees en onthoud"
 excerpt: "Kies een Spaans luisterboek op jouw niveau, test het in tien minuten en maak van wat je hoort woorden die blijven met een luister-lees-luisterronde."
 publishedAt: "2026-11-21"
+updatedAt: "2026-12-26"
 draft: false
 cover: cover.jpg
 coverCredit: "Ferdinand Keller, Scheherazade und Sultan Schariar, 1880"
@@ -98,7 +99,7 @@ Een woord horen is niet hetzelfde als het houden. Spaanse werkwoorden veranderen
 
 Onthoud vaste uitdrukkingen als hele eenheden, niet als losse woorden. *Darse cuenta de* betekent iets opmerken. *Echar de menos* betekent iemand missen. Als je *cuenta* en *menos* apart onthoudt, leer je twee woorden en mis je de uitdrukking helemaal.
 
-Houd je eigen lijst bij, één boek tegelijk, elk woord met de zin waar het uit komt. In Lucerna bewaart het woordenboek elk woord met zijn zin, en de drie herhalingsmodi vragen het later opnieuw. In de desktop-app licht het afspelen van een luisterboek elk woord uit terwijl het klinkt, zodat je de tekst kunt volgen terwijl je luistert. Er is nog geen native mobiele app, dus lees op je telefoon voorlopig in de browser.
+Houd je eigen lijst bij, één boek tegelijk, elk woord met de zin waar het uit komt. In Lucerna bewaart het woordenboek elk woord met zijn zin, en de drie herhalingsmodi vragen het later opnieuw. In de desktop-app licht het afspelen van een luisterboek elk woord uit terwijl het klinkt, zodat je de tekst kunt volgen terwijl je luistert. Als je op je telefoon luistert, installeer je hem op iPhone en iPad via de App Store, of je downloadt de Android APK direct.
 
 ---
 

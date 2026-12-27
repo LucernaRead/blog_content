@@ -2,6 +2,7 @@
 title: "De beste podcasts om Spaans te leren: 10 shows per niveau"
 excerpt: "Tien Spaanse podcasts die nog verschijnen, gesorteerd per niveau, met een test van tien minuten en een luister-lees-luisterlus die van gehoord materiaal blijvende woorden maakt."
 publishedAt: "2026-12-05"
+updatedAt: "2026-12-26"
 draft: false
 cover: cover.jpg
 coverCredit: "Joaquín Sorolla, Sewing the Sail, 1896 · Galleria Internazionale d'Arte Moderna, Venice"
@@ -134,7 +135,7 @@ Alleen luisteren leert je niet spreken. Combineer elke show in deze lijst met ec
 
 Een show beoordeelt zichzelf niet. Hij zegt je nooit of zijn volgende aflevering moeilijker is dan de vorige. Dat kan alleen de test.
 
-Twee grenzen horen bij Lucerna en moeten eerlijk worden genoemd. Er is nog geen native mobiele app, dus op je telefoon lees je in de mobiele browser. En er is geen Anki-export, dus de opgeslagen woorden blijven in Lucerna's eigen herhaalsysteem en kunnen niet ergens anders heen worden meegenomen. Je eigen podcastaudio importeren met automatische uitlijning op het transcript is ook geen functie die Lucerna belooft. Behandel het transcript dus als tekst om te lezen, niet als audio die je positie volgt.
+Eén grens hoort bij Lucerna en moet eerlijk worden genoemd. Er is geen Anki-export, dus de opgeslagen woorden blijven in Lucerna's eigen herhaalsysteem en kunnen niet ergens anders heen worden meegenomen. Op je telefoon haal je de app op iPhone en iPad uit de App Store, of download je voor Android direct de APK. Je eigen podcastaudio importeren met automatische uitlijning op het transcript is ook geen functie die Lucerna belooft. Behandel het transcript dus als tekst om te lezen, niet als audio die je positie volgt.
 
 Betaal niet voor wat gratis is. Alle tien shows in deze lijst zijn gratis te beluisteren, en de transcripten van Radio Ambulante zijn ook gratis. Probeer de gratis shows hierboven een maand lang en kijk wat de test van tien minuten zegt, voordat je betaalt voor een podcastcursus of een transcriptabonnement.
 

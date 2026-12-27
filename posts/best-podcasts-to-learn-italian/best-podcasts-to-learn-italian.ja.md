@@ -2,6 +2,7 @@
 title: "イタリア語学習におすすめのポッドキャスト10選"
 excerpt: "今も更新中のイタリア語ポッドキャスト10番組をレベル別に紹介。10分テストと「聴く・読む・聴く」ループ付き。"
 publishedAt: "2026-12-08"
+updatedAt: "2026-12-26"
 draft: false
 cover: cover.jpg
 coverCredit: "Antonello da Messina, St Jerome in His Study, c. 1474 · National Gallery, London"
@@ -152,7 +153,7 @@ category: "lists"
 
 ポッドキャストは、自分が難しすぎることを教えてくれない。10分テストが難しさの信号だ。使おう。
 
-そしてこの記事のツールの正直な制限が2つある。Lucernaにはまだネイティブのモバイルアプリがなく、Ankiへの書き出しもない。保存した単語をAnkiに入れたければ、今は手で書き出すしかない。無料のものにお金を払わないこと。上の10番組のうち8番組は聴くのが無料で、料金を取る2番組がお金を取るのは最良の材料、つまりテキストとノートであって、音声ではない。
+そしてこの記事のツールの正直な制限が1つある。LucernaにはAnkiへの書き出しがない。保存した単語をAnkiに入れたければ、今は手で書き出すしかない。スマートフォンでは、iPhoneとiPadはApp Storeから入手でき、AndroidはAPKを直接ダウンロードできる。無料のものにお金を払わないこと。上の10番組のうち8番組は聴くのが無料で、料金を取る2番組がお金を取るのは最良の材料、つまりテキストとノートであって、音声ではない。
 
 読む側の同じ習慣が知りたければ、[イタリア語初心者向けオーディオブック](https://lucernaread.com/landing/blog/italian-audiobooks-for-beginners)と[読書でイタリア語を学ぶ](https://lucernaread.com/landing/blog/learn-italian-by-reading)から始めよう。ポッドキャストの背後にある本は、[イタリア語初心者向けの本](https://lucernaread.com/landing/blog/italian-books-for-beginners)と[イタリア語初心者向け短編小説](https://lucernaread.com/landing/blog/short-stories-in-italian-for-beginners)にある。この記事の聴き方は[聴いて言語を学ぶ](https://lucernaread.com/landing/blog/learn-a-language-by-listening)に沿っている。
 

@@ -2,6 +2,7 @@
 title: "Audiolivros em português para iniciantes: como ouvir e aprender"
 excerpt: "Escolha um audiolivro em português do seu nível, teste-o em dez minutos e use o ciclo ouvir-ler-ouvir para transformar o que ouve em palavras que ficam."
 publishedAt: "2026-11-24"
+updatedAt: "2026-12-26"
 draft: false
 cover: cover.jpg
 coverCredit: "José Ferraz de Almeida Júnior, The Guitar Player (O Violeiro), 1899 · Pinacoteca de São Paulo"
@@ -116,7 +117,7 @@ Guarde um substantivo com o seu gênero, como *a casa* e *o livro*. Uma palavra 
 
 ==Um verbo, um registro, qualquer que seja a forma que o seu ouvido encontrar.==
 
-Guarde a sua própria lista, um livro de cada vez, com a frase de onde cada palavra veio. Separe em cinco pilhas enquanto avança: palavras que você nunca viu, palavras que viu uma vez, palavras que está aprendendo, palavras que reconhece e palavras que sabe. As pilhas são a medida. Quando a pilha do "sei" cresce e a do "nunca vi" encolhe de um livro para o outro, você está melhorando. No Lucerna, o caderno de vocabulário guarda cada palavra com a sua frase, e os três modos de revisão testam você depois. Um limite honesto: a análise de frases por IA do Lucerna hoje cobre inglês, alemão e francês, então para o português você trabalha com consultas ao dicionário e o caderno de vocabulário, não com explicações de gramática por IA. No aplicativo de desktop, a reprodução de audiolivros destaca cada palavra enquanto ela soa, então dá para acompanhar o texto enquanto ouve. Ainda não há aplicativo móvel nativo, então por enquanto use o navegador do celular quando ouvir no telefone.
+Guarde a sua própria lista, um livro de cada vez, com a frase de onde cada palavra veio. Separe em cinco pilhas enquanto avança: palavras que você nunca viu, palavras que viu uma vez, palavras que está aprendendo, palavras que reconhece e palavras que sabe. As pilhas são a medida. Quando a pilha do "sei" cresce e a do "nunca vi" encolhe de um livro para o outro, você está melhorando. No Lucerna, o caderno de vocabulário guarda cada palavra com a sua frase, e os três modos de revisão testam você depois. Um limite honesto: a análise de frases por IA do Lucerna hoje cobre inglês, alemão e francês, então para o português você trabalha com consultas ao dicionário e o caderno de vocabulário, não com explicações de gramática por IA. No aplicativo de desktop, a reprodução de audiolivros destaca cada palavra enquanto ela soa, então dá para acompanhar o texto enquanto ouve. Para ouvir no telefone, obtenha-a na App Store no iPhone e no iPad, ou baixe diretamente o APK do Android.
 
 ---
 

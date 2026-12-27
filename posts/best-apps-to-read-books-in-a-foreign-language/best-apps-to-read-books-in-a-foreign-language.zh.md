@@ -2,6 +2,7 @@
 title: "外语阅读 App：七款横评"
 excerpt: "七款外语阅读 App 同一把尺子量：能不能读自己的书、查词帮多少、生词怎么办、一年多少钱。价格与额度 2026 年 12 月 1 日核对。"
 publishedAt: "2026-12-01"
+updatedAt: "2026-12-26"
 draft: false
 cover: cover.jpg
 coverCredit: "James Jebusa Shannon, Woman Reading a Book on a Beach, c. 1891–96 · Metropolitan Museum of Art"
@@ -35,7 +36,7 @@ Lucerna 也在七款里。表格里它和其他六款一个待遇，写它短板
 
 | App | 自己的书 | 读的时候怎么帮 | 音频 | 生词怎么办 | 平台 | 价格 |
 | --- | --- | --- | --- | --- | --- | --- |
-| **Lucerna** | EPUB、PDF、TXT | 点词翻译；英、德、法有 AI 句子解析 | 没有内置音频 | 连同原句一起存；暂不支持导出 | 网页、macOS、Windows、Linux | 免费：不注册试用 1 本书、5 个生词；免费账号 5 本书、200 个生词 |
+| **Lucerna** | EPUB、PDF、TXT、HTML；扫描版PDF可用OCR | 点词翻译；英、德、法有 AI 句子解析 | 整页朗读（Lucerna Cloud 云端语音）；桌面版有本地语音和逐词高亮的有声书 | 连同原句一起存；暂不支持导出 | 网页、macOS、Windows、Linux、iPhone、iPad、Android（APK） | 免费：不注册试用 1 本书、5 个生词；免费账号 5 本书、200 个生词；Lucerna Cloud 每月 $3 或每年 $30 |
 | **LingQ** | EPUB、PDF、网页、视频 | 点词翻译；生词状态标色 | TTS 与音频 | 连同短语一起存；内置间隔重复 | 网页、iOS、Android | 免费：20 个生词、5 次导入；高级版每月 14.99 美元或每年 119.99 美元 |
 | **Readlang** | EPUB、TXT、网页 | 点词翻译；AI 讲解 | TTS | 闪卡；可导出到 Anki | 网页、浏览器扩展 | 免费：每天 10 个短语；高级版每月 6 美元或每年 48 美元 |
 | **Beelinguapp** | 不行，只有自选故事 | 双语对照 | 旁白音频，卡拉 OK 高亮 | 词汇表与闪卡 | iOS、Android | 免费版带广告；高级版每月 7.99 美元或每年 49.90 美元 |
@@ -51,7 +52,7 @@ Lucerna 也在七款里。表格里它和其他六款一个待遇，写它短板
 
 Lucerna 是给已经有书的人准备的阅读器。你把自己的 EPUB、PDF 或 TXT 导进来，71 种语言都能读，在网页或桌面端读。翻译和句子解析走你自己的大模型 key，来自 OpenAI、Anthropic、DeepSeek、Kimi、Groq、硅基流动或兼容接口，也可以在桌面端接本地模型，比如 Ollama、LM Studio 或 llama.cpp，离线用，免费。免费账号能放 5 本书、200 个生词，跨设备同步。
 
-AI 句子解析覆盖英语、德语、法语。其他语言只有词典查询和连同原句存词。没有内置书库，也没有手机 App。**适合：** 手里有自己的书、想用自己 AI key 的读者。
+AI 句子解析覆盖英语、德语、法语。其他语言只有词典查询和连同原句存词。有内置的 Project Gutenberg 书库，不过带自己的书仍是主线；手机上可在 App Store 下载 iPhone 和 iPad 版，或直接下载 Android APK。**适合：** 手里有自己的书、想用自己 AI key 的读者。
 
 ### LingQ
 
@@ -115,7 +116,7 @@ Lucerna 的免费账号不要钱，额度写在上面。它的付费方案在官
 
 Lucerna 不是这张单子上什么都有的那一个，短板很具体。
 
-它没有原生手机 App，手机上用移动浏览器读。它暂不支持导出到 Anki 或 CSV，存下来的词还留在 Lucerna 里。AI 句子解析只覆盖英语、德语、法语；其他语言只有词典查询和连同原句存词。它不按认识程度给生词标色，也不带内置书库，因为书是你自己带来的。
+手机上可在 App Store 下载 iPhone 和 iPad 版，或直接下载 Android APK。它暂不支持导出到 Anki 或 CSV，存下来的词还留在 Lucerna 里。AI 句子解析只覆盖英语、德语、法语；其他语言只有词典查询和连同原句存词。它不按认识程度给生词标色，也带内置的 Project Gutenberg 书库，不过带自己的书仍是主线。
 
 如果其中哪一条正是你最需要的，就选有那条的 App。LingQ 跨书追踪生词状态。Readlang 能导出到 Anki。Beelinguapp 就是为手机做的。合你习惯的阅读器，胜过功能清单最长的阅读器。
 
@@ -133,7 +134,7 @@ Lucerna 不是这张单子上什么都有的那一个，短板很具体。
 
 ### 只在手机上读，选哪款？
 
-Beelinguapp 就是为手机做的，LingQ 的手机 App 也很完整，高级版支持离线学习。Lucerna 在移动浏览器里能用，但没有原生 App；Lute 是装在电脑上的自托管阅读器。
+Beelinguapp 就是为手机做的，LingQ 的手机 App 也很完整，高级版支持离线学习。Lucerna 在 iPhone 和 iPad 上可通过 App Store 下载，Android 版可直接下载 APK；Lute 是装在电脑上的自托管阅读器。
 
 ### 我的语言不是英语、德语或法语，怎么办？
 

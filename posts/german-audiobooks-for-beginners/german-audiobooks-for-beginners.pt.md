@@ -2,6 +2,7 @@
 title: "Audiolivros em alemão para iniciantes: ouvir e aprender"
 excerpt: "Escolha um audiolivro em alemão no seu nível, teste-o em dez minutos e transforme o que ouve em palavras que ficam com o ciclo ouvir-ler-ouvir."
 publishedAt: "2026-11-23"
+updatedAt: "2026-12-26"
 draft: false
 cover: cover.jpg
 coverCredit: "Adolph Menzel, Flute Concert of Frederick the Great at Sanssouci, 1850–1852 · Alte Nationalgalerie, Berlin"
@@ -114,7 +115,7 @@ Guarde um substantivo com o seu género e o seu plural, como *der Bahnhof* e *di
 
 ==Um verbo, uma entrada, seja qual for a forma que o seu ouvido encontra.==
 
-Mantenha a sua própria lista, um livro de cada vez, com a frase de origem de cada palavra. No Lucerna, o caderno de vocabulário guarda cada palavra com a sua frase, e os três modos de revisão perguntam-na mais tarde. O alemão é uma das línguas com análise completa de frases por IA no Lucerna, por isso pode perguntar porque um verbo está no fim da frase e obter uma resposta baseada nessa frase. Na aplicação de secretária, a reprodução do audiolivro destaca cada palavra enquanto soa, por isso pode seguir o texto enquanto ouve. Ainda não há aplicação móvel nativa, por isso, por agora, use o navegador móvel quando ouvir no telefone.
+Mantenha a sua própria lista, um livro de cada vez, com a frase de origem de cada palavra. No Lucerna, o caderno de vocabulário guarda cada palavra com a sua frase, e os três modos de revisão perguntam-na mais tarde. O alemão é uma das línguas com análise completa de frases por IA no Lucerna, por isso pode perguntar porque um verbo está no fim da frase e obter uma resposta baseada nessa frase. Na aplicação de secretária, a reprodução do audiolivro destaca cada palavra enquanto soa, por isso pode seguir o texto enquanto ouve. Quando ouvir no telefone, descarregue-a na App Store no iPhone e no iPad, ou descarregue diretamente o Android APK.
 
 ---
 

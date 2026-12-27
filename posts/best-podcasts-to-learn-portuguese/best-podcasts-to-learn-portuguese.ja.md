@@ -2,6 +2,7 @@
 title: "ポルトガル語ポッドキャスト10選：レベル別"
 excerpt: "今も更新中のポルトガル語ポッドキャスト10本をレベル別に紹介。10分テストと「聴く・読む・聴く」ループで、1回分を定着する単語に変える。"
 publishedAt: "2026-12-09"
+updatedAt: "2026-12-26"
 draft: false
 cover: cover.jpg
 coverCredit: "Columbano Bordalo Pinheiro, O Grupo do Leão, 1885"
@@ -152,7 +153,7 @@ category: "lists"
 
 ポッドキャストは、自分があなたには難しすぎるとは決して言わない。10分テストが難易度の合図だ。使おう。
 
-そして、この記事のツールの正直な制限が2つある。Lucernaにはまだネイティブのモバイルアプリがなく、Ankiへの書き出しもない。保存した単語をAnkiに入れたいなら、今は手で書き出すしかない。ページをめくるときに既知の単語を自動で印付けすることもしない。その手順はまだ手作業だ。そして無料のものにお金を払わないこと。上の10本は聴くのにどれも無料だ。お金はテキストのところにある。Practice Portuguese、Carioca Connection、Speaking Brazilian、Slow Portugueseは全文テキストやノートを会員制の後ろに置き、Leo、Portuguese Lab、Portuguesepediaは無料で出している。
+そして、この記事のツールの正直な制限が1つある。LucernaにはAnkiへの書き出しがない。保存した単語をAnkiに入れたいなら、今は手で書き出すしかない。スマートフォンでは、iPhoneとiPadはApp Storeから入手でき、AndroidはAPKを直接ダウンロードできる。ページをめくるときに既知の単語を自動で印付けすることもしない。その手順はまだ手作業だ。そして無料のものにお金を払わないこと。上の10本は聴くのにどれも無料だ。お金はテキストのところにある。Practice Portuguese、Carioca Connection、Speaking Brazilian、Slow Portugueseは全文テキストやノートを会員制の後ろに置き、Leo、Portuguese Lab、Portuguesepediaは無料で出している。
 
 同じ習慣の読書側が見たければ、[初心者向けポルトガル語オーディオブック](https://lucernaread.com/landing/blog/portuguese-audiobooks-for-beginners)と[読んでポルトガル語を学ぶ](https://lucernaread.com/landing/blog/learn-portuguese-by-reading)から始めよう。ポッドキャストの背後にある本は、[初心者向けポルトガル語の本](https://lucernaread.com/landing/blog/portuguese-books-for-beginners)と[初心者向けポルトガル語短編](https://lucernaread.com/landing/blog/short-stories-in-portuguese-for-beginners)にある。この記事の聴き方は、[聴いて言語を学ぶ](https://lucernaread.com/landing/blog/learn-a-language-by-listening)に沿っている。
 

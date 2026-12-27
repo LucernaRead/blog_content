@@ -2,6 +2,7 @@
 title: "學日語播客 10 檔：按 JLPT 等級分"
 excerpt: "10 檔仍在更新的日語播客，按 JLPT 等級排好。附十分鐘水平測試，和一套聽讀循環，讓一期節目變成記得住的詞。"
 publishedAt: "2026-12-10"
+updatedAt: "2026-12-26"
 draft: false
 cover: cover.jpg
 coverCredit: "Katsushika Hokusai, Woman Reading a Letter, Edo period · Cincinnati Art Museum"
@@ -159,7 +160,7 @@ category: "lists"
 
 播客永遠不會告訴你它對你來說太難了。十分鐘測試就是你的難度信號。用它。
 
-還有這篇文章裡工具的兩個誠實限制。Lucerna 還沒有原生手機應用程式，也沒有 Anki 匯出。想把存下的詞放進 Anki，現在只能手工匯出。它也不會在你翻頁時替你把詞標為已認識，這一步還是手工的。不要為免費的東西花錢。上面 10 檔節目聽起來全是免費的。錢花在文本上：Slow Japanese、Miku Real Japanese 和 Easy Japanese 把完整文本或筆記放在會員區後面，Noriko、Tomo 和 YouTube 上的 YUYU 免費提供。
+還有這篇文章裡工具的一個誠實限制。Lucerna 沒有 Anki 匯出。想把存下的詞放進 Anki，現在只能手工匯出。手機上用，iPhone 和 iPad 從 App Store 下載，Android 直接下載 APK。它也不會在你翻頁時替你把詞標為已認識，這一步還是手工的。不要為免費的東西花錢。上面 10 檔節目聽起來全是免費的。錢花在文本上：Slow Japanese、Miku Real Japanese 和 Easy Japanese 把完整文本或筆記放在會員區後面，Noriko、Tomo 和 YouTube 上的 YUYU 免費提供。
 
 想練閱讀那一半的習慣，從 [best Japanese audiobooks for beginners](https://lucernaread.com/landing/blog/japanese-audiobooks-for-beginners) 和 [learn Japanese by reading](https://lucernaread.com/landing/blog/learn-japanese-by-reading) 開始。播客背後的書，見 [Japanese books for beginners](https://lucernaread.com/landing/blog/japanese-books-for-beginners) 和 [short stories in Japanese for beginners](https://lucernaread.com/landing/blog/short-stories-in-japanese-for-beginners)。這篇文章裡的聽力方法，沿用 [learn a language by listening](https://lucernaread.com/landing/blog/learn-a-language-by-listening)。
 

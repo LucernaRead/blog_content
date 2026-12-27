@@ -2,6 +2,7 @@
 title: "Apprendre l'italien en lisant : quatre pièges, un test, une routine"
 excerpt: "Une méthode de lecture faite pour l'italien lui-même : quatre pièges de la page, un test de dix minutes pour choisir un livre, et une routine qui marie la page au son."
 publishedAt: "2026-11-19"
+updatedAt: "2026-12-26"
 draft: false
 cover: cover.jpg
 coverCredit: "Silvestro Lega, Romantic Reading, c. 1870"
@@ -107,7 +108,7 @@ Tenez votre propre dictionnaire. Une fiche par famille de mots, avec votre propr
 
 Lisez un peu, presque tous les jours. Les formes verbales italiennes et les petits mots qui portent une phrase deviennent familiers par la répétition à courts intervalles, et quinze pages le soir battent un marathon du dimanche qui vous laisse trop fatigué pour ouvrir le livre le lundi. Quinze à vingt minutes par jour suffisent. Terminer compte. Une lecture graduée terminée vous donne tout l'arc d'une histoire italienne en une fois, fins comprises, et les fins sont l'endroit où les formes verbales et le subjonctif cessent d'être un tableau et deviennent une habitude.
 
-Il n'y a pas encore d'application mobile native, alors lisez dans le navigateur du téléphone quand vous avez quelques minutes. Un chapitre dans le train compte autant qu'un chapitre à un bureau. Quand un livre terminé vous a semblé confortable, goûtez l'échelon suivant avant d'acheter quoi que ce soit. L'échelle ne se monte qu'un test à la fois.
+Sur téléphone, téléchargez-la depuis l'App Store sur iPhone et iPad, ou téléchargez directement l'Android APK, et lisez quand vous avez quelques minutes. Un chapitre dans le train compte autant qu'un chapitre à un bureau. Quand un livre terminé vous a semblé confortable, goûtez l'échelon suivant avant d'acheter quoi que ce soit. L'échelle ne se monte qu'un test à la fois.
 
 N'achetez pas trois livres d'un coup. Achetez-en un, goûtez-le, terminez-le, et laissez le test choisir le suivant. Une étagère de livres italiens non lus n'enseigne rien. Un livre terminé enseigne la forme du suivant.
 

@@ -2,6 +2,7 @@
 title: "英语有声书入门：边听边学"
 excerpt: "选一本合你水平的英语有声书，十分钟测一测，再用听读听循环把听到的词留下来。"
 publishedAt: "2026-12-02"
+updatedAt: "2026-12-26"
 draft: false
 cover: cover.jpg
 coverCredit: "Lawrence Alma-Tadema, A Reading from Homer, 1885 · Philadelphia Museum of Art"
@@ -112,7 +113,7 @@ LibriVox之外还有两个免费书架。你的借书证可能有更多。Libby�
 
 固定搭配要整个存。*By the way*是顺便说一句。*On the other hand*是从另一面看。*As a matter of fact*是其实。如果只存*way*、*hand*、*matter*，你学会了三个词，却错过了搭配本身。
 
-每本书做自己的词单，每条都带它出处的句子。在Lucerna里，生词本把每个词和它的句子存在一起，三种复习模式以后会拿它来考你。英语是Lucerna的AI句子分析覆盖的三种语言之一，另外两种是德语和法语，所以你可以用自己的API密钥请AI结合上下文解释一个句子。桌面应用里，有声书播放时会逐词高亮，边听边跟文本。暂时还没有原生手机应用，手机上听请先用移动浏览器。
+每本书做自己的词单，每条都带它出处的句子。在Lucerna里，生词本把每个词和它的句子存在一起，三种复习模式以后会拿它来考你。英语是Lucerna的AI句子分析覆盖的三种语言之一，另外两种是德语和法语，所以你可以用自己的API密钥请AI结合上下文解释一个句子。桌面应用里，有声书播放时会逐词高亮，边听边跟文本。手机上听的话，iPhone 和 iPad 从 App Store 下载，Android 直接下载 APK。
 
 ---
 

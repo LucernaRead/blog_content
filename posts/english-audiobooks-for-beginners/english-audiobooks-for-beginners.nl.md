@@ -2,6 +2,7 @@
 title: "Engelse luisterboeken voor beginners: luisteren en leren"
 excerpt: "Kies een Engels luisterboek op jouw niveau, test het in tien minuten en verander wat je hoort in woorden die blijven met de luister-lees-luistercyclus."
 publishedAt: "2026-12-02"
+updatedAt: "2026-12-26"
 draft: false
 cover: cover.jpg
 coverCredit: "Lawrence Alma-Tadema, A Reading from Homer, 1885 · Philadelphia Museum of Art"
@@ -112,7 +113,7 @@ Een woord horen is niet hetzelfde als het bewaren. Engelse werkwoorden verandere
 
 Bewaar vaste uitdrukkingen als hele eenheden. *By the way* betekent trouwens. *On the other hand* betekent aan de andere kant. *As a matter of fact* betekent eigenlijk. Als je *way*, *hand* en *matter* los bewaart, leer je drie woorden en mis je de uitdrukkingen volledig.
 
-Houd je eigen lijst bij, boek na boek, met de zin waar elk woord vandaan komt. In Lucerna bewaart het woordenboek elk woord met zijn zin, en de drie herhaalmodi vragen je er later naar. Engels is een van de drie talen die Lucerna's AI-zinsanalyse dekt, naast Duits en Frans, dus je kunt de AI met je eigen API-sleutel vragen een zin in context uit te leggen. In de desktop-app licht het afspelen van luisterboeken elk woord uit terwijl het klinkt, zodat je de tekst kunt volgen terwijl je luistert. Er is nog geen native mobiele app, dus gebruik voorlopig de mobiele browser als je op je telefoon luistert.
+Houd je eigen lijst bij, boek na boek, met de zin waar elk woord vandaan komt. In Lucerna bewaart het woordenboek elk woord met zijn zin, en de drie herhaalmodi vragen je er later naar. Engels is een van de drie talen die Lucerna's AI-zinsanalyse dekt, naast Duits en Frans, dus je kunt de AI met je eigen API-sleutel vragen een zin in context uit te leggen. In de desktop-app licht het afspelen van luisterboeken elk woord uit terwijl het klinkt, zodat je de tekst kunt volgen terwijl je luistert. Om op je telefoon te luisteren, haal je de app op iPhone en iPad uit de App Store, of download je voor Android direct de APK.
 
 ---
 

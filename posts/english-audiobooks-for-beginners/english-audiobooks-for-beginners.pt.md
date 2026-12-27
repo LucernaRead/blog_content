@@ -2,6 +2,7 @@
 title: "Audiolivros em inglês para iniciantes: como ouvir e aprender"
 excerpt: "Escolha um audiolivro em inglês no seu nível, teste-o em dez minutos e transforme o que ouve em palavras que ficam com o ciclo ouvir-ler-ouvir."
 publishedAt: "2026-12-02"
+updatedAt: "2026-12-26"
 draft: false
 cover: cover.jpg
 coverCredit: "Lawrence Alma-Tadema, A Reading from Homer, 1885 · Philadelphia Museum of Art"
@@ -112,7 +113,7 @@ Ouvir uma palavra não é o mesmo que guardá-la. Os verbos ingleses mudam de fo
 
 Guarde as expressões fixas como unidades inteiras. *By the way* significa a propósito. *On the other hand* significa por outro lado. *As a matter of fact* significa na verdade. Se guardar *way*, *hand* e *matter* em separado, aprende três palavras e perde as expressões por completo.
 
-Mantenha a sua própria lista, um livro de cada vez, com a frase de onde saiu cada palavra. No Lucerna, o caderno de vocabulário guarda cada palavra com a sua frase, e os três modos de revisão perguntam por ela mais tarde. O inglês é uma das três línguas que a análise de frases com IA do Lucerna cobre, juntamente com o alemão e o francês, por isso pode pedir à IA que explique uma frase em contexto com a sua própria chave API. Na aplicação de computador, a reprodução do audiolivro realça cada palavra enquanto soa, para acompanhar o texto enquanto ouve. Ainda não há aplicação móvel nativa, por isso use por agora o navegador móvel quando ouvir no telefone.
+Mantenha a sua própria lista, um livro de cada vez, com a frase de onde saiu cada palavra. No Lucerna, o caderno de vocabulário guarda cada palavra com a sua frase, e os três modos de revisão perguntam por ela mais tarde. O inglês é uma das três línguas que a análise de frases com IA do Lucerna cobre, juntamente com o alemão e o francês, por isso pode pedir à IA que explique uma frase em contexto com a sua própria chave API. Na aplicação de computador, a reprodução do audiolivro realça cada palavra enquanto soa, para acompanhar o texto enquanto ouve. Para ouvir no telefone, obtenha-a na App Store no iPhone e no iPad, ou baixe diretamente o APK do Android.
 
 ---
 

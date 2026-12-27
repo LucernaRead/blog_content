@@ -2,6 +2,7 @@
 title: "Podcasts en russe : 10 émissions pour chaque niveau"
 excerpt: "Dix podcasts russes classés par niveau CECR, un test de dix minutes et une boucle écoute-lecture qui fait retenir les mots."
 publishedAt: "2026-12-12"
+updatedAt: "2026-12-26"
 draft: false
 cover: cover.jpg
 coverCredit: "Wassily Kandinsky, Impression III (Concert), 1911 · Städtische Galerie im Lenbachhaus"
@@ -125,7 +126,7 @@ Ensuite, lisez la transcription. Enregistrez les mots qui vous ont échappé sou
 
 Ensuite, écoutez encore. Les endroits qui étaient du bruit devraient maintenant être des mots. Si ce sont encore du bruit, l'épisode est au-dessus de votre niveau. Descendez d'un niveau et refaites le test le mois prochain.
 
-Là où une émission n'a pas de transcription, la boucle a besoin d'un texte venu d'ailleurs. C'est là que la lecture porte la charge. Importez un livre qui vous appartient, en EPUB, PDF ou TXT, dans [Lucerna](https://lucernaread.com/landing/blog/learn-russian-by-reading), et enregistrez les mots que vous y rencontrez avec votre propre clé d'IA pour la traduction et l'analyse de phrases. Lucerna ne fournit pas les livres, et il ne fournit pas la clé. Vous apportez les deux. Le compte gratuit contient 5 livres et 200 mots enregistrés, et le russe est l'une des 12 langues au soutien plus poussé parmi 71 langues lisibles. Deux limites honnêtes ont leur place ici. Il n'y a pas encore d'export Anki en un clic, et pas d'application mobile native. La version web s'ouvre dans un navigateur, et les versions de bureau couvrent macOS, Windows et Linux.
+Là où une émission n'a pas de transcription, la boucle a besoin d'un texte venu d'ailleurs. C'est là que la lecture porte la charge. Importez un livre qui vous appartient, en EPUB, PDF ou TXT, dans [Lucerna](https://lucernaread.com/landing/blog/learn-russian-by-reading), et enregistrez les mots que vous y rencontrez avec votre propre clé d'IA pour la traduction et l'analyse de phrases. Lucerna ne fournit pas les livres, et il ne fournit pas la clé. Vous apportez les deux. Le compte gratuit contient 5 livres et 200 mots enregistrés, et le russe est l'une des 12 langues au soutien plus poussé parmi 71 langues lisibles. Une limite honnête a sa place ici. Il n'y a pas encore d'export Anki en un clic. La version web s'ouvre dans un navigateur, les versions de bureau couvrent macOS, Windows et Linux, et sur téléphone, l'application est disponible sur l'App Store pour iPhone et iPad ou en téléchargement direct au format APK pour Android.
 
 ---
 

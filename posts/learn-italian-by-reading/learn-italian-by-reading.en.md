@@ -2,6 +2,7 @@
 title: "How to Learn Italian by Reading"
 excerpt: "A reading method built for Italian itself: four page traps, a ten-minute sample test, and a routine that pairs the page with sound."
 publishedAt: "2026-11-19"
+updatedAt: "2026-12-26"
 draft: false
 cover: cover.jpg
 coverCredit: "Silvestro Lega, Romantic Reading, c. 1870"
@@ -107,7 +108,7 @@ Keep your own dictionary. One card per word family, with your own example senten
 
 Read a little, most days. Italian verb forms and the small words that carry a sentence become familiar through repetition at short intervals, and a nightly fifteen pages will beat a Sunday marathon that leaves you too tired to open the book on Monday. Fifteen to twenty minutes a day is enough. Finishing matters. A graded reader you finish gives you the whole arc of an Italian story once, endings included, and endings are where the verb forms and the subjunctive stop being a table and start being a habit.
 
-There is no native mobile app yet, so read in the mobile browser when you have spare minutes. A chapter on the train counts the same as a chapter at a desk. When a finished book felt comfortable, sample the next rung before you buy anything. The ladder only needs to be climbed one test at a time.
+On a phone, get it from the App Store on iPhone and iPad, or download the Android APK directly, and read when you have spare minutes. A chapter on the train counts the same as a chapter at a desk. When a finished book felt comfortable, sample the next rung before you buy anything. The ladder only needs to be climbed one test at a time.
 
 Do not buy three books at once. Buy one, sample it, finish it, and let the test choose the next. A shelf of unread Italian books teaches nothing; one finished book teaches the shape of the next.
 

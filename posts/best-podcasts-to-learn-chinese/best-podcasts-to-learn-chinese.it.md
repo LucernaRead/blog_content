@@ -2,6 +2,7 @@
 title: "I migliori podcast per imparare il cinese: 10 per livello"
 excerpt: "Dieci podcast in mandarino per livello HSK, con un test di dieci minuti, una nota onesta sulle serie finite e un ciclo ascolta-leggi-ascolta."
 publishedAt: "2026-12-13"
+updatedAt: "2026-12-26"
 draft: false
 cover: cover.jpg
 coverCredit: "Liu Songnian, Listening to the Qin (Zither), 1150–after 1225 · Cleveland Museum of Art"
@@ -131,7 +132,7 @@ Poi leggi la trascrizione. Salva le parole che hai perso come caratteri con piny
 
 Poi ascolta di nuovo. I punti che erano rumore ora dovrebbero essere parole. Se sono ancora rumore, l'episodio è sopra il tuo livello. Scendi di un livello e ripeti il test il mese prossimo.
 
-Dove una serie non ha trascrizione, il ciclo ha bisogno di un testo da un'altra parte. È lì che la lettura porta il carico. Importa un libro che possiedi, in EPUB, PDF o TXT, in [Lucerna](https://lucernaread.com/landing/blog/learn-chinese-by-reading), e salva le parole che incontri lì con la tua chiave AI per traduzione e analisi delle frasi. Lucerna non fornisce libri, e non fornisce la chiave. Porti entrambe le cose tu. L'account gratuito contiene 5 libri e 200 parole salvate, e il cinese semplificato e tradizionale sono tra le 12 lingue con supporto più profondo tra 71 lingue leggibili. Due limiti onesti stanno qui. Non c'è ancora un'esportazione Anki con un clic, e nessuna app mobile nativa. La versione web si apre in un browser, e le versioni desktop coprono macOS, Windows e Linux.
+Dove una serie non ha trascrizione, il ciclo ha bisogno di un testo da un'altra parte. È lì che la lettura porta il carico. Importa un libro che possiedi, in EPUB, PDF o TXT, in [Lucerna](https://lucernaread.com/landing/blog/learn-chinese-by-reading), e salva le parole che incontri lì con la tua chiave AI per traduzione e analisi delle frasi. Lucerna non fornisce libri, e non fornisce la chiave. Porti entrambe le cose tu. L'account gratuito contiene 5 libri e 200 parole salvate, e il cinese semplificato e tradizionale sono tra le 12 lingue con supporto più profondo tra 71 lingue leggibili. Qui sta un limite onesto. Non c'è ancora un'esportazione in Anki con un clic. La versione web si apre in un browser, le versioni desktop coprono macOS, Windows e Linux, e sul telefono puoi prenderla dall'App Store per iPhone e iPad o scaricare direttamente l'APK per Android.
 
 ---
 

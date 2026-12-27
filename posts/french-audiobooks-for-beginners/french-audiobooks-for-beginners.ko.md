@@ -2,6 +2,7 @@
 title: "프랑스어 오디오북 입문: 들으며 배우기"
 excerpt: "수준에 맞는 프랑스어 오디오북을 고르고 10분간 테스트한 뒤, 듣고 읽고 다시 듣는 방법으로 들은 단어를 내 것으로 만든다."
 publishedAt: "2026-11-22"
+updatedAt: "2026-12-26"
 draft: false
 cover: cover.jpg
 coverCredit: "Pierre-Auguste Renoir, Luncheon of the Boating Party, 1880–1881 · The Phillips Collection"
@@ -114,7 +115,7 @@ category: "lists"
 
 고정 표현은 통째로 저장한다. *Avoir beau faire*는 헛되이 무엇을 한다는 뜻이다. *Il s'agit de*는 ~에 관한 것이라는 뜻이다. *Avoir l'habitude de*는 ~에 익숙하다는 뜻이다. *beau*와 *s'agit*만 저장하면 단어 두 개는 배우지만 표현 자체를 놓친다.
 
-나만의 단어장을 만든다. 한 번에 책 한 권씩, 단어마다 그 단어가 나온 문장을 함께 적는다. Lucerna에서는 단어장이 각 단어를 문장과 함께 저장하고, 세 가지 복습 모드가 나중에 문제를 낸다. 데스크톱 앱에서는 오디오북 재생에 맞춰 단어가 하나씩 빛나므로 텍스트를 따라가며 들을 수 있다. 아직 네이티브 모바일 앱이 없으니, 휴대전화로 들을 때는 모바일 브라우저를 쓴다.
+나만의 단어장을 만든다. 한 번에 책 한 권씩, 단어마다 그 단어가 나온 문장을 함께 적는다. Lucerna에서는 단어장이 각 단어를 문장과 함께 저장하고, 세 가지 복습 모드가 나중에 문제를 낸다. 데스크톱 앱에서는 오디오북 재생에 맞춰 단어가 하나씩 빛나므로 텍스트를 따라가며 들을 수 있다. 휴대전화로 들을 때는 iPhone과 iPad는 App Store에서 받고, Android APK를 직접 내려받는다.
 
 ---
 

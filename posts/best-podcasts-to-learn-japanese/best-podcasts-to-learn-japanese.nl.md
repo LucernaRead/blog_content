@@ -2,6 +2,7 @@
 title: "Japans leren met podcasts: 10 shows per niveau"
 excerpt: "Tien Japanse podcasts die nog verschijnen, per JLPT-niveau, met een test van tien minuten en een luister-lees-luisterlus die van één aflevering woorden maakt die blijven hangen."
 publishedAt: "2026-12-10"
+updatedAt: "2026-12-26"
 draft: false
 cover: cover.jpg
 coverCredit: "Katsushika Hokusai, Woman Reading a Letter, Edo period · Cincinnati Art Museum"
@@ -159,7 +160,7 @@ Alleen luisteren leert je niet spreken. *Ki ni naru* begrijpen is niet hetzelfde
 
 Een podcast vertelt je nooit dat hij te moeilijk voor je is. De test van tien minuten is je moeilijkheidssignaal. Gebruik hem.
 
-En twee eerlijke grenzen van het hulpmiddel in dit artikel. Lucerna heeft nog geen eigen mobiele app, en geen Anki-export. Als je je bewaarde woorden in Anki wilt, exporteer je ze voorlopig met de hand. Het markeert woorden ook niet automatisch als bekend terwijl je de bladzijde omslaat; die stap is nog steeds handwerk. En betaal niet voor wat gratis is. Alle tien de shows hierboven kosten niets om naar te luisteren. Het geld zit in de transcripten: Slow Japanese, Miku Real Japanese en Easy Japanese houden hun volledige transcripten of notities achter een lidmaatschap, terwijl Noriko, Tomo en YUYU op YouTube ze gratis geven.
+En één eerlijke grens van het hulpmiddel in dit artikel. Lucerna heeft geen Anki-export. Als je je bewaarde woorden in Anki wilt, exporteer je ze voorlopig met de hand. Op een telefoon vind je de app in de App Store voor iPhone en iPad, of download je de Android-APK direct. Het markeert woorden ook niet automatisch als bekend terwijl je de bladzijde omslaat; die stap is nog steeds handwerk. En betaal niet voor wat gratis is. Alle tien de shows hierboven kosten niets om naar te luisteren. Het geld zit in de transcripten: Slow Japanese, Miku Real Japanese en Easy Japanese houden hun volledige transcripten of notities achter een lidmaatschap, terwijl Noriko, Tomo en YUYU op YouTube ze gratis geven.
 
 Wil je de leeskant van dezelfde gewoonte, begin dan met [best Japanese audiobooks for beginners](https://lucernaread.com/landing/blog/japanese-audiobooks-for-beginners) en [learn Japanese by reading](https://lucernaread.com/landing/blog/learn-japanese-by-reading). Voor de boeken achter de podcasts, zie [Japanese books for beginners](https://lucernaread.com/landing/blog/japanese-books-for-beginners) en [short stories in Japanese for beginners](https://lucernaread.com/landing/blog/short-stories-in-japanese-for-beginners). De luistermethode in dit artikel volgt [learn a language by listening](https://lucernaread.com/landing/blog/learn-a-language-by-listening).
 

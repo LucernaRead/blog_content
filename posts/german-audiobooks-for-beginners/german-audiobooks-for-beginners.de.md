@@ -2,6 +2,7 @@
 title: "Deutsche Hörbücher für Anfänger: Hören und lernen"
 excerpt: "Finde in zehn Minuten heraus, ob ein Hörbuch zu deinem Niveau passt, und verwandle Gehörtes mit der Hör-Lese-Hör-Schleife in Wörter, die bleiben."
 publishedAt: "2026-11-23"
+updatedAt: "2026-12-26"
 draft: false
 cover: cover.jpg
 coverCredit: "Adolph Menzel, Flute Concert of Frederick the Great at Sanssouci, 1850–1852 · Alte Nationalgalerie, Berlin"
@@ -114,7 +115,7 @@ Speichere ein Substantiv mit seinem Geschlecht und Plural, etwa *der Bahnhof* un
 
 ==Ein Verb, ein Eintrag, egal in welcher Form dein Ohr es trifft.==
 
-Führ deine eigene Liste, ein Buch nach dem anderen, mit dem Satz, aus dem jedes Wort stammt. In Lucerna speichert das Vokabelheft jedes Wort mit seinem Satz, und die drei Wiederholungsmodi fragen es später ab. Deutsch ist eine der Sprachen mit vollständiger KI-Satzanalyse in Lucerna, also kannst du fragen, warum ein Verb am Satzende steht, und bekommst eine Antwort, die auf genau diesem Satz beruht. In der Desktop-App hebt die Hörbuchwiedergabe jedes Wort hervor, während es klingt, also kannst du dem Text beim Hören folgen. Eine native mobile App gibt es noch nicht, also nutze vorerst den mobilen Browser, wenn du am Handy hörst.
+Führ deine eigene Liste, ein Buch nach dem anderen, mit dem Satz, aus dem jedes Wort stammt. In Lucerna speichert das Vokabelheft jedes Wort mit seinem Satz, und die drei Wiederholungsmodi fragen es später ab. Deutsch ist eine der Sprachen mit vollständiger KI-Satzanalyse in Lucerna, also kannst du fragen, warum ein Verb am Satzende steht, und bekommst eine Antwort, die auf genau diesem Satz beruht. In der Desktop-App hebt die Hörbuchwiedergabe jedes Wort hervor, während es klingt, also kannst du dem Text beim Hören folgen. Wenn du auf dem Handy hörst, lade sie auf iPhone und iPad aus dem App Store oder lade die Android APK direkt herunter.
 
 ---
 

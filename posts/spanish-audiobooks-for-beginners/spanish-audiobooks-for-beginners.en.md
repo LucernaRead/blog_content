@@ -2,6 +2,7 @@
 title: "Spanish Audiobooks for Beginners: How to Listen and Learn"
 excerpt: "Pick a Spanish audiobook at your level, test it in ten minutes, and use a listen-read-listen loop to turn what you hear into words you keep."
 publishedAt: "2026-11-21"
+updatedAt: "2026-12-26"
 draft: false
 cover: cover.jpg
 coverCredit: "Ferdinand Keller, Scheherazade und Sultan Schariar, 1880"
@@ -98,7 +99,7 @@ Hearing a word is not the same as keeping it. Spanish verbs change shape constan
 
 Save fixed phrases as whole items. *Darse cuenta de* means to realize something. *Echar de menos* means to miss someone. If you save *cuenta* and *menos* on their own, you learn two words and miss the phrase entirely.
 
-Keep your own list, one book at a time, with the sentence each word came from. In Lucerna, the vocabulary book stores each word with its sentence, and the three review modes quiz you on it later. On the desktop app, audiobook playback highlights each word as it sounds, so you can follow the text while you listen. There is no native mobile app yet, so for now use the mobile browser when you listen on your phone.
+Keep your own list, one book at a time, with the sentence each word came from. In Lucerna, the vocabulary book stores each word with its sentence, and the three review modes quiz you on it later. On the desktop app, audiobook playback highlights each word as it sounds, so you can follow the text while you listen. When you listen on your phone, get it from the App Store on iPhone and iPad, or download the Android APK directly.
 
 ---
 

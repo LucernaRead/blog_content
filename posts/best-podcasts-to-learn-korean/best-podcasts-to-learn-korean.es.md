@@ -2,6 +2,7 @@
 title: "Los mejores podcasts para aprender coreano por nivel"
 excerpt: "Diez podcasts en coreano ordenados por nivel TOPIK, con una prueba de diez minutos, qué programas han parado y un ciclo de escuchar, leer y volver a escuchar."
 publishedAt: "2026-12-11"
+updatedAt: "2026-12-26"
 draft: false
 cover: cover.jpg
 coverCredit: "Shin Yun-bok, Throwing Arrows into a Pot under the Trees (Imhatuho)"
@@ -127,7 +128,7 @@ Luego lee la transcripción. Guarda las palabras que se te escaparon en su forma
 
 Luego escucha otra vez. Los lugares que eran ruido ahora deberían ser palabras. Si siguen siendo ruido, el episodio está por encima de tu nivel. Baja un nivel y repite la prueba el mes que viene.
 
-Donde un programa no tiene transcripción, el ciclo necesita un texto de otro sitio. Ahí es donde la lectura carga con el peso. Importa un libro tuyo, en EPUB, PDF o TXT, a [Lucerna](https://lucernaread.com/landing/blog/learn-korean-by-reading) y guarda las palabras que encuentres allí con tu propia clave de IA para la traducción y el análisis de frases. Lucerna no aporta los libros ni aporta la clave. Tú traes ambas cosas. La cuenta gratuita guarda 5 libros y 200 palabras guardadas. Dos límites honestos van aquí. Todavía no hay exportación a Anki con un clic, ni aplicación móvil nativa. La versión web se abre en un navegador y las versiones de escritorio cubren macOS, Windows y Linux.
+Donde un programa no tiene transcripción, el ciclo necesita un texto de otro sitio. Ahí es donde la lectura carga con el peso. Importa un libro tuyo, en EPUB, PDF o TXT, a [Lucerna](https://lucernaread.com/landing/blog/learn-korean-by-reading) y guarda las palabras que encuentres allí con tu propia clave de IA para la traducción y el análisis de frases. Lucerna no aporta los libros ni aporta la clave. Tú traes ambas cosas. La cuenta gratuita guarda 5 libros y 200 palabras guardadas. Un límite honesto va aquí. Todavía no hay exportación a Anki con un clic. La versión web se abre en un navegador, las versiones de escritorio cubren macOS, Windows y Linux, y en el móvil puedes obtenerla en la App Store para iPhone y iPad o descargar directamente el APK de Android.
 
 ---
 
