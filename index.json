@@ -511,7 +511,7 @@
       "cover": "cover.jpg",
       "coverCredit": "Kitagawa Utamaro, Tomimoto Toyohisa Reading a Letter, 1792-96, Rijksmuseum",
       "coverLicense": "public-domain",
-      "coverSource": "https://commons.wikimedia.org/wiki/File:Utamaro_(1792-96)_Tomimoto_Toyohisa_reading_a_letter_(Rijksmuseum,_cropped).jpg",
+      "coverSource": "https://commons.wikimedia.org/wiki/File:Utamaro_(1792%E2%80%9396)_Tomimoto_Toyohisa_reading_a_letter_(Rijksmuseum,_cropped).jpg",
       "coverFocus": "center 30%",
       "category": "lists",
       "locales": {
@@ -3402,10 +3402,10 @@
         },
         "zh": {
           "slug": "learn-korean-by-reading",
-          "title": "靠阅读学韩语：四道坎与十分钟抽查法",
-          "excerpt": "一套为韩语本身写的阅读方法：四道书页难关、十分钟抽查法，以及把阅读和听力配对的日常做法。",
+          "title": "靠阅读学韩语：汉字词占57%",
+          "excerpt": "韩语词汇约57%是汉字词，中文读者认音节就能猜词。24个字母一周能拼读，再用十分钟抽查法挑第一本书。",
           "draft": false,
-          "updatedAt": "2026-12-26"
+          "updatedAt": "2026-12-28"
         }
       }
     },
@@ -4279,9 +4279,10 @@
         },
         "en": {
           "slug": "english-graded-readers",
-          "title": "English Graded Readers: Pick Your Level and Read Your Way Up",
-          "excerpt": "Graded readers are the easiest way to finish a whole book in English. Here is how to pick the right level, test it in ten minutes, and know when to move up.",
-          "draft": false
+          "title": "English Graded Readers: Compare Headwords, Not Level Names",
+          "excerpt": "Oxford Bookworms, Penguin, Cambridge and Macmillan number their levels differently. Compare headword counts, test a page in ten minutes, then read up.",
+          "draft": false,
+          "updatedAt": "2026-12-28"
         },
         "es": {
           "slug": "english-graded-readers",

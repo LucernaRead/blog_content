@@ -1,7 +1,8 @@
 ---
-title: "English Graded Readers: Pick Your Level and Read Your Way Up"
-excerpt: "Graded readers are the easiest way to finish a whole book in English. Here is how to pick the right level, test it in ten minutes, and know when to move up."
+title: "English Graded Readers: Compare Headwords, Not Level Names"
+excerpt: "Oxford Bookworms, Penguin, Cambridge and Macmillan number their levels differently. Compare headword counts, test a page in ten minutes, then read up."
 publishedAt: "2026-11-09"
+updatedAt: "2026-12-28"
 draft: false
 cover: cover.jpg
 coverCredit: "Carl Spitzweg, The Poor Poet, 1839 · Neue Pinakothek, Munich"
