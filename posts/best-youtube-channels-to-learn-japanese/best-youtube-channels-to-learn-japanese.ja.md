@@ -6,7 +6,7 @@ draft: false
 cover: cover.jpg
 coverCredit: "Kitagawa Utamaro, Tomimoto Toyohisa Reading a Letter, 1792-96, Rijksmuseum"
 coverLicense: "public-domain"
-coverSource: "https://commons.wikimedia.org/wiki/File:Utamaro_(1792-96)_Tomimoto_Toyohisa_reading_a_letter_(Rijksmuseum,_cropped).jpg"
+coverSource: "https://commons.wikimedia.org/wiki/File:Utamaro_(1792%E2%80%9396)_Tomimoto_Toyohisa_reading_a_letter_(Rijksmuseum,_cropped).jpg"
 coverFocus: "center 30%"
 category: "lists"
 ---

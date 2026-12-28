@@ -1,8 +1,8 @@
 ---
-title: "靠阅读学韩语：四道坎与十分钟抽查法"
-excerpt: "一套为韩语本身写的阅读方法：四道书页难关、十分钟抽查法，以及把阅读和听力配对的日常做法。"
+title: "靠阅读学韩语：汉字词占57%"
+excerpt: "韩语词汇约57%是汉字词，中文读者认音节就能猜词。24个字母一周能拼读，再用十分钟抽查法挑第一本书。"
 publishedAt: "2026-11-20"
-updatedAt: "2026-12-26"
+updatedAt: "2026-12-28"
 draft: false
 cover: cover.jpg
 coverCredit: "Yi Taek-gyun, Books and Scholars' Accoutrements, late 1800s · Cleveland Museum of Art"
