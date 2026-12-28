@@ -2,6 +2,90 @@
   "generatedBy": "lint.mjs",
   "posts": [
     {
+      "dir": "best-movies-to-learn-french",
+      "publishedAt": "2026-12-28",
+      "cover": "cover.jpg",
+      "coverCredit": "Henri de Toulouse-Lautrec, At the Moulin Rouge, 1892–1895 · Art Institute of Chicago",
+      "coverLicense": "public-domain",
+      "coverSource": "https://commons.wikimedia.org/wiki/File:Henri_de_Toulouse-Lautrec,_At_the_Moulin_Rouge.jpg",
+      "coverFocus": "center 40%",
+      "category": "lists",
+      "locales": {
+        "de": {
+          "slug": "best-movies-to-learn-french",
+          "title": "Französisch lernen mit Filmen: 10 Titel nach Niveau",
+          "excerpt": "Zehn französische Filme nach Niveau, geprüft im Dezember 2026, plus eine Untertitel-Methode für echtes Lernen.",
+          "draft": false
+        },
+        "en": {
+          "slug": "best-movies-to-learn-french",
+          "title": "Best Movies to Learn French: 10 Films by Level",
+          "excerpt": "Ten French films by level, checked in December 2026, with a subtitle method that turns one film into study.",
+          "draft": false
+        },
+        "es": {
+          "slug": "best-movies-to-learn-french",
+          "title": "Películas para aprender francés: 10 títulos por nivel",
+          "excerpt": "Diez películas francesas por nivel, revisadas en diciembre de 2026, con un método de subtítulos para estudiar.",
+          "draft": false
+        },
+        "fr": {
+          "slug": "best-movies-to-learn-french",
+          "title": "Apprendre le français au cinéma : 10 films par niveau",
+          "excerpt": "Dix films français classés par niveau, vérifiés en décembre 2026, et une méthode de sous-titres pour progresser.",
+          "draft": false
+        },
+        "it": {
+          "slug": "best-movies-to-learn-french",
+          "title": "10 film francesi per imparare il francese, per livello",
+          "excerpt": "Dieci film francesi per livello, verificati a dicembre 2026, con un metodo con i sottotitoli per studiare.",
+          "draft": false
+        },
+        "ja": {
+          "slug": "best-movies-to-learn-french",
+          "title": "レベル別フランス映画10本と字幕の使い方",
+          "excerpt": "フランス映画10本をレベル別に紹介。2026年12月に確認した選定と、1本を3回観て勉強に変える字幕の使い方も。",
+          "draft": false
+        },
+        "ko": {
+          "slug": "best-movies-to-learn-french",
+          "title": "레벨별 프랑스 영화 10편과 자막 활용법",
+          "excerpt": "프랑스 영화 10편을 레벨별로 골랐습니다. 2026년 12월 확인 기준과, 한 편을 세 번 보며 공부로 바꾸는 자막 활용법까지 담았습니다.",
+          "draft": false
+        },
+        "nl": {
+          "slug": "best-movies-to-learn-french",
+          "title": "10 Franse films om Frans te leren, per niveau",
+          "excerpt": "Tien Franse films per niveau, gecontroleerd in december 2026, met een ondertitelmethode om van één film te leren.",
+          "draft": false
+        },
+        "pt": {
+          "slug": "best-movies-to-learn-french",
+          "title": "10 filmes franceses para aprender francês, por nível",
+          "excerpt": "Dez filmes franceses por nível, conferidos em dezembro de 2026, com um método de legendas para estudar cada um.",
+          "draft": false
+        },
+        "ru": {
+          "slug": "best-movies-to-learn-french",
+          "title": "10 французских фильмов для изучения языка по уровням",
+          "excerpt": "Десять французских фильмов по уровням, проверено в декабре 2026 года, и метод работы с субтитрами.",
+          "draft": false
+        },
+        "zh-HK": {
+          "slug": "best-movies-to-learn-french",
+          "title": "學法語看什麼電影：依程度選10部",
+          "excerpt": "十部法國電影按聽力難度排好，附字幕看三遍的方法。2026年12月核對。",
+          "draft": false
+        },
+        "zh": {
+          "slug": "best-movies-to-learn-french",
+          "title": "学法语看什么电影：按程度选10部",
+          "excerpt": "十部法国电影按听力难度排好，附字幕三遍看法。2026年12月核对。",
+          "draft": false
+        }
+      }
+    },
+    {
       "dir": "best-movies-to-learn-spanish",
       "publishedAt": "2026-12-27",
       "cover": "cover.jpg",
