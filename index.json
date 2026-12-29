@@ -2,6 +2,90 @@
   "generatedBy": "lint.mjs",
   "posts": [
     {
+      "dir": "best-movies-to-learn-japanese",
+      "publishedAt": "2026-12-29",
+      "cover": "cover.jpg",
+      "coverCredit": "Utagawa Hiroshige, Plum Park in Kameido, 1857 · Rijksmuseum",
+      "coverLicense": "public-domain",
+      "coverSource": "https://commons.wikimedia.org/wiki/File:De_pruimenboomgaard_te_Kameido-Rijksmuseum_RP-P-1956-743.jpeg",
+      "coverFocus": "center 40%",
+      "category": "lists",
+      "locales": {
+        "de": {
+          "slug": "best-movies-to-learn-japanese",
+          "title": "Japanisch lernen mit Filmen: 10 Filme nach Niveau",
+          "excerpt": "Zehn japanische Filme nach JLPT-Niveau, geprüft im Dezember 2026, plus eine Untertitel-Methode, die aus einem Film Übung macht.",
+          "draft": false
+        },
+        "en": {
+          "slug": "best-movies-to-learn-japanese",
+          "title": "Best Movies to Learn Japanese: 10 Films by Level",
+          "excerpt": "Ten Japanese films by JLPT level, checked in December 2026, with a subtitle method that turns one film into study.",
+          "draft": false
+        },
+        "es": {
+          "slug": "best-movies-to-learn-japanese",
+          "title": "Películas para aprender japonés: 10 títulos por nivel",
+          "excerpt": "Diez películas japonesas por nivel JLPT, comprobadas en diciembre de 2026, con un método de subtítulos que convierte una película en estudio.",
+          "draft": false
+        },
+        "fr": {
+          "slug": "best-movies-to-learn-japanese",
+          "title": "Apprendre le japonais avec des films : 10 titres par niveau",
+          "excerpt": "Dix films japonais classés par niveau JLPT, vérifiés en décembre 2026, avec une méthode de sous-titres qui transforme un film en étude.",
+          "draft": false
+        },
+        "it": {
+          "slug": "best-movies-to-learn-japanese",
+          "title": "Imparare il giapponese con i film: 10 titoli per livello",
+          "excerpt": "Dieci film giapponesi per livello JLPT, verificati nel dicembre 2026, con un metodo con i sottotitoli per studiare un film.",
+          "draft": false
+        },
+        "ja": {
+          "slug": "best-movies-to-learn-japanese",
+          "title": "映画で日本語を学ぶ10本、レベル順に",
+          "excerpt": "日本語の映画10本をJLPTのレベル順に並べました。2026年12月確認。字幕の使い方で1本を勉強に変えます。",
+          "draft": false
+        },
+        "ko": {
+          "slug": "best-movies-to-learn-japanese",
+          "title": "영화로 배우는 일본어 10편, 수준별",
+          "excerpt": "일본 영화 10편을 JLPT 수준 순으로 정리했습니다. 2026년 12월 확인. 자막 사용법으로 한 편을 공부로 바꾸세요.",
+          "draft": false
+        },
+        "nl": {
+          "slug": "best-movies-to-learn-japanese",
+          "title": "Japans leren met films: 10 titels per niveau",
+          "excerpt": "Tien Japanse films per JLPT-niveau, gecontroleerd in december 2026, plus een ondertitelmethode om één film echt te bestuderen.",
+          "draft": false
+        },
+        "pt": {
+          "slug": "best-movies-to-learn-japanese",
+          "title": "Filmes para aprender japonês: 10 títulos por nível",
+          "excerpt": "Dez filmes japoneses por nível JLPT, conferidos em dezembro de 2026, com um método de legendas que transforma um filme em estudo.",
+          "draft": false
+        },
+        "ru": {
+          "slug": "best-movies-to-learn-japanese",
+          "title": "Японский по фильмам: 10 картин по уровням",
+          "excerpt": "Десять японских фильмов по уровням JLPT, проверено в декабре 2026 года, и метод с субтитрами, чтобы разобрать один фильм.",
+          "draft": false
+        },
+        "zh-HK": {
+          "slug": "best-movies-to-learn-japanese",
+          "title": "看電影學日語：十部按難度選",
+          "excerpt": "十部日語電影按JLPT難度排好，2026年12月核對，再配一套字幕用法，把一部片看成練習。",
+          "draft": false
+        },
+        "zh": {
+          "slug": "best-movies-to-learn-japanese",
+          "title": "看电影学日语：十部按难度选",
+          "excerpt": "十部日语电影按JLPT难度排好，2026年12月核对，再配一套字幕用法，把一部片看成练习。",
+          "draft": false
+        }
+      }
+    },
+    {
       "dir": "best-movies-to-learn-french",
       "publishedAt": "2026-12-28",
       "cover": "cover.jpg",
