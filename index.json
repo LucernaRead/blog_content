@@ -2,6 +2,90 @@
   "generatedBy": "lint.mjs",
   "posts": [
     {
+      "dir": "best-movies-to-learn-korean",
+      "publishedAt": "2026-12-30",
+      "cover": "cover.jpg",
+      "coverCredit": "Kim Hong-do, Feast for the Pyongyang Governor (Dinner), late 18th century",
+      "coverLicense": "public-domain",
+      "coverSource": "https://commons.wikimedia.org/wiki/File:Kim_Hong-do,_Feast_for_the_Pyongyang_Governor_(1,_Dinner).jpg",
+      "coverFocus": "38% 45%",
+      "category": "lists",
+      "locales": {
+        "de": {
+          "slug": "best-movies-to-learn-korean",
+          "title": "Koreanisch lernen mit Filmen: 10 Titel nach Niveau",
+          "excerpt": "Zehn koreanische Filme nach TOPIK-Niveau, geprüft im Dezember 2026, plus eine Untertitel-Methode, die einen Film zur Lerneinheit macht.",
+          "draft": false
+        },
+        "en": {
+          "slug": "best-movies-to-learn-korean",
+          "title": "Best Movies to Learn Korean: 10 Films by Level",
+          "excerpt": "Ten Korean films by TOPIK level, checked in December 2026, with a subtitle method that turns one film into study.",
+          "draft": false
+        },
+        "es": {
+          "slug": "best-movies-to-learn-korean",
+          "title": "Películas coreanas para aprender coreano, por nivel",
+          "excerpt": "Diez películas coreanas ordenadas por nivel TOPIK, revisadas en diciembre de 2026, con un método de subtítulos para estudiar.",
+          "draft": false
+        },
+        "fr": {
+          "slug": "best-movies-to-learn-korean",
+          "title": "Apprendre le coréen avec des films : 10 titres par niveau",
+          "excerpt": "Dix films coréens classés par niveau TOPIK, vérifiés en décembre 2026, et une méthode de sous-titres pour étudier un film en trois passages.",
+          "draft": false
+        },
+        "it": {
+          "slug": "best-movies-to-learn-korean",
+          "title": "Film coreani per imparare la lingua: 10 titoli per livello",
+          "excerpt": "Dieci film coreani divisi per livello TOPIK, verificati a dicembre 2026, con un metodo per i sottotitoli che trasforma un film in studio.",
+          "draft": false
+        },
+        "ja": {
+          "slug": "best-movies-to-learn-korean",
+          "title": "韓国語学習に効く映画10本、レベル別",
+          "excerpt": "TOPIKレベル別に並べた韓国映画10本。2026年12月確認済み。一本を学習材料に変える字幕の使い方つき。",
+          "draft": false
+        },
+        "ko": {
+          "slug": "best-movies-to-learn-korean",
+          "title": "수준별로 보는 한국어 공부 영화 10편",
+          "excerpt": "TOPIK 수준별로 고른 한국 영화 열 편과, 한 편을 세 번 보며 공부하는 자막 활용법을 2026년 12월 기준으로 정리했습니다.",
+          "draft": false
+        },
+        "nl": {
+          "slug": "best-movies-to-learn-korean",
+          "title": "Koreaanse films om Koreaans te leren, per niveau",
+          "excerpt": "Tien Koreaanse films op TOPIK-niveau, gecontroleerd in december 2026, met een ondertitelmethode om te studeren.",
+          "draft": false
+        },
+        "pt": {
+          "slug": "best-movies-to-learn-korean",
+          "title": "Filmes coreanos para aprender coreano, por nível",
+          "excerpt": "Dez filmes coreanos ordenados por nível TOPIK, revistos em dezembro de 2026, com um método de legendas para estudar.",
+          "draft": false
+        },
+        "ru": {
+          "slug": "best-movies-to-learn-korean",
+          "title": "Корейские фильмы для изучения языка: 10 картин по уровню",
+          "excerpt": "Десять корейских фильмов по уровням TOPIK, проверено в декабре 2026 года, и метод с субтитрами, который превращает фильм в учёбу.",
+          "draft": false
+        },
+        "zh-HK": {
+          "slug": "best-movies-to-learn-korean",
+          "title": "學韓語看什麼電影：按等級選10部",
+          "excerpt": "按TOPIK等級排的10部韓國電影，2026年12月核查，附一套把一部電影看成學習材料的字幕方法。",
+          "draft": false
+        },
+        "zh": {
+          "slug": "best-movies-to-learn-korean",
+          "title": "学韩语看什么电影：按等级选10部",
+          "excerpt": "按TOPIK等级排的10部韩国电影，2026年12月核查，附一套把一部电影看成学习材料的字幕方法。",
+          "draft": false
+        }
+      }
+    },
+    {
       "dir": "best-movies-to-learn-japanese",
       "publishedAt": "2026-12-29",
       "cover": "cover.jpg",
