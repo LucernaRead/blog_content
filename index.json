@@ -2,6 +2,90 @@
   "generatedBy": "lint.mjs",
   "posts": [
     {
+      "dir": "best-movies-to-learn-chinese",
+      "publishedAt": "2026-12-31",
+      "cover": "cover.jpg",
+      "coverCredit": "Palace Ladies by a Lotus Pond, 18th century · Freer Gallery of Art",
+      "coverLicense": "CC0",
+      "coverSource": "https://commons.wikimedia.org/wiki/File:Palace_ladies_by_a_lotus_pond.png",
+      "coverFocus": "center 40%",
+      "category": "lists",
+      "locales": {
+        "de": {
+          "slug": "best-movies-to-learn-chinese",
+          "title": "Chinesisch lernen mit Filmen: 10 Mandarin-Filme nach Niveau",
+          "excerpt": "Zehn Mandarin-Filme nach HSK-Stufe, im Dezember 2026 geprüft, mit Untertitel-Methode und Warnung vor kantonesischen Titeln.",
+          "draft": false
+        },
+        "en": {
+          "slug": "best-movies-to-learn-chinese",
+          "title": "Best Movies to Learn Chinese: 10 Films by Level",
+          "excerpt": "Ten Mandarin films by HSK level, checked in December 2026, with a subtitle method and a warning about Cantonese titles.",
+          "draft": false
+        },
+        "es": {
+          "slug": "best-movies-to-learn-chinese",
+          "title": "Películas para aprender chino: 10 títulos por nivel HSK",
+          "excerpt": "Diez películas en mandarín por nivel HSK, revisadas en diciembre de 2026, con un método de subtítulos y una advertencia sobre el cantonés.",
+          "draft": false
+        },
+        "fr": {
+          "slug": "best-movies-to-learn-chinese",
+          "title": "Apprendre le chinois avec des films : 10 titres par niveau",
+          "excerpt": "Dix films en mandarin classés par niveau HSK, vérifiés en décembre 2026, avec une méthode de sous-titres et un avertissement sur le cantonais.",
+          "draft": false
+        },
+        "it": {
+          "slug": "best-movies-to-learn-chinese",
+          "title": "Imparare il cinese con i film: 10 titoli per livello HSK",
+          "excerpt": "Dieci film in mandarino per livello HSK, verificati a dicembre 2026, con un metodo per i sottotitoli e un avviso sui titoli in cantonese.",
+          "draft": false
+        },
+        "ja": {
+          "slug": "best-movies-to-learn-chinese",
+          "title": "中国語学習に役立つ映画10本、HSK別",
+          "excerpt": "HSKの級別に並べた普通話映画10本。2026年12月に確認済み。字幕の使い方と広東語作品への注意も。",
+          "draft": false
+        },
+        "ko": {
+          "slug": "best-movies-to-learn-chinese",
+          "title": "중국어 공부에 좋은 영화 10편, HSK 단계별",
+          "excerpt": "HSK 단계별로 정리한 보통화 영화 10편. 2026년 12월 확인. 자막 활용법과 광둥어 영화 주의점까지.",
+          "draft": false
+        },
+        "nl": {
+          "slug": "best-movies-to-learn-chinese",
+          "title": "Chinees leren met films: 10 titels per HSK-niveau",
+          "excerpt": "Tien Mandarijnse films per HSK-niveau, gecontroleerd in december 2026, met een ondertitelmethode en een waarschuwing over Kantonese titels.",
+          "draft": false
+        },
+        "pt": {
+          "slug": "best-movies-to-learn-chinese",
+          "title": "Filmes para aprender chinês: 10 títulos por nível HSK",
+          "excerpt": "Dez filmes em mandarim por nível HSK, conferidos em dezembro de 2026, com método de legendas e um aviso sobre títulos em cantonês.",
+          "draft": false
+        },
+        "ru": {
+          "slug": "best-movies-to-learn-chinese",
+          "title": "Учить китайский по фильмам: 10 картин по уровням HSK",
+          "excerpt": "Десять фильмов на путунхуа по уровням HSK, проверено в декабре 2026 года: метод работы с субтитрами и предупреждение о кантонских картинах.",
+          "draft": false
+        },
+        "zh-HK": {
+          "slug": "best-movies-to-learn-chinese",
+          "title": "學中文看甚麼電影：按HSK分10部",
+          "excerpt": "10部普通話電影按HSK難度排，2026年12月核對。附字幕練法，也提醒哪些名片其實是粵語。",
+          "draft": false
+        },
+        "zh": {
+          "slug": "best-movies-to-learn-chinese",
+          "title": "学中文看什么电影：按HSK分10部",
+          "excerpt": "10部普通话电影按HSK难度排，2026年12月核对。附字幕练法，也提醒哪些名片其实是粤语。",
+          "draft": false
+        }
+      }
+    },
+    {
       "dir": "best-movies-to-learn-korean",
       "publishedAt": "2026-12-30",
       "cover": "cover.jpg",
