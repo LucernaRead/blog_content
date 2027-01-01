@@ -2,6 +2,90 @@
   "generatedBy": "lint.mjs",
   "posts": [
     {
+      "dir": "best-movies-to-learn-italian",
+      "publishedAt": "2027-01-01",
+      "cover": "cover.jpg",
+      "coverCredit": "Canaletto (Giovanni Antonio Canal), The Grand Canal, Venice, Looking South toward the Rialto Bridge, 1730s · The Metropolitan Museum of Art",
+      "coverLicense": "public-domain",
+      "coverSource": "https://www.metmuseum.org/art/collection/search/438100",
+      "coverFocus": "center 45%",
+      "category": "lists",
+      "locales": {
+        "de": {
+          "slug": "best-movies-to-learn-italian",
+          "title": "Italienisch im Kino: 10 Filme nach Niveau",
+          "excerpt": "Zehn Filme auf Standarditalienisch, nach CEFR-Niveau sortiert, mit Untertitel-Methode und Warnung vor Dialekttiteln.",
+          "draft": false
+        },
+        "en": {
+          "slug": "best-movies-to-learn-italian",
+          "title": "Best Movies to Learn Italian: 10 Films by Level",
+          "excerpt": "Ten Italian films by CEFR level, checked in January 2027, with a subtitle method and a warning about dialect titles.",
+          "draft": false
+        },
+        "es": {
+          "slug": "best-movies-to-learn-italian",
+          "title": "Películas para aprender italiano: 10 títulos por nivel",
+          "excerpt": "Diez películas en italiano estándar por nivel, revisadas en enero de 2027, con un método de subtítulos y una advertencia sobre los dialectos.",
+          "draft": false
+        },
+        "fr": {
+          "slug": "best-movies-to-learn-italian",
+          "title": "L'italien au cinéma : 10 films par niveau",
+          "excerpt": "Dix films en italien standard, classés par niveau CECR, avec une méthode de sous-titres et un avertissement sur les dialectes.",
+          "draft": false
+        },
+        "it": {
+          "slug": "best-movies-to-learn-italian",
+          "title": "Film per imparare l'italiano: 10 titoli per livello",
+          "excerpt": "Dieci film in italiano standard, da A2 a B2 e oltre, con un metodo in tre visioni e l'avviso sui titoli in dialetto.",
+          "draft": false
+        },
+        "ja": {
+          "slug": "best-movies-to-learn-italian",
+          "title": "イタリア語学習におすすめの映画10本",
+          "excerpt": "レベル順に並べたイタリア映画10本。標準語と方言を見分けて、字幕を使い分けて観る方法も紹介します。",
+          "draft": false
+        },
+        "ko": {
+          "slug": "best-movies-to-learn-italian",
+          "title": "이탈리아어 영화 10편, 수준별로 보기",
+          "excerpt": "표준 이탈리아어로 말하는 영화 10편을 수준별로 골랐어요. 자막 보는 법과 방언 영화 주의점도 함께 정리했습니다.",
+          "draft": false
+        },
+        "nl": {
+          "slug": "best-movies-to-learn-italian",
+          "title": "Films om Italiaans te leren: 10 titels per niveau",
+          "excerpt": "Tien films in standaard-Italiaans per niveau, gecontroleerd in januari 2027, met een ondertitelmethode en een waarschuwing over dialecten.",
+          "draft": false
+        },
+        "pt": {
+          "slug": "best-movies-to-learn-italian",
+          "title": "Filmes para aprender italiano: 10 títulos por nível",
+          "excerpt": "Dez filmes em italiano padrão por nível, conferidos em janeiro de 2027, com um método de legendas e um aviso sobre os dialetos.",
+          "draft": false
+        },
+        "ru": {
+          "slug": "best-movies-to-learn-italian",
+          "title": "Фильмы для изучения итальянского: 10 картин по уровням",
+          "excerpt": "Десять фильмов на стандартном итальянском по уровням CEFR, метод трёх просмотров и предупреждение о диалектных картинах.",
+          "draft": false
+        },
+        "zh-HK": {
+          "slug": "best-movies-to-learn-italian",
+          "title": "學意大利語看哪10部電影？",
+          "excerpt": "按程度排好的10部意大利電影，先分清標準語和方言，再用字幕三遍法看。",
+          "draft": false
+        },
+        "zh": {
+          "slug": "best-movies-to-learn-italian",
+          "title": "学意大利语看哪10部电影？",
+          "excerpt": "按等级排好的10部意大利电影，先分清标准语和方言，再用字幕三遍法看。",
+          "draft": false
+        }
+      }
+    },
+    {
       "dir": "best-movies-to-learn-chinese",
       "publishedAt": "2026-12-31",
       "cover": "cover.jpg",
