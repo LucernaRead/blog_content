@@ -2,6 +2,90 @@
   "generatedBy": "lint.mjs",
   "posts": [
     {
+      "dir": "best-movies-to-learn-portuguese",
+      "publishedAt": "2027-01-02",
+      "cover": "cover.jpg",
+      "coverCredit": "José Ferraz de Almeida Júnior, Saudade (Longing), 1899 · Pinacoteca de São Paulo",
+      "coverLicense": "public-domain",
+      "coverSource": "https://commons.wikimedia.org/wiki/File:Almeida_J%C3%BAnior_-_Saudade_(Longing)_-_Google_Art_Project.jpg",
+      "coverFocus": "center 35%",
+      "category": "lists",
+      "locales": {
+        "de": {
+          "slug": "best-movies-to-learn-portuguese",
+          "title": "Portugiesisch lernen mit Filmen: 10 Titel nach Niveau",
+          "excerpt": "Zehn portugiesische Filme nach GER-Niveau, brasilianisch und europäisch markiert, mit Untertitel-Methode und Slang-Warnung.",
+          "draft": false
+        },
+        "en": {
+          "slug": "best-movies-to-learn-portuguese",
+          "title": "Best Movies to Learn Portuguese: 10 Films by Level",
+          "excerpt": "Ten Portuguese films by CEFR level, Brazilian and European marked, with a subtitle method and a slang warning.",
+          "draft": false
+        },
+        "es": {
+          "slug": "best-movies-to-learn-portuguese",
+          "title": "Películas para aprender portugués: 10 títulos por nivel",
+          "excerpt": "Diez películas en portugués por nivel MCER, brasileñas y europeas señaladas, con método de subtítulos y aviso sobre jerga.",
+          "draft": false
+        },
+        "fr": {
+          "slug": "best-movies-to-learn-portuguese",
+          "title": "Apprendre le portugais avec des films : 10 titres par niveau",
+          "excerpt": "Dix films en portugais classés par niveau CECR, brésiliens et européens distingués, avec une méthode de sous-titres.",
+          "draft": false
+        },
+        "it": {
+          "slug": "best-movies-to-learn-portuguese",
+          "title": "Imparare il portoghese con i film: 10 titoli per livello",
+          "excerpt": "Dieci film in portoghese divisi per livello, brasiliano ed europeo indicati, con un metodo per i sottotitoli e un avviso sullo slang.",
+          "draft": false
+        },
+        "ja": {
+          "slug": "best-movies-to-learn-portuguese",
+          "title": "ポルトガル語を映画で学ぶ：レベル別10本",
+          "excerpt": "CEFRレベル別に選んだポルトガル語映画10本。ブラジルとヨーロッパの別を明記し、字幕の使い方とスラングの注意も添えました。",
+          "draft": false
+        },
+        "ko": {
+          "slug": "best-movies-to-learn-portuguese",
+          "title": "포르투갈어 영화로 배우기: 레벨별 10편",
+          "excerpt": "CEFR 레벨별로 고른 포르투갈어 영화 10편. 브라질식과 유럽식을 표시하고 자막 보는 법과 속어 주의점도 담았습니다.",
+          "draft": false
+        },
+        "nl": {
+          "slug": "best-movies-to-learn-portuguese",
+          "title": "Portugees leren met films: 10 films per niveau",
+          "excerpt": "Tien Portugese films per CEFR-niveau, Braziliaans en Europees gemarkeerd, met een ondertitelmethode en een waarschuwing over slang.",
+          "draft": false
+        },
+        "pt": {
+          "slug": "best-movies-to-learn-portuguese",
+          "title": "Filmes para aprender português: 10 títulos por nível",
+          "excerpt": "Dez filmes em português por nível do QECR, com variantes brasileira e europeia indicadas, método de legendas e aviso sobre gíria.",
+          "draft": false
+        },
+        "ru": {
+          "slug": "best-movies-to-learn-portuguese",
+          "title": "Учить португальский по фильмам: 10 фильмов по уровням",
+          "excerpt": "Десять фильмов на португальском по уровням, с пометками «бразильский» и «европейский», методом субтитров и предупреждением о сленге.",
+          "draft": false
+        },
+        "zh-HK": {
+          "slug": "best-movies-to-learn-portuguese",
+          "title": "學葡萄牙語看什麼電影：按等級選10部",
+          "excerpt": "10部葡萄牙語電影按CEFR等級排好，巴西與歐洲變體都標明，附字幕看法和俚語提醒。",
+          "draft": false
+        },
+        "zh": {
+          "slug": "best-movies-to-learn-portuguese",
+          "title": "学葡萄牙语看什么电影：按等级选10部",
+          "excerpt": "10部葡萄牙语电影按CEFR等级排好，巴西与欧洲变体都标明，附字幕看法和俚语提醒。",
+          "draft": false
+        }
+      }
+    },
+    {
       "dir": "best-movies-to-learn-italian",
       "publishedAt": "2027-01-01",
       "cover": "cover.jpg",
